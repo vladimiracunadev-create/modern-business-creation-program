@@ -175,7 +175,7 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Instituto Nacional de Propiedad Industrial — Marcas, patentes y diseños industriales**  
-<https://www.inapi.cl/> · verificado 2026-11-05
+<https://www.inapi.cl/> · verificado 2026-12-02
 
 - *Qué contiene:* Administra el registro de marcas, patentes, diseños e indicaciones geográficas, y ofrece el buscador público de solicitudes y registros vigentes por clase.
 - *Cómo leerla:* Empieza siempre por el buscador de anterioridades y por clases, no por el formulario de solicitud. Una marca disponible en tu clase puede estar tomada en la clase donde realmente operas, y eso solo se ve buscando por actividad.
@@ -189,14 +189,14 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496, comercio electrónico y garantía legal» para definir el mensaje central y asegurar su consistencia y protección.
 
 **Biblioteca del Congreso Nacional — Ley 19.496 — Protección de los derechos de los consumidores**  
-<https://www.bcn.cl/leychile/navegar?idNorma=61438> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=61438> · verificado 2026-12-02
 
 - *Qué contiene:* Fija los derechos básicos del consumidor, la obligación de cumplir lo ofrecido (art. 12), la publicidad veraz (arts. 28 y 33), la seguridad del producto y el deber de informar a la autoridad los peligros descubiertos después de vender (arts. 45 a 49) y las funciones de fiscalización del SERNAC (art. 58).
 - *Cómo leerla:* Úsala para distinguir qué debe hacer un proveedor ante un producto riesgoso o una publicidad cuestionada de lo que solo conviene hacer. Lee el artículo completo en la versión vigente antes de aplicarlo a un caso concreto.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496 — Protección de los derechos de los consumidores» para definir el mensaje central y asegurar su consistencia y protección.
 
 **Ambient Press — Obviously Awesome (2019)**  
-<https://openlibrary.org/isbn/9781999023003> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781999023003> · verificado 2026-12-02
 
 - *Qué contiene:* Propone un método para definir el posicionamiento de un producto partiendo de los clientes que mejor encajan y del valor que reconocen.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

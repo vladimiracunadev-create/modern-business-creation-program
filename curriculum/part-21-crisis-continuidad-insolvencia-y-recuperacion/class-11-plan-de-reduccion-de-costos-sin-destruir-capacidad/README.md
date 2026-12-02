@@ -175,28 +175,28 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Biblioteca del Congreso Nacional · LeyChile — Normativa oficial consolidada**  
-<https://www.bcn.cl/leychile/> · verificado 2026-11-05
+<https://www.bcn.cl/leychile/> · verificado 2026-12-02
 
 - *Qué contiene:* Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.
 - *Cómo leerla:* Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.
 - *Uso en esta clase:* aporta el marco de «Normativa oficial consolidada» para definir la secuencia de reducción de costos preservando capacidad de recuperación.
 
 **Dirección del Trabajo — Relaciones laborales y obligaciones del empleador**  
-<https://www.dt.gob.cl/> · verificado 2026-11-05
+<https://www.dt.gob.cl/> · verificado 2026-12-02
 
 - *Qué contiene:* Concentra el Código del Trabajo aplicado: dictámenes que interpretan la norma en casos concretos, la plataforma Mi DT para registrar contratos y finiquitos, y las guías de fiscalización.
 - *Cómo leerla:* Los dictámenes valen más que las guías divulgativas: describen cómo la autoridad resolvió un caso real. Busca por materia y contrasta la fecha, porque un dictamen posterior puede cambiar el criterio anterior.
 - *Uso en esta clase:* aporta el marco de «Relaciones laborales y obligaciones del empleador» para definir la secuencia de reducción de costos preservando capacidad de recuperación.
 
 **Biblioteca del Congreso Nacional — Código del Trabajo (DFL 1 de 2002)**  
-<https://www.bcn.cl/leychile/navegar?idNorma=207436> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=207436> · verificado 2026-12-02
 
 - *Qué contiene:* Incluye el contenido del reglamento interno y el protocolo contra el acoso y la violencia (art. 154), el procedimiento de investigación de denuncias (art. 211-C), las causales de término y su comunicación (arts. 161 y 162), las prácticas antisindicales (arts. 289 y 291) y la prohibición de reemplazar a trabajadores en huelga (art. 345).
 - *Cómo leerla:* Úsalo para separar lo que el empleador debe hacer en un conflicto laboral de lo que solo conviene comunicar. Verifica siempre la versión vigente del artículo antes de citarlo.
 - *Uso en esta clase:* aporta el marco de «Código del Trabajo (DFL 1 de 2002)» para definir la secuencia de reducción de costos preservando capacidad de recuperación.
 
 **HarperBusiness — The Hard Thing About Hard Things**  
-<https://openlibrary.org/isbn/9780062273215> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780062273215> · verificado 2026-12-02
 
 - *Qué contiene:* Relata decisiones difíciles de gestión al dirigir una empresa, incluidas las crisis. Se usa como lectura de apoyo conceptual y no como fuente normativa.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

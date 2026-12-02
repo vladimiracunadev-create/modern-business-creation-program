@@ -184,63 +184,63 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Dirección del Trabajo — Relaciones laborales y obligaciones del empleador**  
-<https://www.dt.gob.cl/> · verificado 2026-11-05
+<https://www.dt.gob.cl/> · verificado 2026-12-02
 
 - *Qué contiene:* Concentra el Código del Trabajo aplicado: dictámenes que interpretan la norma en casos concretos, la plataforma Mi DT para registrar contratos y finiquitos, y las guías de fiscalización.
 - *Cómo leerla:* Los dictámenes valen más que las guías divulgativas: describen cómo la autoridad resolvió un caso real. Busca por materia y contrasta la fecha, porque un dictamen posterior puede cambiar el criterio anterior.
 - *Uso en esta clase:* aporta el marco de «Relaciones laborales y obligaciones del empleador» para ejecutar el plan de estabilización de caja con prioridades definidas.
 
 **Servicio de Impuestos Internos — Nuevos contribuyentes, inicio de actividades y DTE**  
-<https://www.sii.cl/ayudas/nuevos_contribuyentes/boleta-vys-facturador.html> · verificado 2026-11-05
+<https://www.sii.cl/ayudas/nuevos_contribuyentes/boleta-vys-facturador.html> · verificado 2026-12-02
 
 - *Qué contiene:* Reúne el circuito completo del contribuyente nuevo: obtención de RUT, declaración de inicio de actividades, elección de códigos de actividad económica y habilitación para emitir documentos tributarios electrónicos.
 - *Cómo leerla:* Sepáralo en dos actos distintos que la página trata seguidos: el RUT identifica, el inicio de actividades habilita. Lo que te bloquea para facturar casi siempre está en el segundo, no en el primero.
 - *Uso en esta clase:* aporta el marco de «Nuevos contribuyentes, inicio de actividades y DTE» para ejecutar el plan de estabilización de caja con prioridades definidas.
 
 **Diario Oficial de la República de Chile — Ley 21.850 publicada en el Diario Oficial N.º 44.576-B (17-10-2026)**  
-<https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576-B/01/2888352.pdf> · verificado 2026-11-05
+<https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576-B/01/2888352.pdf> · verificado 2026-12-02
 
 - *Qué contiene:* Texto íntegro publicado el 17 de octubre de 2026, de 46 páginas, con los artículos permanentes y los transitorios de la ley, firmado electrónicamente con CVE 2888352.
 - *Cómo leerla:* Usa el texto como fuente de la redacción exacta: cita artículo y transitorio, no resúmenes de prensa. Cuando la ley delegue en circulares, resoluciones o decretos, registra esa dependencia como pendiente hasta ver la instrucción oficial.
 - *Uso en esta clase:* aporta el marco de «Ley 21.850 publicada en el Diario Oficial N.º 44.576-B (17-10-2026)» para ejecutar el plan de estabilización de caja con prioridades definidas.
 
 **Biblioteca del Congreso Nacional · LeyChile — Ley 21.850, para la Reconstrucción Nacional y el Desarrollo Económico y Social**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1229250> · verificado 2026-11-05
+<https://www.bcn.cl/leychile/navegar?idNorma=1229250> · verificado 2026-12-02
 
 - *Qué contiene:* Ficha de LeyChile de la Ley 21.850 con su texto consolidado, historia de la norma y vigencias. Reúne la modificación de la Ley sobre Impuesto a la Renta, del Código Tributario y del estatuto de capacitación, más las normas transitorias.
 - *Cómo leerla:* Ve primero a los artículos 7, 8, 9, 18 y 29 y a los transitorios: separan lo vigente, lo futuro y lo transitorio. El 5.º y el 6.º transitorio fijan las tasas y las restituciones por año; anota la fecha de consulta con cada cifra.
 - *Uso en esta clase:* aporta el marco de «Ley 21.850, para la Reconstrucción Nacional y el Desarrollo Económico y Social» para ejecutar el plan de estabilización de caja con prioridades definidas.
 
 **Biblioteca del Congreso Nacional — Ley 19.496 — Protección de los derechos de los consumidores**  
-<https://www.bcn.cl/leychile/navegar?idNorma=61438> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=61438> · verificado 2026-12-02
 
 - *Qué contiene:* Fija los derechos básicos del consumidor, la obligación de cumplir lo ofrecido (art. 12), la publicidad veraz (arts. 28 y 33), la seguridad del producto y el deber de informar a la autoridad los peligros descubiertos después de vender (arts. 45 a 49) y las funciones de fiscalización del SERNAC (art. 58).
 - *Cómo leerla:* Úsala para distinguir qué debe hacer un proveedor ante un producto riesgoso o una publicidad cuestionada de lo que solo conviene hacer. Lee el artículo completo en la versión vigente antes de aplicarlo a un caso concreto.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496 — Protección de los derechos de los consumidores» para ejecutar el plan de estabilización de caja con prioridades definidas.
 
 **Biblioteca del Congreso Nacional — Ley 21.131 — Establece pago a treinta días**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1127890> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=1127890> · verificado 2026-12-02
 
 - *Qué contiene:* Sustituye el artículo 2 de la Ley 19.983: el saldo de la factura se paga en treinta días corridos desde su recepción y un plazo mayor exige acuerdo escrito inscrito en el registro del Ministerio de Economía.
 - *Cómo leerla:* Úsala para conocer qué plazo se puede prometer a un proveedor y qué debe constar por escrito al renegociar pagos.
 - *Uso en esta clase:* aporta el marco de «Ley 21.131 — Establece pago a treinta días» para ejecutar el plan de estabilización de caja con prioridades definidas.
 
 **Biblioteca del Congreso Nacional — Ley 18.045 — Ley de Mercado de Valores**  
-<https://www.bcn.cl/leychile/navegar?idNorma=29472> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=29472> · verificado 2026-12-02
 
 - *Qué contiene:* Obliga a las entidades inscritas en el Registro de Valores a divulgar información esencial veraz, suficiente y oportuna (arts. 9 y 10).
 - *Cómo leerla:* Úsala solo si la empresa tiene valores inscritos; una empresa privada no está sujeta a este deber de divulgación por esta ley.
 - *Uso en esta clase:* aporta el marco de «Ley 18.045 — Ley de Mercado de Valores» para ejecutar el plan de estabilización de caja con prioridades definidas.
 
 **HarperBusiness — The Hard Thing About Hard Things**  
-<https://openlibrary.org/isbn/9780062273215> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780062273215> · verificado 2026-12-02
 
 - *Qué contiene:* Relata decisiones difíciles de gestión al dirigir una empresa, incluidas las crisis. Se usa como lectura de apoyo conceptual y no como fuente normativa.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.
 - *Uso en esta clase:* aporta el marco de «The Hard Thing About Hard Things» para ejecutar el plan de estabilización de caja con prioridades definidas.
 
 **Harvard Business Review Press — Financial Intelligence**  
-<https://openlibrary.org/isbn/9781591397649> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781591397649> · verificado 2026-12-02
 
 - *Qué contiene:* Explica a personas no financieras cómo leer estados financieros, márgenes, flujo de caja y capital de trabajo.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

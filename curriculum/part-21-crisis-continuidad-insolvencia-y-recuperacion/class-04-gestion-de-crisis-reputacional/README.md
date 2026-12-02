@@ -205,70 +205,70 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Departamento de Justicia de Estados Unidos — Celsius: declaración de culpabilidad y sentencia del fundador**  
-<https://www.justice.gov/usao-sdny/pr/founder-celsius-sentenced-12-years-fraud-and-market-manipulation> · verificado 2026-11-05
+<https://www.justice.gov/usao-sdny/pr/founder-celsius-sentenced-12-years-fraud-and-market-manipulation> · verificado 2026-12-02
 
 - *Qué contiene:* Registra que Alexander Mashinsky se declaró culpable en diciembre de 2024 y fue sentenciado en mayo de 2025, y describe hallazgos sobre sostenibilidad de rendimientos, liquidez, uso de depósitos y comunicación de riesgos.
 - *Cómo leerla:* Distingue los hechos reconocidos en la declaración de culpabilidad y considerados en la sentencia de las reglas aplicables a una empresa chilena. El aprendizaje empresarial es probar la fuente del rendimiento, el calce de liquidez y la evidencia detrás de cada comunicación.
 - *Uso en esta clase:* aporta el marco de «Celsius: declaración de culpabilidad y sentencia del fundador» para definir vocería, clasificación de evidencia, protección de afectados y escalamiento antes de la crisis.
 
 **Departamento de Justicia de Estados Unidos — Terraform, UST y LUNA: declaración de culpabilidad y sentencia de Do Kwon**  
-<https://www.justice.gov/usao-sdny/pr/crypto-enabled-fraudster-sentenced-orchestrating-40-billion-fraud> · verificado 2026-11-05
+<https://www.justice.gov/usao-sdny/pr/crypto-enabled-fraudster-sentenced-orchestrating-40-billion-fraud> · verificado 2026-12-02
 
 - *Qué contiene:* Registra la declaración de culpabilidad de agosto de 2025 y la sentencia de diciembre de 2025, y describe hechos sobre el funcionamiento comunicado de UST, intervenciones no reveladas y respuesta posterior a la pérdida de estabilidad.
 - *Cómo leerla:* Úsala para someter a estrés el mecanismo del producto, sus dependencias, incentivos, liquidez y comunicación. La sentencia estadounidense acredita conducta en ese proceso; no crea por sí sola una regla jurídica aplicable en Chile.
 - *Uso en esta clase:* aporta el marco de «Terraform, UST y LUNA: declaración de culpabilidad y sentencia de Do Kwon» para definir vocería, clasificación de evidencia, protección de afectados y escalamiento antes de la crisis.
 
 **U.S. Food and Drug Administration — MEDVi, LLC dba MEDVi: Warning Letter MARCS-CMS 721455**  
-<https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/medvi-llc-dba-medvi-721455-02202026> · verificado 2026-11-05
+<https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/medvi-llc-dba-medvi-721455-02202026> · verificado 2026-12-02
 
 - *Qué contiene:* Carta de advertencia fechada el 20 de febrero de 2026, dirigida a MEDVi, LLC dba MEDVi, sobre claims y rotulado observados por FDA en medvi.io durante diciembre de 2025.
 - *Cómo leerla:* Distingue lo que FDA observó y calificó como misbranding de cualquier conclusión penal o de falsificación. Registra destinatario, dominio, claims, normas citadas, plazo de respuesta y medidas advertidas sin ampliar su alcance.
 - *Uso en esta clase:* aporta el marco de «MEDVi, LLC dba MEDVi: Warning Letter MARCS-CMS 721455» para definir vocería, clasificación de evidencia, protección de afectados y escalamiento antes de la crisis.
 
 **MEDVi · versión corporativa — MEDVi statement in response to external speculation**  
-<https://home.medvi.org/communication> · verificado 2026-11-05
+<https://home.medvi.org/communication> · verificado 2026-12-02
 
 - *Qué contiene:* Declaración corporativa del 8 de abril de 2026 sobre la carta FDA, un supuesto sitio de afiliado, publicidad con posibles médicos generados por IA, correcciones y estructura de proveedores clínicos y farmacias.
 - *Cómo leerla:* Trátala como la versión de MEDVi, no como verificación independiente. Contrasta cada afirmación con el destinatario y contenido de la carta FDA, archivos del sitio, contratos, responsables y evidencia de las medidas correctivas.
 - *Uso en esta clase:* aporta el marco de «MEDVi statement in response to external speculation» para definir vocería, clasificación de evidencia, protección de afectados y escalamiento antes de la crisis.
 
 **Futurism · investigación periodística — Look Out for AI-Generated Ozempic!**  
-<https://futurism.com/medvi-ai-ozempic> · verificado 2026-11-05
+<https://futurism.com/medvi-ai-ozempic> · verificado 2026-12-02
 
 - *Qué contiene:* Investigación publicada el 29 de mayo de 2025 sobre imágenes de pacientes, anuncios, logos de medios, testimonios y profesionales presentados en el sitio de MEDVi, con metodología y ejemplos rastreados.
 - *Cómo leerla:* Atribuye cada hallazgo al medio y conserva la diferencia entre evidencia reproducida, inferencia periodística y acusación de terceros. Contrástala con la respuesta posterior de MEDVi y con la actuación primaria de FDA.
 - *Uso en esta clase:* aporta el marco de «Look Out for AI-Generated Ozempic!» para definir vocería, clasificación de evidencia, protección de afectados y escalamiento antes de la crisis.
 
 **CNBC — Nvidia investigates CEO Jensen Huang's relationship with alleged Chinese spy (08-11-2026)**  
-<https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html> · verificado 2026-11-12
+<https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html> · verificado 2026-12-02
 
 - *Qué contiene:* Reporta la comunicación del director ejecutivo al personal, la investigación independiente abierta por el directorio, las alegaciones atribuidas a agencias de inteligencia y a otros medios, la vinculación con un cliente llamado Megaspeed y la solicitud de tres comisiones del Congreso.
 - *Cómo leerla:* Es prensa y el caso sigue abierto: úsala para fijar quién afirma qué y cuándo, no como prueba. Separa lo declarado por la empresa de lo atribuido a fuentes, y verifica los comunicados oficiales de NVIDIA a medida que avance la investigación.
 - *Uso en esta clase:* aporta el marco de «Nvidia investigates CEO Jensen Huang's relationship with alleged Chinese spy (08-11-2026)» para definir vocería, clasificación de evidencia, protección de afectados y escalamiento antes de la crisis.
 
 **NBC News — Nvidia hires former acting U.S. attorney to probe Jensen Huang affair (10-11-2026)**  
-<https://www.nbcnews.com/business/corporations/ex-prosecutor-probe-jensen-huang-chinese-spy-affair-nvidia-rcna608628> · verificado 2026-11-12
+<https://www.nbcnews.com/business/corporations/ex-prosecutor-probe-jensen-huang-chinese-spy-affair-nvidia-rcna608628> · verificado 2026-12-02
 
 - *Qué contiene:* Informa la contratación, por los directores independientes, de un ex fiscal federal interino y su estudio para investigar los hechos, la declaración del directorio, la continuidad del ejecutivo y la caída bursátil, y distingue lo que NBC confirmó de lo que no.
 - *Cómo leerla:* Distingue con cuidado entre lo que el medio confirma, lo que atribuye a sus fuentes y lo que otros medios reportaron sin confirmación de NBC. La mención de una investigación del FBI proviene de declaraciones del presidente, no de una declaración del FBI.
 - *Uso en esta clase:* aporta el marco de «Nvidia hires former acting U.S. attorney to probe Jensen Huang affair (10-11-2026)» para definir vocería, clasificación de evidencia, protección de afectados y escalamiento antes de la crisis.
 
 **Biblioteca del Congreso Nacional — Ley 19.496 — Protección de los derechos de los consumidores**  
-<https://www.bcn.cl/leychile/navegar?idNorma=61438> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=61438> · verificado 2026-12-02
 
 - *Qué contiene:* Fija los derechos básicos del consumidor, la obligación de cumplir lo ofrecido (art. 12), la publicidad veraz (arts. 28 y 33), la seguridad del producto y el deber de informar a la autoridad los peligros descubiertos después de vender (arts. 45 a 49) y las funciones de fiscalización del SERNAC (art. 58).
 - *Cómo leerla:* Úsala para distinguir qué debe hacer un proveedor ante un producto riesgoso o una publicidad cuestionada de lo que solo conviene hacer. Lee el artículo completo en la versión vigente antes de aplicarlo a un caso concreto.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496 — Protección de los derechos de los consumidores» para definir vocería, clasificación de evidencia, protección de afectados y escalamiento antes de la crisis.
 
 **Biblioteca del Congreso Nacional — Ley 19.733 — Libertades de opinión e información y ejercicio del periodismo**  
-<https://www.bcn.cl/leychile/navegar?idNorma=186049> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=186049> · verificado 2026-12-02
 
 - *Qué contiene:* Regula en el título IV el derecho de aclaración y rectificación de toda persona natural o jurídica ofendida o injustamente aludida por un medio de comunicación social: difusión gratuita, extensión máxima de mil palabras, prescripción a los veinte días y exclusión de las apreciaciones de crítica especializada (arts. 16 a 21).
 - *Cómo leerla:* Úsala para decidir si una publicación falsa de un medio permite exigir una aclaración y en qué plazo. No es una vía contra redes sociales de personas; consulta a un abogado sobre el alcance.
 - *Uso en esta clase:* aporta el marco de «Ley 19.733 — Libertades de opinión e información y ejercicio del periodismo» para definir vocería, clasificación de evidencia, protección de afectados y escalamiento antes de la crisis.
 
 **Biblioteca del Congreso Nacional — Código Penal — Calumnia e injuria (arts. 412 a 431)**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1984> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=1984> · verificado 2026-12-02
 
 - *Qué contiene:* Define la calumnia como la imputación de un delito determinado pero falso (art. 412) y la injuria como toda expresión en deshonra, descrédito o menosprecio (art. 416), con penas mayores cuando se propaga por escrito y con publicidad (arts. 413 y 418).
 - *Cómo leerla:* Úsalo para entender cuándo una publicación falsa sobre la empresa puede ser calumnia o injuria; la decisión de acudir a la vía penal la toma un abogado.

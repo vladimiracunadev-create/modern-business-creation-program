@@ -156,7 +156,7 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496, comercio electrónico y garantía legal» para definir la promesa central y la prueba que la sostiene.
 
 **Wiley — Value Proposition Design**  
-<https://openlibrary.org/isbn/9781118968055> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781118968055> · verificado 2026-12-02
 
 - *Qué contiene:* Método para ajustar una propuesta de valor a las tareas, los dolores y las ganancias del cliente.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

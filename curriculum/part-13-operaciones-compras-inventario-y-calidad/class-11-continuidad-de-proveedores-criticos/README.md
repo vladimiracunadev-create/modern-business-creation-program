@@ -189,14 +189,14 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496, comercio electrónico y garantía legal» para definir cómo se cubre la falla de cada proveedor crítico.
 
 **Biblioteca del Congreso Nacional — Ley 21.131 — Establece pago a treinta días**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1127890> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=1127890> · verificado 2026-12-02
 
 - *Qué contiene:* Sustituye el artículo 2 de la Ley 19.983: el saldo de la factura se paga en treinta días corridos desde su recepción y un plazo mayor exige acuerdo escrito inscrito en el registro del Ministerio de Economía.
 - *Cómo leerla:* Úsala para conocer qué plazo se puede prometer a un proveedor y qué debe constar por escrito al renegociar pagos.
 - *Uso en esta clase:* aporta el marco de «Ley 21.131 — Establece pago a treinta días» para definir cómo se cubre la falla de cada proveedor crítico.
 
 **Random House — The Black Swan**  
-<https://openlibrary.org/isbn/9780812979183> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780812979183> · verificado 2026-12-02
 
 - *Qué contiene:* Examina el impacto de los eventos improbables y los límites de la predicción. Se usa como lectura de apoyo conceptual y no como fuente normativa.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

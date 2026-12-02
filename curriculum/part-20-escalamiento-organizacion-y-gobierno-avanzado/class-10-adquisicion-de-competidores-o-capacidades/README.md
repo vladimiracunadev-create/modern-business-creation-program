@@ -173,35 +173,35 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Servicio de Impuestos Internos — Carpeta Tributaria Electrónica**  
-<https://zeus.sii.cl/dii_doc/carpeta_tributaria/html/generar_carpeta.htm> · verificado 2026-11-05
+<https://zeus.sii.cl/dii_doc/carpeta_tributaria/html/generar_carpeta.htm> · verificado 2026-12-02
 
 - *Qué contiene:* Permite generar el expediente que acredita la situación tributaria de la empresa: inicio de actividades, régimen, declaraciones presentadas y timbraje.
 - *Cómo leerla:* Es el documento que pedirán banco, inversionista y comprador. Genera una hoy aunque no la necesites: lo que muestre es exactamente lo que verá un tercero al evaluarte.
 - *Uso en esta clase:* aporta el marco de «Carpeta Tributaria Electrónica» para determinar si adquirir y cómo se cubren las contingencias detectadas.
 
 **Dirección del Trabajo — Relaciones laborales y obligaciones del empleador**  
-<https://www.dt.gob.cl/> · verificado 2026-11-05
+<https://www.dt.gob.cl/> · verificado 2026-12-02
 
 - *Qué contiene:* Concentra el Código del Trabajo aplicado: dictámenes que interpretan la norma en casos concretos, la plataforma Mi DT para registrar contratos y finiquitos, y las guías de fiscalización.
 - *Cómo leerla:* Los dictámenes valen más que las guías divulgativas: describen cómo la autoridad resolvió un caso real. Busca por materia y contrasta la fecha, porque un dictamen posterior puede cambiar el criterio anterior.
 - *Uso en esta clase:* aporta el marco de «Relaciones laborales y obligaciones del empleador» para determinar si adquirir y cómo se cubren las contingencias detectadas.
 
 **Biblioteca del Congreso Nacional · LeyChile — Normativa oficial consolidada**  
-<https://www.bcn.cl/leychile/> · verificado 2026-11-05
+<https://www.bcn.cl/leychile/> · verificado 2026-12-02
 
 - *Qué contiene:* Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.
 - *Cómo leerla:* Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.
 - *Uso en esta clase:* aporta el marco de «Normativa oficial consolidada» para determinar si adquirir y cómo se cubren las contingencias detectadas.
 
 **Biblioteca del Congreso Nacional — Ley 20.730 — Regula el lobby y las gestiones que representen intereses particulares**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1060115> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=1060115> · verificado 2026-12-02
 
 - *Qué contiene:* Define los sujetos pasivos (autoridades y funcionarios), obliga a registrar audiencias y reuniones y sanciona con multa a quien omite o falsea, al pedir una reunión, a nombre de quién gestiona y si recibe remuneración.
 - *Cómo leerla:* Úsala para ordenar las reuniones de la empresa con autoridades y para saber qué información debe entregar quien las solicita. Revisa en la norma si la autoridad concreta es sujeto pasivo.
 - *Uso en esta clase:* aporta el marco de «Ley 20.730 — Regula el lobby y las gestiones que representen intereses particulares» para determinar si adquirir y cómo se cubren las contingencias detectadas.
 
 **McGraw-Hill — Principles of Corporate Finance**  
-<https://openlibrary.org/isbn/9780071140539> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780071140539> · verificado 2026-12-02
 
 - *Qué contiene:* Texto de finanzas corporativas: valor presente, riesgo, costo de capital y decisiones de inversión. Se usa como lectura de apoyo conceptual y no como fuente normativa.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

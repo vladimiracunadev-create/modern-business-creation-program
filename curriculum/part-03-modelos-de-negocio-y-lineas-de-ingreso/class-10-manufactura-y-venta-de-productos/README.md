@@ -174,14 +174,14 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496, comercio electrónico y garantía legal» para determinar lote, inventario objetivo y capital de trabajo que la producción exige.
 
 **North River Press — The Goal**  
-<https://openlibrary.org/isbn/9781622313945> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781622313945> · verificado 2026-12-02
 
 - *Qué contiene:* Novela que presenta la teoría de las restricciones: identificar y gestionar el cuello de botella de un sistema.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.
 - *Uso en esta clase:* aporta el marco de «The Goal» para determinar lote, inventario objetivo y capital de trabajo que la producción exige.
 
 **Biblioteca del Congreso Nacional — Ley 19.496 — Protección de los derechos de los consumidores**  
-<https://www.bcn.cl/leychile/navegar?idNorma=61438> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=61438> · verificado 2026-12-02
 
 - *Qué contiene:* Fija los derechos básicos del consumidor, la obligación de cumplir lo ofrecido (art. 12), la publicidad veraz (arts. 28 y 33), la seguridad del producto y el deber de informar a la autoridad los peligros descubiertos después de vender (arts. 45 a 49) y las funciones de fiscalización del SERNAC (art. 58).
 - *Cómo leerla:* Úsala para distinguir qué debe hacer un proveedor ante un producto riesgoso o una publicidad cuestionada de lo que solo conviene hacer. Lee el artículo completo en la versión vigente antes de aplicarlo a un caso concreto.

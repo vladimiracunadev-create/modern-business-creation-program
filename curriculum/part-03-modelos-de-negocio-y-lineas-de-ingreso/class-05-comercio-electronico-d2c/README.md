@@ -156,7 +156,7 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496, comercio electrónico y garantía legal» para determinar la contribución real por pedido y el nivel de servicio comprometido.
 
 **Harvard Business Review Press — Financial Intelligence**  
-<https://openlibrary.org/isbn/9781591397649> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781591397649> · verificado 2026-12-02
 
 - *Qué contiene:* Explica a personas no financieras cómo leer estados financieros, márgenes, flujo de caja y capital de trabajo.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

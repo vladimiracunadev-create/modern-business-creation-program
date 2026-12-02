@@ -196,35 +196,35 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Dirección del Trabajo — Relaciones laborales y obligaciones del empleador**  
-<https://www.dt.gob.cl/> · verificado 2026-11-05
+<https://www.dt.gob.cl/> · verificado 2026-12-02
 
 - *Qué contiene:* Concentra el Código del Trabajo aplicado: dictámenes que interpretan la norma en casos concretos, la plataforma Mi DT para registrar contratos y finiquitos, y las guías de fiscalización.
 - *Cómo leerla:* Los dictámenes valen más que las guías divulgativas: describen cómo la autoridad resolvió un caso real. Busca por materia y contrasta la fecha, porque un dictamen posterior puede cambiar el criterio anterior.
 - *Uso en esta clase:* aporta el marco de «Relaciones laborales y obligaciones del empleador» para ejecutar el término con causal correcta y documentación completa.
 
 **Biblioteca del Congreso Nacional · LeyChile — Normativa oficial consolidada**  
-<https://www.bcn.cl/leychile/> · verificado 2026-11-05
+<https://www.bcn.cl/leychile/> · verificado 2026-12-02
 
 - *Qué contiene:* Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.
 - *Cómo leerla:* Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.
 - *Uso en esta clase:* aporta el marco de «Normativa oficial consolidada» para ejecutar el término con causal correcta y documentación completa.
 
 **Biblioteca del Congreso Nacional — Código del Trabajo — Artículos 154 ter y 160 (reserva y causales)**  
-<https://www.bcn.cl/leychile/navegar?idNorma=207436> · verificado 2026-11-12
+<https://www.bcn.cl/leychile/navegar?idNorma=207436> · verificado 2026-12-02
 
 - *Qué contiene:* El artículo 154 ter obliga al empleador a mantener reserva de la información privada del trabajador; el artículo 160 enumera causales de término sin indemnización, entre ellas la falta de probidad y las negociaciones prohibidas por escrito dentro del giro del negocio.
 - *Cómo leerla:* El Código no enumera expresamente la revelación de secretos entre las letras del número 1 del artículo 160. Por eso conviene escribir el deber de reserva en el contrato y en el reglamento interno, y consultar a un abogado laboralista antes de invocar una causal.
 - *Uso en esta clase:* aporta el marco de «Código del Trabajo — Artículos 154 ter y 160 (reserva y causales)» para ejecutar el término con causal correcta y documentación completa.
 
 **Biblioteca del Congreso Nacional — Código del Trabajo (DFL 1 de 2002)**  
-<https://www.bcn.cl/leychile/navegar?idNorma=207436> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=207436> · verificado 2026-12-02
 
 - *Qué contiene:* Incluye el contenido del reglamento interno y el protocolo contra el acoso y la violencia (art. 154), el procedimiento de investigación de denuncias (art. 211-C), las causales de término y su comunicación (arts. 161 y 162), las prácticas antisindicales (arts. 289 y 291) y la prohibición de reemplazar a trabajadores en huelga (art. 345).
 - *Cómo leerla:* Úsalo para separar lo que el empleador debe hacer en un conflicto laboral de lo que solo conviene comunicar. Verifica siempre la versión vigente del artículo antes de citarlo.
 - *Uso en esta clase:* aporta el marco de «Código del Trabajo (DFL 1 de 2002)» para ejecutar el término con causal correcta y documentación completa.
 
 **HarperBusiness — The Hard Thing About Hard Things**  
-<https://openlibrary.org/isbn/9780062273215> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780062273215> · verificado 2026-12-02
 
 - *Qué contiene:* Relata decisiones difíciles de gestión al dirigir una empresa, incluidas las crisis. Se usa como lectura de apoyo conceptual y no como fuente normativa.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

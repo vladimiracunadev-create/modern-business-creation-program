@@ -156,7 +156,7 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496, comercio electrónico y garantía legal» para definir el ciclo de cobro, la política de renovación y el umbral de churn tolerable.
 
 **O'Reilly — Lean Analytics**  
-<https://openlibrary.org/isbn/9781449335717> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781449335717> · verificado 2026-12-02
 
 - *Qué contiene:* Propone métricas por etapa de una startup y cómo elegir la métrica que importa en cada momento.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

@@ -167,21 +167,21 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Biblioteca del Congreso Nacional · LeyChile — Normativa oficial consolidada**  
-<https://www.bcn.cl/leychile/> · verificado 2026-11-05
+<https://www.bcn.cl/leychile/> · verificado 2026-12-02
 
 - *Qué contiene:* Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.
 - *Cómo leerla:* Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.
 - *Uso en esta clase:* aporta el marco de «Normativa oficial consolidada» para implementar los controles básicos que cubren la mayor parte del riesgo.
 
 **Biblioteca del Congreso Nacional — Ley 21.459 — Delitos informáticos**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1177743> · verificado 2026-11-12
+<https://www.bcn.cl/leychile/navegar?idNorma=1177743> · verificado 2026-12-02
 
 - *Qué contiene:* Tipifica el ataque a la integridad de un sistema, el acceso ilícito, la interceptación ilícita, el ataque a datos, la falsificación y el fraude informáticos, la receptación de datos y las circunstancias agravantes, además de reglas de investigación.
 - *Cómo leerla:* El acceso ilícito exige superar barreras técnicas o excederse de la autorización; no cubre el uso indebido por quien accede con permiso. «Espionaje informático» es una categoría de estudio, no el nombre de un delito de esta ley.
 - *Uso en esta clase:* aporta el marco de «Ley 21.459 — Delitos informáticos» para implementar los controles básicos que cubren la mayor parte del riesgo.
 
 **IT Revolution — Accelerate**  
-<https://openlibrary.org/isbn/9781942788379> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781942788379> · verificado 2026-12-02
 
 - *Qué contiene:* Presenta evidencia sobre qué prácticas de ingeniería se asocian con mejor desempeño en la entrega de software.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

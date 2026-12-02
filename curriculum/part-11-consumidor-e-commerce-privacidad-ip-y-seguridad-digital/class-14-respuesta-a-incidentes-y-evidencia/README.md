@@ -195,42 +195,42 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Biblioteca del Congreso Nacional · LeyChile — Normativa oficial consolidada**  
-<https://www.bcn.cl/leychile/> · verificado 2026-11-05
+<https://www.bcn.cl/leychile/> · verificado 2026-12-02
 
 - *Qué contiene:* Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.
 - *Cómo leerla:* Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.
 - *Uso en esta clase:* aporta el marco de «Normativa oficial consolidada» para definir el plan de respuesta a incidentes y los criterios de notificación.
 
 **Biblioteca del Congreso Nacional — Ley 21.459 — Delitos informáticos**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1177743> · verificado 2026-11-12
+<https://www.bcn.cl/leychile/navegar?idNorma=1177743> · verificado 2026-12-02
 
 - *Qué contiene:* Tipifica el ataque a la integridad de un sistema, el acceso ilícito, la interceptación ilícita, el ataque a datos, la falsificación y el fraude informáticos, la receptación de datos y las circunstancias agravantes, además de reglas de investigación.
 - *Cómo leerla:* El acceso ilícito exige superar barreras técnicas o excederse de la autorización; no cubre el uso indebido por quien accede con permiso. «Espionaje informático» es una categoría de estudio, no el nombre de un delito de esta ley.
 - *Uso en esta clase:* aporta el marco de «Ley 21.459 — Delitos informáticos» para definir el plan de respuesta a incidentes y los criterios de notificación.
 
 **Biblioteca del Congreso Nacional — Ley 21.663 — Ley Marco de Ciberseguridad**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1202434> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=1202434> · verificado 2026-12-02
 
 - *Qué contiene:* Define las instituciones comprendidas (servicios esenciales y operadores de importancia vital), el deber de reportar ciberincidentes al CSIRT Nacional con alerta a las tres horas, actualización a las setenta y dos y informe final a los quince días corridos (art. 9) y el concepto de incidente de efecto significativo (art. 27).
 - *Cómo leerla:* Úsala para saber si la empresa es una institución comprendida antes de que ocurra el incidente. Los reglamentos y las instrucciones de la Agencia cambian los detalles; consúltalos en su sitio.
 - *Uso en esta clase:* aporta el marco de «Ley 21.663 — Ley Marco de Ciberseguridad» para definir el plan de respuesta a incidentes y los criterios de notificación.
 
 **Biblioteca del Congreso Nacional — Ley 21.719 — Protección y tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1209272> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=1209272> · verificado 2026-12-02
 
 - *Qué contiene:* Reemplaza el texto de la Ley 19.628. Su artículo 14 sexies obliga a reportar a la Agencia las vulneraciones de seguridad con riesgo razonable para los titulares y a avisar a estos cuando hay datos sensibles, de menores de catorce años o económicos.
 - *Cómo leerla:* Úsala como estándar de diseño del protocolo de incidentes. La vigencia de sus modificaciones se fijó en el 15-10-2027 por la Ley 21.855: comprueba la fecha en la ficha de la BCN antes de planificar.
 - *Uso en esta clase:* aporta el marco de «Ley 21.719 — Protección y tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales» para definir el plan de respuesta a incidentes y los criterios de notificación.
 
 **Biblioteca del Congreso Nacional — Ley 21.855 — Modifica la Ley 21.719 (vigencia y consejo de la Agencia)**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1230520> · verificado 2026-11-25
+<https://www.bcn.cl/leychile/navegar?idNorma=1230520> · verificado 2026-12-02
 
 - *Qué contiene:* Sustituye la fecha de vigencia de la Ley 21.719 por el 15 de octubre de 2027, eleva a cinco los consejeros de la Agencia y ajusta su designación (Diario Oficial 44606).
 - *Cómo leerla:* Úsala para corregir cualquier material que fije la vigencia de la Ley 21.719 el 1-12-2026. Es una ley breve: léela completa.
 - *Uso en esta clase:* aporta el marco de «Ley 21.855 — Modifica la Ley 21.719 (vigencia y consejo de la Agencia)» para definir el plan de respuesta a incidentes y los criterios de notificación.
 
 **O'Reilly — Site Reliability Engineering**  
-<https://openlibrary.org/isbn/9781491929124> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781491929124> · verificado 2026-12-02
 
 - *Qué contiene:* Prácticas de confiabilidad de servicios de Google: objetivos de nivel de servicio, presupuesto de error y gestión de incidentes.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

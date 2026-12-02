@@ -168,42 +168,42 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Biblioteca del Congreso Nacional · LeyChile — Normativa oficial consolidada**  
-<https://www.bcn.cl/leychile/> · verificado 2026-11-05
+<https://www.bcn.cl/leychile/> · verificado 2026-12-02
 
 - *Qué contiene:* Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.
 - *Cómo leerla:* Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.
 - *Uso en esta clase:* aporta el marco de «Normativa oficial consolidada» para identificar contra qué compite realmente la oferta en la decisión del cliente.
 
 **Servicio de Cooperación Técnica — Fomento para micro y pequeñas empresas**  
-<https://www.sercotec.cl/> · verificado 2026-11-05
+<https://www.sercotec.cl/> · verificado 2026-12-02
 
 - *Qué contiene:* Publica las convocatorias vigentes con sus bases: perfil de empresa elegible, monto del subsidio, cofinanciamiento exigido, gastos financiables y obligaciones de rendición.
 - *Cómo leerla:* Lee las bases desde el final: la sección de rendición decide si podrás quedarte con el subsidio. Muchos proyectos se adjudican y después devuelven fondos por no poder acreditar el gasto en la forma exigida.
 - *Uso en esta clase:* aporta el marco de «Fomento para micro y pequeñas empresas» para identificar contra qué compite realmente la oferta en la decisión del cliente.
 
 **ProChile — Programas, estudios de mercado y promoción**  
-<https://www.prochile.gob.cl/> · verificado 2026-11-05
+<https://www.prochile.gob.cl/> · verificado 2026-12-02
 
 - *Qué contiene:* Publica estudios de mercado por país y sector, agendas de negocios, ferias, y los programas de cofinanciamiento de actividades de promoción.
 - *Cómo leerla:* Los estudios de mercado por país son el mejor uso gratuito: entregan tamaño, canales, competencia y requisitos de entrada verificados, que es justo lo que una estimación bottom-up necesita.
 - *Uso en esta clase:* aporta el marco de «Programas, estudios de mercado y promoción» para identificar contra qué compite realmente la oferta en la decisión del cliente.
 
 **Biblioteca del Congreso Nacional — Ley 20.169 — Regula la competencia desleal**  
-<https://www.bcn.cl/leychile/navegar?idNorma=258377> · verificado 2026-11-12
+<https://www.bcn.cl/leychile/navegar?idNorma=258377> · verificado 2026-12-02
 
 - *Qué contiene:* Define el acto de competencia desleal como la conducta contraria a la buena fe o a las buenas costumbres que, por medios ilegítimos, persigue desviar clientela; enumera conductas particulares y las acciones de cesación, declaración, remoción de efectos e indemnización.
 - *Cómo leerla:* La enumeración del artículo 4 no es taxativa y no menciona expresamente la obtención de secretos, que se trata en la ley de propiedad industrial y en el Código Penal. Úsala para inducción a incumplir contratos, engaño y denigración, y para ejercer acciones civiles.
 - *Uso en esta clase:* aporta el marco de «Ley 20.169 — Regula la competencia desleal» para identificar contra qué compite realmente la oferta en la decisión del cliente.
 
 **Harvard Business School Press — Blue Ocean Strategy**  
-<https://openlibrary.org/isbn/9781591396192> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781591396192> · verificado 2026-12-02
 
 - *Qué contiene:* Propone crear espacios de mercado sin competencia redefiniendo el valor ofrecido y la estructura de costos.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.
 - *Uso en esta clase:* aporta el marco de «Blue Ocean Strategy» para identificar contra qué compite realmente la oferta en la decisión del cliente.
 
 **Free Press — Competitive Strategy**  
-<https://openlibrary.org/isbn/9780029253601> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780029253601> · verificado 2026-12-02
 
 - *Qué contiene:* Presenta el análisis de las cinco fuerzas y las estrategias genéricas para estudiar una industria.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

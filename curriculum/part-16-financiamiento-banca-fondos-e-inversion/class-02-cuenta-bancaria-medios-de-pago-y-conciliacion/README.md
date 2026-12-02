@@ -149,14 +149,14 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Comisión para el Mercado Financiero — Registro de Prestadores de Servicios Financieros · Ley 21.521**  
-<https://www.cmfchile.cl/portal/principal/623/w4-article-60920.html> · verificado 2026-11-05
+<https://www.cmfchile.cl/portal/principal/623/w4-article-60920.html> · verificado 2026-12-02
 
 - *Qué contiene:* Establece qué servicios financieros tecnológicos requieren inscripción o autorización ante la CMF, con qué requisitos de capital, gobierno corporativo y gestión de riesgos.
 - *Cómo leerla:* Califica primero tu servicio contra la lista de actividades reguladas; el nombre comercial no decide. Si califica, los requisitos de capital y gobierno son la variable que define si el modelo es viable, antes que el producto.
 - *Uso en esta clase:* aporta el marco de «Registro de Prestadores de Servicios Financieros · Ley 21.521» para elegir medios de pago según comisión, plazo de abono y perfil de cliente.
 
 **Harvard Business Review Press — Financial Intelligence**  
-<https://openlibrary.org/isbn/9781591397649> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781591397649> · verificado 2026-12-02
 
 - *Qué contiene:* Explica a personas no financieras cómo leer estados financieros, márgenes, flujo de caja y capital de trabajo.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

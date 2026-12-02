@@ -193,28 +193,28 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Departamento de Justicia de Estados Unidos — FTX y Alameda: condena y sentencia de Samuel Bankman-Fried**  
-<https://www.justice.gov/archives/opa/pr/samuel-bankman-fried-sentenced-25-years-his-orchestration-multiple-fraudulent-schemes> · verificado 2026-11-05
+<https://www.justice.gov/archives/opa/pr/samuel-bankman-fried-sentenced-25-years-his-orchestration-multiple-fraudulent-schemes> · verificado 2026-12-02
 
 - *Qué contiene:* Resume la condena dictada tras juicio y la sentencia de marzo de 2024, incluidos hechos acreditados sobre fondos de clientes, privilegios de Alameda, información financiera y ocultamiento a clientes, inversionistas y prestamistas.
 - *Cómo leerla:* Úsala para estudiar segregación de fondos, partes relacionadas, autorización, tesorería y evidencia de gobierno. No copies tipos penales ni reglas estadounidenses a Chile: contrasta cada obligación local con contrato, actividad y norma chilena aplicable.
 - *Uso en esta clase:* aporta el marco de «FTX y Alameda: condena y sentencia de Samuel Bankman-Fried» para convertir un evento adverso en mejoras verificables sin exceder lo que acreditan las fuentes.
 
 **Departamento de Justicia de Estados Unidos — Celsius: declaración de culpabilidad y sentencia del fundador**  
-<https://www.justice.gov/usao-sdny/pr/founder-celsius-sentenced-12-years-fraud-and-market-manipulation> · verificado 2026-11-05
+<https://www.justice.gov/usao-sdny/pr/founder-celsius-sentenced-12-years-fraud-and-market-manipulation> · verificado 2026-12-02
 
 - *Qué contiene:* Registra que Alexander Mashinsky se declaró culpable en diciembre de 2024 y fue sentenciado en mayo de 2025, y describe hallazgos sobre sostenibilidad de rendimientos, liquidez, uso de depósitos y comunicación de riesgos.
 - *Cómo leerla:* Distingue los hechos reconocidos en la declaración de culpabilidad y considerados en la sentencia de las reglas aplicables a una empresa chilena. El aprendizaje empresarial es probar la fuente del rendimiento, el calce de liquidez y la evidencia detrás de cada comunicación.
 - *Uso en esta clase:* aporta el marco de «Celsius: declaración de culpabilidad y sentencia del fundador» para convertir un evento adverso en mejoras verificables sin exceder lo que acreditan las fuentes.
 
 **Departamento de Justicia de Estados Unidos — Terraform, UST y LUNA: declaración de culpabilidad y sentencia de Do Kwon**  
-<https://www.justice.gov/usao-sdny/pr/crypto-enabled-fraudster-sentenced-orchestrating-40-billion-fraud> · verificado 2026-11-05
+<https://www.justice.gov/usao-sdny/pr/crypto-enabled-fraudster-sentenced-orchestrating-40-billion-fraud> · verificado 2026-12-02
 
 - *Qué contiene:* Registra la declaración de culpabilidad de agosto de 2025 y la sentencia de diciembre de 2025, y describe hechos sobre el funcionamiento comunicado de UST, intervenciones no reveladas y respuesta posterior a la pérdida de estabilidad.
 - *Cómo leerla:* Úsala para someter a estrés el mecanismo del producto, sus dependencias, incentivos, liquidez y comunicación. La sentencia estadounidense acredita conducta en ese proceso; no crea por sí sola una regla jurídica aplicable en Chile.
 - *Uso en esta clase:* aporta el marco de «Terraform, UST y LUNA: declaración de culpabilidad y sentencia de Do Kwon» para convertir un evento adverso en mejoras verificables sin exceder lo que acreditan las fuentes.
 
 **Departamento de Justicia de Estados Unidos — OneCoin: sentencia del cofundador Karl Sebastian Greenwood**  
-<https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison> · verificado 2026-11-05
+<https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison> · verificado 2026-12-02
 
 - *Qué contiene:* Documenta la sentencia de septiembre de 2023 de un cofundador y describe la comercialización multinivel de un producto presentado como criptomoneda, mientras la otra cofundadora permanecía prófuga a la fecha de la fuente.
 - *Cómo leerla:* Separa el estado procesal de cada persona. Para debida diligencia, verifica existencia y funcionamiento del producto, infraestructura, posibilidad real de transar, modelo comercial, gobierno y evidencia independiente antes de evaluar promesas de rentabilidad.
@@ -228,42 +228,42 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Reformas posteriores a Madoff sobre custodia y verificación independiente» para convertir un evento adverso en mejoras verificables sin exceder lo que acreditan las fuentes.
 
 **Ministerio Público de Chile — AC Inversions: reformalización y peritajes contables de la investigación**  
-<https://www.fiscaliadechile.cl/actualidad/noticias/regionales/caso-ac-inversions-fiscalia-de-alta-complejidad-reformalizo> · verificado 2026-11-05
+<https://www.fiscaliadechile.cl/actualidad/noticias/regionales/caso-ac-inversions-fiscalia-de-alta-complejidad-reformalizo> · verificado 2026-12-02
 
 - *Qué contiene:* Informa la reformalización de febrero de 2018 y los resultados entonces atribuidos por la Fiscalía a peritajes contables sobre captación y perjuicio en la investigación por estafa, infracción a la Ley de Bancos y lavado de activos.
 - *Cómo leerla:* Es una fuente de investigación y reformalización, no una sentencia. Sirve para diseñar verificaciones chilenas sobre captación, contratos, cuentas receptoras, autorización para operar, procedencia del rendimiento y peritaje contable sin anticipar conclusiones penales.
 - *Uso en esta clase:* aporta el marco de «AC Inversions: reformalización y peritajes contables de la investigación» para convertir un evento adverso en mejoras verificables sin exceder lo que acreditan las fuentes.
 
 **Departamento de Justicia de EE. UU. — Condena de una ex asistente de Coca-Cola por conspirar para robar secretos comerciales (2007)**  
-<https://www.justice.gov/archive/usao/gan/press/2007/02-02-07.pdf> · verificado 2026-11-12
+<https://www.justice.gov/archive/usao/gan/press/2007/02-02-07.pdf> · verificado 2026-12-02
 
 - *Qué contiene:* Comunicado archivado de la fiscalía federal de Atlanta sobre el veredicto contra una ex asistente administrativa de Coca-Cola por conspirar para robar y vender secretos comerciales de la empresa, con la investigación encubierta del FBI.
 - *Cómo leerla:* Es un caso de amenaza interna con acceso cotidiano. Los detalles de quién alertó a la empresa provienen de la cobertura de prensa del juicio y deben contrastarse con el comunicado, cuyo PDF archivado no se pudo abrir en esta consulta.
 - *Uso en esta clase:* aporta el marco de «Condena de una ex asistente de Coca-Cola por conspirar para robar secretos comerciales (2007)» para convertir un evento adverso en mejoras verificables sin exceder lo que acreditan las fuentes.
 
 **Departamento de Justicia de EE. UU. — Kolon Industries se declara culpable de conspirar para robar secretos de DuPont sobre Kevlar (2015)**  
-<https://www.justice.gov/usao-edva/pr/kolon-industries-inc-pleads-guilty-conspiring-steal-dupont-trade-secrets-involving> · verificado 2026-11-12
+<https://www.justice.gov/usao-edva/pr/kolon-industries-inc-pleads-guilty-conspiring-steal-dupont-trade-secrets-involving> · verificado 2026-12-02
 
 - *Qué contiene:* Relata que entre junio de 2006 y febrero de 2009 una empresa conspiró con ex empleados de DuPont para obtener secretos de fabricación de Kevlar, y que fue sentenciada el 30-04-2015 a US$ 85 millones de multa y US$ 275 millones de restitución.
 - *Cómo leerla:* Muestra que contratar a personas con conocimiento de otra empresa puede ser el canal de transferencia indebida. Es un acuerdo de culpabilidad de una empresa; no extiende responsabilidad a terceros que no aparecen en la declaración de hechos.
 - *Uso en esta clase:* aporta el marco de «Kolon Industries se declara culpable de conspirar para robar secretos de DuPont sobre Kevlar (2015)» para convertir un evento adverso en mejoras verificables sin exceder lo que acreditan las fuentes.
 
 **Departamento de Justicia de EE. UU. — Ex ejecutivo de Uber condenado a 18 meses por robo de secretos comerciales de Google (2020)**  
-<https://www.justice.gov/usao-ndca/pr/former-uber-executive-sentenced-18-months-jail-trade-secret-theft-google> · verificado 2026-11-12
+<https://www.justice.gov/usao-ndca/pr/former-uber-executive-sentenced-18-months-jail-trade-secret-theft-google> · verificado 2026-12-02
 
 - *Qué contiene:* Informa que el 04-08-2020 un ex ingeniero se declaró culpable y fue sentenciado a 18 meses por descargar en 2016 archivos del programa de autos autónomos de su empleador al prepararse para irse, con multa y restitución.
 - *Cómo leerla:* Ilustra que la salida de personal es el momento de mayor riesgo de fuga. La condena corresponde a uno de los 33 cargos originales, por acuerdo de culpabilidad, y se refiere al hecho admitido, no al conjunto de la disputa entre las empresas.
 - *Uso en esta clase:* aporta el marco de «Ex ejecutivo de Uber condenado a 18 meses por robo de secretos comerciales de Google (2020)» para convertir un evento adverso en mejoras verificables sin exceder lo que acreditan las fuentes.
 
 **Congressional Research Service — Stealing Trade Secrets and Economic Espionage: An Overview of the Economic Espionage Act (R42681)**  
-<https://www.everycrsreport.com/reports/R42681.html> · verificado 2026-11-12
+<https://www.everycrsreport.com/reports/R42681.html> · verificado 2026-12-02
 
 - *Qué contiene:* Explica la Economic Espionage Act de 1996 y su distinción entre el espionaje económico en beneficio de un Estado extranjero (18 U.S.C. § 1831) y el robo de secretos comerciales con fin comercial (§ 1832), con sanciones y reformas posteriores.
 - *Cómo leerla:* Es derecho estadounidense: sirve para entender el vocabulario y la distinción conceptual, no como norma aplicable en Chile. La página es una copia pública del informe; su fecha de actualización figura en el encabezado.
 - *Uso en esta clase:* aporta el marco de «Stealing Trade Secrets and Economic Espionage: An Overview of the Economic Espionage Act (R42681)» para convertir un evento adverso en mejoras verificables sin exceder lo que acreditan las fuentes.
 
 **Doubleday — The Fifth Discipline**  
-<https://openlibrary.org/isbn/9780385517829> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780385517829> · verificado 2026-12-02
 
 - *Qué contiene:* Presenta las organizaciones que aprenden: pensamiento sistémico, modelos mentales y visión compartida. Se usa como lectura de apoyo conceptual y no como fuente normativa.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

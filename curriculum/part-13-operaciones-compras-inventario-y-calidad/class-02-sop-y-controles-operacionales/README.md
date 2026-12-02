@@ -163,14 +163,14 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496, comercio electrónico y garantía legal» para documentar los procedimientos críticos con controles incorporados.
 
 **Metropolitan Books — The Checklist Manifesto**  
-<https://openlibrary.org/isbn/9780312430009> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780312430009> · verificado 2026-12-02
 
 - *Qué contiene:* Muestra cómo listas de verificación simples reducen errores evitables en trabajos complejos. Se usa como lectura de apoyo conceptual y no como fuente normativa.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.
 - *Uso en esta clase:* aporta el marco de «The Checklist Manifesto» para documentar los procedimientos críticos con controles incorporados.
 
 **Cambridge University Press — Out of the Crisis**  
-<https://openlibrary.org/isbn/9780521305532> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780521305532> · verificado 2026-12-02
 
 - *Qué contiene:* Expone los catorce puntos de Deming y la calidad como responsabilidad de la dirección, con foco en variación y sistema.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

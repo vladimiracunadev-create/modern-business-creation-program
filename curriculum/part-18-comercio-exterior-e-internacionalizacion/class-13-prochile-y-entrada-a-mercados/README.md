@@ -151,21 +151,21 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **ProChile — Programas, estudios de mercado y promoción**  
-<https://www.prochile.gob.cl/> · verificado 2026-11-05
+<https://www.prochile.gob.cl/> · verificado 2026-12-02
 
 - *Qué contiene:* Publica estudios de mercado por país y sector, agendas de negocios, ferias, y los programas de cofinanciamiento de actividades de promoción.
 - *Cómo leerla:* Los estudios de mercado por país son el mejor uso gratuito: entregan tamaño, canales, competencia y requisitos de entrada verificados, que es justo lo que una estimación bottom-up necesita.
 - *Uso en esta clase:* aporta el marco de «Programas, estudios de mercado y promoción» para definir el mercado objetivo y la estrategia de entrada con apoyo institucional.
 
 **ProChile — Exportación de servicios**  
-<https://www.prochile.gob.cl/sectores-exportadores/servicios> · verificado 2026-11-05
+<https://www.prochile.gob.cl/sectores-exportadores/servicios> · verificado 2026-12-02
 
 - *Qué contiene:* Explica qué se entiende por exportación de servicios, qué condiciones deben cumplirse para acceder al tratamiento tributario correspondiente y qué documentación de respaldo se exige.
 - *Cómo leerla:* Contrástala siempre con la resolución del SII aplicable: ProChile explica el concepto y el mercado, pero la calificación que habilita el tratamiento de IVA la resuelve la normativa tributaria.
 - *Uso en esta clase:* aporta el marco de «Exportación de servicios» para definir el mercado objetivo y la estrategia de entrada con apoyo institucional.
 
 **HarperBusiness — Crossing the Chasm (3.ª ed., 2014)**  
-<https://openlibrary.org/isbn/9780062292988> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780062292988> · verificado 2026-12-02
 
 - *Qué contiene:* Explica cómo una empresa con tecnología o servicio nuevo pasa de los primeros adoptantes al mercado mayoritario concentrándose en un segmento acotado antes de ampliar.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

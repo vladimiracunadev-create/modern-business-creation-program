@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_on": "2026-11-05",
+  "verified_on": "2026-12-02",
   "policy": "Toda afirmacion del programa se apoya en una entrada de este registro. Ninguna entrada se acepta sin localizador verificable.",
   "entries": [
     {
@@ -25,11 +25,12 @@
         "curriculum/part-18-comercio-exterior-e-internacionalizacion/class-08-factura-de-exportacion-y-tratamiento-tributario",
         "curriculum/part-18-comercio-exterior-e-internacionalizacion/class-09-medios-de-pago-internacionales"
       ],
-      "status": "verificada",
+      "status": "pendiente",
       "que_contiene": "Publica el arancel aduanero con la clasificación del Sistema Armonizado, los regímenes de importación y exportación, la documentación exigida y las estadísticas de comercio exterior.",
       "como_leerla": "La partida arancelaria decide arancel, certificaciones y acuerdos aplicables. Ante duda, usa el mecanismo de consulta de clasificación en vez de decidir por parecido de nombre: el error se paga en diferencias y multas.",
       "nota": "Arancel, regímenes y documentación aduanera.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02",
+      "last_error": "2026-12-02: HTTP 403"
     },
     {
       "id": "bcch",
@@ -41,7 +42,7 @@
       "title": "Estadísticas macroeconómicas, tipo de cambio y UF",
       "locator": "https://www.bcentral.cl/",
       "authority": "Banco Central de Chile",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-02-investigacion-secundaria-con-fuentes-confiables",
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-06-tamano-de-mercado-tam-sam-som",
@@ -52,7 +53,7 @@
       "como_leerla": "Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.",
       "nota": "Series estadísticas y normativa cambiaria.",
       "unused_reason": "Declarada en el catalogo del repositorio pero no citada por ninguna clase ni parte. Se conserva porque el catalogo la ofrece como fuente de consulta; no se elimina sin decision editorial.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "bcn",
@@ -64,7 +65,7 @@
       "title": "Normativa oficial consolidada",
       "locator": "https://www.bcn.cl/leychile/",
       "authority": "Biblioteca del Congreso Nacional · LeyChile",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial",
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-01-que-es-una-empresa-y-como-crea-valor",
@@ -321,7 +322,7 @@
       "que_contiene": "Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.",
       "como_leerla": "Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.",
       "nota": "Texto legal vigente con historia de la norma.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-21850-bcn",
@@ -333,7 +334,7 @@
       "title": "Ley 21.850, para la Reconstrucción Nacional y el Desarrollo Económico y Social",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1229250",
       "authority": "Biblioteca del Congreso Nacional · LeyChile",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-01-arquitectura-tributaria-chilena-para-empresas",
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-05-seleccion-de-regimen-tributario",
@@ -357,7 +358,7 @@
       "que_contiene": "Ficha de LeyChile de la Ley 21.850 con su texto consolidado, historia de la norma y vigencias. Reúne la modificación de la Ley sobre Impuesto a la Renta, del Código Tributario y del estatuto de capacitación, más las normas transitorias.",
       "como_leerla": "Ve primero a los artículos 7, 8, 9, 18 y 29 y a los transitorios: separan lo vigente, lo futuro y lo transitorio. El 5.º y el 6.º transitorio fijan las tasas y las restituciones por año; anota la fecha de consulta con cada cifra.",
       "nota": "La ficha no cargó en la consulta automática del 2026-11-05; el texto se leyó en el Diario Oficial.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-21850-do",
@@ -369,7 +370,7 @@
       "title": "Ley 21.850 publicada en el Diario Oficial N.º 44.576-B (17-10-2026)",
       "locator": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576-B/01/2888352.pdf",
       "authority": "Diario Oficial de la República de Chile",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-01-arquitectura-tributaria-chilena-para-empresas",
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-05-seleccion-de-regimen-tributario",
@@ -393,7 +394,7 @@
       "que_contiene": "Texto íntegro publicado el 17 de octubre de 2026, de 46 páginas, con los artículos permanentes y los transitorios de la ley, firmado electrónicamente con CVE 2888352.",
       "como_leerla": "Usa el texto como fuente de la redacción exacta: cita artículo y transitorio, no resúmenes de prensa. Cuando la ley delegue en circulares, resoluciones o decretos, registra esa dependencia como pendiente hasta ver la instrucción oficial.",
       "nota": "Texto primario leído completo para esta actualización.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "chilecompra",
@@ -405,7 +406,7 @@
       "title": "Compras públicas y ventas al Estado",
       "locator": "https://www.chilecompra.cl/",
       "authority": "ChileCompra",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-12-tipos-de-mercado-b2c-b2b-b2g-c2c-y-plataformas",
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-09-anticorrupcion-regalos-y-conflictos"
@@ -414,7 +415,7 @@
       "que_contiene": "Opera el mercado público: registro de proveedores, licitaciones, convenios marco, garantías exigidas y plazos de pago del Estado.",
       "como_leerla": "Antes de mirar oportunidades, revisa garantías y plazos de pago: vender al Estado exige capital de trabajo propio, y ese requisito descarta más empresas que la competencia técnica.",
       "nota": "Registro de proveedores, licitaciones y convenio marco.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "cmf-rpsf",
@@ -426,7 +427,7 @@
       "title": "Registro de Prestadores de Servicios Financieros · Ley 21.521",
       "locator": "https://www.cmfchile.cl/portal/principal/623/w4-article-60920.html",
       "authority": "Comisión para el Mercado Financiero",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-05-diseno-societario-y-gobierno-inicial/class-05-sociedad-anonima-cerrada-y-abierta",
         "curriculum/part-16-financiamiento-banca-fondos-e-inversion",
@@ -448,7 +449,7 @@
       "que_contiene": "Establece qué servicios financieros tecnológicos requieren inscripción o autorización ante la CMF, con qué requisitos de capital, gobierno corporativo y gestión de riesgos.",
       "como_leerla": "Califica primero tu servicio contra la lista de actividades reguladas; el nombre comercial no decide. Si califica, los requisitos de capital y gobierno son la variable que define si el modelo es viable, antes que el producto.",
       "nota": "Inscripción y autorización de servicios fintech.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "cmf-sfa",
@@ -460,7 +461,7 @@
       "title": "Sistema de Finanzas Abiertas",
       "locator": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
       "authority": "Comisión para el Mercado Financiero",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-23-estudios-de-lineas-de-negocio-reales-2026/class-09-fintech-regulada-y-servicios-financieros-tecnologicos"
       ],
@@ -468,7 +469,7 @@
       "que_contiene": "Desarrolla el sistema de finanzas abiertas de la Ley 21.521: quiénes participan, qué información se comparte, bajo qué consentimiento del cliente y con qué estándares técnicos y de seguridad.",
       "como_leerla": "Interesa aunque no seas fintech: define el estándar de consentimiento y trazabilidad que el mercado financiero chileno está adoptando, y ese estándar se traslada por contrato a sus proveedores.",
       "nota": "Normativa de intercambio de información financiera.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "corfo",
@@ -480,7 +481,7 @@
       "title": "Innovación, inversión y garantías",
       "locator": "https://www.corfo.cl/",
       "authority": "Corporación de Fomento de la Producción",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-04-estrategia-y-ventaja-competitiva",
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-01-mision-vision-proposito-y-tesis-estrategica",
@@ -538,7 +539,7 @@
       "que_contiene": "Reúne los instrumentos de fomento a la innovación y la inversión, incluidos programas de capital semilla, escalamiento, garantías y cobertura de riesgo para el sistema financiero.",
       "como_leerla": "Filtra por etapa de la empresa antes que por monto. Y verifica el componente de innovación que exige cada instrumento: presentar una expansión comercial como innovación es la causa más común de rechazo.",
       "nota": "Instrumentos de innovación, escalamiento y cobertura.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "dt",
@@ -550,7 +551,7 @@
       "title": "Relaciones laborales y obligaciones del empleador",
       "locator": "https://www.dt.gob.cl/",
       "authority": "Dirección del Trabajo",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-02-analisis-pestel",
         "curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-11-cesion-subcontratacion-y-terceros",
@@ -601,7 +602,7 @@
       "que_contiene": "Concentra el Código del Trabajo aplicado: dictámenes que interpretan la norma en casos concretos, la plataforma Mi DT para registrar contratos y finiquitos, y las guías de fiscalización.",
       "como_leerla": "Los dictámenes valen más que las guías divulgativas: describen cómo la autoridad resolvió un caso real. Busca por materia y contrasta la fecha, porque un dictamen posterior puede cambiar el criterio anterior.",
       "nota": "Dictámenes, Mi DT y guías para empleadores.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "inapi",
@@ -613,7 +614,7 @@
       "title": "Marcas, patentes y diseños industriales",
       "locator": "https://www.inapi.cl/",
       "authority": "Instituto Nacional de Propiedad Industrial",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-08-licencias-royalties-y-propiedad-intelectual",
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-11-franquicia-y-licenciamiento-de-formato",
@@ -634,7 +635,7 @@
       "que_contiene": "Administra el registro de marcas, patentes, diseños e indicaciones geográficas, y ofrece el buscador público de solicitudes y registros vigentes por clase.",
       "como_leerla": "Empieza siempre por el buscador de anterioridades y por clases, no por el formulario de solicitud. Una marca disponible en tu clase puede estar tomada en la clase donde realmente operas, y eso solo se ve buscando por actividad.",
       "nota": "Registro y búsqueda de anterioridades.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ine",
@@ -646,7 +647,7 @@
       "title": "Estadística oficial de población, empleo y actividad",
       "locator": "https://www.ine.gob.cl/",
       "authority": "Instituto Nacional de Estadísticas",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-02-investigacion-secundaria-con-fuentes-confiables",
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-06-tamano-de-mercado-tam-sam-som"
@@ -656,7 +657,7 @@
       "como_leerla": "Es la base de cualquier dimensionamiento bottom-up serio en Chile. Baja el dato por comuna cuando el negocio sea local; los promedios nacionales rara vez describen el mercado al que realmente puedes llegar.",
       "nota": "Censo, encuestas y estadísticas sectoriales.",
       "unused_reason": "Declarada en el catalogo del repositorio pero no citada por ninguna clase ni parte. Se conserva porque el catalogo la ofrece como fuente de consulta; no se elimina sin decision editorial.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "prochile-serv",
@@ -668,7 +669,7 @@
       "title": "Exportación de servicios",
       "locator": "https://www.prochile.gob.cl/sectores-exportadores/servicios",
       "authority": "ProChile",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-18-comercio-exterior-e-internacionalizacion",
         "curriculum/part-18-comercio-exterior-e-internacionalizacion/class-01-preparacion-exportadora",
@@ -681,7 +682,7 @@
       "que_contiene": "Explica qué se entiende por exportación de servicios, qué condiciones deben cumplirse para acceder al tratamiento tributario correspondiente y qué documentación de respaldo se exige.",
       "como_leerla": "Contrástala siempre con la resolución del SII aplicable: ProChile explica el concepto y el mercado, pero la calificación que habilita el tratamiento de IVA la resuelve la normativa tributaria.",
       "nota": "Qué es exportar servicios y cómo se documenta.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "prochile-tools",
@@ -693,7 +694,7 @@
       "title": "Programas, estudios de mercado y promoción",
       "locator": "https://www.prochile.gob.cl/",
       "authority": "ProChile",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado",
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-03-entrevistas-de-descubrimiento-sin-sesgos",
@@ -715,7 +716,7 @@
       "que_contiene": "Publica estudios de mercado por país y sector, agendas de negocios, ferias, y los programas de cofinanciamiento de actividades de promoción.",
       "como_leerla": "Los estudios de mercado por país son el mejor uso gratuito: entregan tamaño, canales, competencia y requisitos de entrada verificados, que es justo lo que una estimación bottom-up necesita.",
       "nota": "Instrumentos de apoyo a la internacionalización.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "res",
@@ -762,11 +763,12 @@
         "curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-11-construir-operacion-ventas-y-stack-tecnologico",
         "curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-14-defensa-final-ante-comite-empresarial"
       ],
-      "status": "verificada",
+      "status": "pendiente",
       "que_contiene": "Describe el régimen simplificado de la Ley 20.659: qué tipos societarios admite el formulario electrónico, quiénes deben firmar, qué documentos entrega el sistema y cómo se hacen después las modificaciones.",
       "como_leerla": "Entra por el tipo societario que ya elegiste, no al revés. La ficha dice qué campos pide el formulario; si tu estatuto necesita una cláusula que el formulario no soporta, la respuesta es la ruta notarial.",
       "nota": "Tipos societarios y flujo Tu Empresa en un Día.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02",
+      "last_error": "2026-12-02: HTTP 403"
     },
     {
       "id": "sea",
@@ -778,7 +780,7 @@
       "title": "Sistema de Evaluación de Impacto Ambiental",
       "locator": "https://www.sea.gob.cl/",
       "authority": "Servicio de Evaluación Ambiental",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial",
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-13-medio-ambiente-sea-sma-y-permisos-sectoriales",
@@ -789,7 +791,7 @@
       "que_contiene": "Define qué proyectos deben ingresar al SEIA según su tipología y magnitud, la diferencia entre declaración y estudio de impacto, y publica las resoluciones de calificación ambiental otorgadas.",
       "como_leerla": "Consulta primero la tipología del reglamento para saber si ingresas; y si ingresas, lee resoluciones de proyectos parecidos: sus condiciones te anticipan las obligaciones permanentes que tendrás.",
       "nota": "Tipologías, DIA, EIA y resoluciones de calificación.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "sec",
@@ -801,7 +803,7 @@
       "title": "Instalaciones eléctricas y de gas",
       "locator": "https://www.sec.cl/",
       "authority": "Superintendencia de Electricidad y Combustibles",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial",
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-08-energia-e-instalaciones-fiscalizadas-por-sec",
@@ -814,7 +816,7 @@
       "que_contiene": "Regula la ejecución y declaración de instalaciones eléctricas y de gas, el registro de instaladores autorizados y las exigencias de seguridad de productos energéticos.",
       "como_leerla": "Verifica la licencia del instalador antes de contratar y exige la declaración como entregable del trabajo: sin ella no hay empalme, y un siniestro sobre instalación no declarada compromete la cobertura del seguro.",
       "nota": "Declaración de instalaciones e instaladores autorizados.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "sence",
@@ -826,7 +828,7 @@
       "title": "OTEC, franquicia tributaria y cursos",
       "locator": "https://sence.gob.cl/",
       "authority": "Servicio Nacional de Capacitación y Empleo",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial",
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-12-otec-capacitacion-y-sence",
@@ -839,7 +841,7 @@
       "que_contiene": "Regula el reconocimiento de organismos técnicos de capacitación, el registro de cursos y el uso de la franquicia tributaria que permite a las empresas descontar capacitación.",
       "como_leerla": "Separa dos decisiones que la página presenta juntas: ser OTEC reconocido y usar la franquicia. La segunda solo existe si tienes la primera, y arrastra exigencias estrictas de registro de asistencia y ejecución.",
       "nota": "Reconocimiento de organismos y registro de cursos.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "sercotec",
@@ -851,7 +853,7 @@
       "title": "Fomento para micro y pequeñas empresas",
       "locator": "https://www.sercotec.cl/",
       "authority": "Servicio de Cooperación Técnica",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial",
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-01-que-es-una-empresa-y-como-crea-valor",
@@ -889,7 +891,7 @@
       "que_contiene": "Publica las convocatorias vigentes con sus bases: perfil de empresa elegible, monto del subsidio, cofinanciamiento exigido, gastos financiables y obligaciones de rendición.",
       "como_leerla": "Lee las bases desde el final: la sección de rendición decide si podrás quedarte con el subsidio. Muchos proyectos se adjudican y después devuelven fondos por no poder acreditar el gasto en la forma exigida.",
       "nota": "Convocatorias, capital semilla y asesoría.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "seremi-food",
@@ -928,11 +930,12 @@
         "curriculum/part-23-estudios-de-lineas-de-negocio-reales-2026/class-10-foodtech-dark-kitchen-y-alimentos",
         "curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-09-crear-mapa-de-permisos-sectoriales"
       ],
-      "status": "verificada",
+      "status": "pendiente",
       "que_contiene": "Detalla qué establecimientos requieren autorización sanitaria, qué antecedentes se presentan, qué condiciones de planta física se exigen y cuál es la vigencia del permiso.",
       "como_leerla": "Léela antes de firmar el arriendo, no después: las exigencias de planta física —separación de áreas, superficies lavables, agua potable— se resuelven en el diseño y se vuelven carísimas de corregir sobre un local ya construido.",
       "nota": "Requisitos, documentos y plazos del trámite sanitario.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02",
+      "last_error": "2026-12-02: HTTP 403"
     },
     {
       "id": "sernac",
@@ -1010,11 +1013,12 @@
         "curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-08-disenar-contratos-y-mapa-de-compliance",
         "curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-14-defensa-final-ante-comite-empresarial"
       ],
-      "status": "verificada",
+      "status": "pendiente",
       "que_contiene": "Publica la interpretación aplicada de la Ley del Consumidor: deberes de información en la oferta, reglas del comercio electrónico, garantía legal, contratos de adhesión y el procedimiento de reclamos.",
       "como_leerla": "Entra por el rubro de tu negocio y revisa las alertas y procedimientos colectivos publicados: muestran qué está fiscalizando el servicio ahora, que es mejor predictor de tu riesgo que la lectura abstracta de la ley.",
       "nota": "Deberes de información, retracto, garantía y reclamos.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02",
+      "last_error": "2026-12-02: red: timed out"
     },
     {
       "id": "sernatur",
@@ -1026,7 +1030,7 @@
       "title": "Registro de prestadores de servicios turísticos",
       "locator": "https://www.sernatur.cl/",
       "authority": "Servicio Nacional de Turismo",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial",
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-10-turismo-y-registros-sectoriales",
@@ -1039,7 +1043,7 @@
       "que_contiene": "Administra el registro obligatorio de prestadores de servicios turísticos, las categorías de servicio y las normas técnicas aplicables, en particular al turismo aventura.",
       "como_leerla": "Si tu actividad es turismo aventura, ve directo a las normas técnicas de seguridad: definen personal, equipamiento y procedimientos, y su incumplimiento es el riesgo mayor del modelo.",
       "nota": "Inscripción, categorías y normas técnicas.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "sicex",
@@ -1051,7 +1055,7 @@
       "title": "Ventanilla única de comercio exterior",
       "locator": "https://www.sicexchile.cl/",
       "authority": "Sistema Integrado de Comercio Exterior",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-18-comercio-exterior-e-internacionalizacion",
         "curriculum/part-18-comercio-exterior-e-internacionalizacion/class-04-importacion-de-bienes-a-chile",
@@ -1062,7 +1066,7 @@
       "que_contiene": "Integra en una sola plataforma los trámites de los servicios que intervienen en una operación de comercio exterior, con el estado de cada visación.",
       "como_leerla": "Úsala para descubrir qué servicios intervienen en tu producto antes de embarcar. La mercancía detenida en puerto esperando una visación es el costo típico de no haber hecho esta consulta a tiempo.",
       "nota": "Trámites y visaciones de los servicios públicos.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "sii-carpeta",
@@ -1074,7 +1078,7 @@
       "title": "Carpeta Tributaria Electrónica",
       "locator": "https://zeus.sii.cl/dii_doc/carpeta_tributaria/html/generar_carpeta.htm",
       "authority": "Servicio de Impuestos Internos",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-06-constitucion-formal-de-la-empresa-en-chile/class-10-obtencion-y-resguardo-de-documentos-societarios",
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin",
@@ -1105,7 +1109,7 @@
       "que_contiene": "Permite generar el expediente que acredita la situación tributaria de la empresa: inicio de actividades, régimen, declaraciones presentadas y timbraje.",
       "como_leerla": "Es el documento que pedirán banco, inversionista y comprador. Genera una hoy aunque no la necesites: lo que muestre es exactamente lo que verá un tercero al evaluarte.",
       "nota": "Acreditación de situación tributaria ante terceros.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "sii-f22",
@@ -1117,7 +1121,7 @@
       "title": "Formulario 22 y Operación Renta",
       "locator": "https://www.sii.cl/ayudas/formularios/3094-form22-3097.html",
       "authority": "Servicio de Impuestos Internos",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin",
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-13-operacion-renta-f22-y-declaraciones-juradas"
@@ -1126,7 +1130,7 @@
       "que_contiene": "Publica el formulario anual de renta, sus instrucciones línea por línea y las declaraciones juradas que deben presentarse antes de él.",
       "como_leerla": "Empieza por el calendario de declaraciones juradas, no por el formulario: una jurada omitida genera observación y retiene la devolución aunque el F22 esté bien.",
       "nota": "Formulario anual y normativa relacionada.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "sii-new",
@@ -1138,7 +1142,7 @@
       "title": "Nuevos contribuyentes, inicio de actividades y DTE",
       "locator": "https://www.sii.cl/ayudas/nuevos_contribuyentes/boleta-vys-facturador.html",
       "authority": "Servicio de Impuestos Internos",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial",
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-01-que-es-una-empresa-y-como-crea-valor",
@@ -1245,7 +1249,7 @@
       "que_contiene": "Reúne el circuito completo del contribuyente nuevo: obtención de RUT, declaración de inicio de actividades, elección de códigos de actividad económica y habilitación para emitir documentos tributarios electrónicos.",
       "como_leerla": "Sepáralo en dos actos distintos que la página trata seguidos: el RUT identifica, el inicio de actividades habilita. Lo que te bloquea para facturar casi siempre está en el segundo, no en el primero.",
       "nota": "RUT, inicio de actividades, boletas y facturas.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "sii-rcv",
@@ -1257,7 +1261,7 @@
       "title": "Registro de Compras y Ventas",
       "locator": "https://www.sii.cl/destacados/f29/registrocompraventas.htm",
       "authority": "Servicio de Impuestos Internos",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin",
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-09-iva-debito-credito-y-hechos-gravados",
@@ -1270,7 +1274,7 @@
       "que_contiene": "Explica cómo el SII consolida los documentos tributarios electrónicos recibidos y emitidos, y cómo esa consolidación propone la declaración mensual de IVA.",
       "como_leerla": "Fíjate en los plazos de aceptación o reclamo de una factura recibida: la página los trata como un detalle operativo, pero dejarlos vencer equivale a aceptar la factura con efecto tributario y mérito ejecutivo.",
       "nota": "Base para el control del IVA.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "sii-rent",
@@ -1282,7 +1286,7 @@
       "title": "Regímenes tributarios · Operación Renta 2026",
       "locator": "https://www.sii.cl/destacados/renta/2026/intermediarios/regimenes_tributarios/",
       "authority": "Servicio de Impuestos Internos",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-05-diseno-societario-y-gobierno-inicial/class-07-comparacion-juridica-para-elegir-forma-societaria",
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin",
@@ -1303,7 +1307,7 @@
       "que_contiene": "Compara los regímenes vigentes: requisitos de ingreso y permanencia, tipo de propietarios admitidos, forma de determinar la base imponible y cómo se imputa el crédito contra los impuestos finales de los dueños.",
       "como_leerla": "Lee primero la columna de requisitos de propietarios: descarta regímenes antes de comparar tasas. Las tasas cambian por ley y por período transitorio, así que anota la fecha de consulta junto a cada cifra que uses.",
       "nota": "Pro Pyme General, Transparente, General y renta presunta.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "sii-circular-53",
@@ -1315,7 +1319,7 @@
       "title": "Circular 53 de 2025: tasa transitoria de IDPC y de PPM del régimen Pro Pyme",
       "locator": "https://www.sii.cl/normativa_legislacion/circulares/2025/circu53.pdf",
       "authority": "Servicio de Impuestos Internos",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-05-seleccion-de-regimen-tributario",
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-06-pro-pyme-general",
@@ -1325,7 +1329,7 @@
       "que_contiene": "Instruye la rebaja transitoria del IDPC Pro Pyme a 12,5 % en 2025 a 2027 y a 15 % en 2028, la rebaja a la mitad de los PPM, el factor de crédito por año y el requisito de cotización de la Ley 21.735.",
       "como_leerla": "Parte por el cuadro de año comercial, cotización y tasa: la tasa rebajada depende de que la cotización del empleador siga el calendario. Anota qué parte aplica al régimen general y cuál solo al Pro Pyme del N.º 3 de la letra D) del art. 14.",
       "nota": "Precede a la Ley 21.850: no incorpora sus cambios de 2027 a 2029.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "chileatiende-cotizacion-empleador",
@@ -1341,11 +1345,12 @@
       "used_in": [
         "curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-07-cotizaciones-previsionales-y-seguridad-social"
       ],
-      "status": "verificada",
+      "status": "pendiente",
       "que_contiene": "Calendario de la cotización adicional de cargo del empleador desde agosto de 2025 hasta 2033, con su reparto entre cuenta individual, cotización de rentabilidad protegida y Seguro Social.",
       "como_leerla": "El porcentaje rige desde la remuneración de agosto de cada año y no desde la fecha de pago. Presupuesta el costo de planilla con el tramo vigente en cada mes y no con el porcentaje del año anterior.",
       "nota": "Complementa la Ley 21.735; revisar el texto en BCN para cálculos de planilla.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02",
+      "last_error": "2026-12-02: HTTP 403"
     },
     {
       "id": "sma",
@@ -1357,17 +1362,16 @@
       "title": "Fiscalización y sanción ambiental",
       "locator": "https://portal.sma.gob.cl/",
       "authority": "Superintendencia del Medio Ambiente",
-      "accessed": "2026-09-01",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial",
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-13-medio-ambiente-sea-sma-y-permisos-sectoriales"
       ],
-      "status": "pendiente",
+      "status": "verificada",
       "que_contiene": "Fiscaliza el cumplimiento de las resoluciones de calificación ambiental y de las normas de emisión, y publica procedimientos sancionatorios y programas de cumplimiento.",
       "como_leerla": "Revisa los procedimientos sancionatorios de tu sector: muestran qué incumplimientos se persiguen en la práctica y con qué evidencia, que es más útil que la lectura general de la norma.",
       "nota": "Cumplimiento de RCA y normas ambientales.",
-      "last_checked": "2026-11-05",
-      "last_error": "2026-11-05: red: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "startupchile",
@@ -1379,7 +1383,7 @@
       "title": "Aceleración de startups",
       "locator": "https://startupchile.org/",
       "authority": "Start-Up Chile · CORFO",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-16-financiamiento-banca-fondos-e-inversion",
         "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-08-start-up-chile-y-ecosistema-emprendedor",
@@ -1390,7 +1394,7 @@
       "que_contiene": "Describe los programas de aceleración, sus cohortes, el aporte que entregan y las contrapartidas exigidas en permanencia, reporte y actividades.",
       "como_leerla": "Evalúa el programa por la red y la validación que aporta, no por el monto. La contrapartida de permanencia tiene costo operativo real y debe compararse contra lo que la empresa necesita en su etapa.",
       "nota": "Programas, cohortes y contrapartidas.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "subtel",
@@ -1402,7 +1406,7 @@
       "title": "Concesiones y permisos de telecomunicaciones",
       "locator": "https://www.subtel.gob.cl/",
       "authority": "Subsecretaría de Telecomunicaciones",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial",
         "curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-09-telecomunicaciones-y-subtel",
@@ -1413,7 +1417,7 @@
       "que_contiene": "Detalla qué servicios de telecomunicaciones requieren concesión, permiso o licencia, y el procedimiento y plazos de cada figura.",
       "como_leerla": "Califica tu servicio por su naturaleza técnica, no por cómo lo llamas comercialmente. Revender conectividad o instalar redes para terceros suele exigir habilitación aunque el negocio se presente como servicio digital.",
       "nota": "Servicios limitados, concesiones y registro de proveedores.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "superir",
@@ -1425,14 +1429,14 @@
       "title": "Ley 20.720 · reorganización y liquidación",
       "locator": "https://www.superir.gob.cl/",
       "authority": "Superintendencia de Insolvencia y Reemprendimiento",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [],
       "status": "verificada",
       "que_contiene": "Explica los procedimientos concursales de la Ley 20.720 —reorganización y liquidación de empresa deudora—, los requisitos de cada uno, el rol del veedor y del liquidador, y el boletín concursal.",
       "como_leerla": "Léela antes de la crisis, no durante: la reorganización exige llegar con caja para sostener el procedimiento. Consulta además el boletín concursal para verificar la situación de clientes y proveedores críticos.",
       "nota": "Procedimientos concursales, veedores y liquidadores.",
       "unused_reason": "Declarada en el catalogo del repositorio pero no citada por ninguna clase ni parte. Se conserva porque el catalogo la ofrece como fuente de consulta; no se elimina sin decision editorial.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "suseso",
@@ -1444,7 +1448,7 @@
       "title": "Seguridad y salud en el trabajo · Ley 16.744",
       "locator": "https://www.suseso.cl/",
       "authority": "Superintendencia de Seguridad Social",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-12-ley-16-744-y-seguro-de-accidentes",
         "curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-13-decreto-44-y-gestion-preventiva-de-riesgos"
@@ -1454,7 +1458,7 @@
       "como_leerla": "Busca el compendio de normas del seguro cuando necesites saber qué debe documentar tu empresa. La cotización adicional es la traducción económica de tu gestión preventiva: ahí se ve si la matriz de riesgos sirve o es papel.",
       "nota": "Normativa de accidentes del trabajo y enfermedades profesionales.",
       "unused_reason": "Declarada en el catalogo del repositorio pero no citada por ninguna clase ni parte. Se conserva porque el catalogo la ofrece como fuente de consulta; no se elimina sin decision editorial.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "cmf-alertas",
@@ -1466,7 +1470,7 @@
       "title": "Alertas sobre entidades y plataformas de inversión no supervisadas",
       "locator": "https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48784.html",
       "authority": "Comisión para el Mercado Financiero",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-13-data-room-y-due-diligence-de-inversion"
       ],
@@ -1474,7 +1478,7 @@
       "que_contiene": "Publica alertas sobre personas o entidades que podrían captar fondos o prestar servicios financieros o de inversión sin la autorización o inscripción exigible, y orienta a verificar identidad y supervisión antes de operar.",
       "como_leerla": "Úsala como una comprobación de debida diligencia y no como sentencia: que una entidad aparezca en una alerta exige detenerse, confirmar autorización y pedir evidencia; la ausencia de alerta tampoco prueba legitimidad ni solvencia.",
       "nota": "Verificación chilena de autorización, registro y alertas de inversión.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "doj-celsius",
@@ -1486,7 +1490,7 @@
       "title": "Celsius: declaración de culpabilidad y sentencia del fundador",
       "locator": "https://www.justice.gov/usao-sdny/pr/founder-celsius-sentenced-12-years-fraud-and-market-manipulation",
       "authority": "Departamento de Justicia de Estados Unidos",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-12-escenarios-base-estres-y-supervivencia",
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-01-mapa-integral-de-riesgos",
@@ -1498,7 +1502,7 @@
       "que_contiene": "Registra que Alexander Mashinsky se declaró culpable en diciembre de 2024 y fue sentenciado en mayo de 2025, y describe hallazgos sobre sostenibilidad de rendimientos, liquidez, uso de depósitos y comunicación de riesgos.",
       "como_leerla": "Distingue los hechos reconocidos en la declaración de culpabilidad y considerados en la sentencia de las reglas aplicables a una empresa chilena. El aprendizaje empresarial es probar la fuente del rendimiento, el calce de liquidez y la evidencia detrás de cada comunicación.",
       "nota": "Fuente penal oficial sobre Celsius; no reemplaza el análisis regulatorio chileno.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "doj-ftx",
@@ -1510,7 +1514,7 @@
       "title": "FTX y Alameda: condena y sentencia de Samuel Bankman-Fried",
       "locator": "https://www.justice.gov/archives/opa/pr/samuel-bankman-fried-sentenced-25-years-his-orchestration-multiple-fraudulent-schemes",
       "authority": "Departamento de Justicia de Estados Unidos",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-05-diseno-societario-y-gobierno-inicial/class-12-conflictos-de-interes-y-partes-relacionadas",
         "curriculum/part-08-contabilidad-y-estados-financieros/class-09-conciliacion-bancaria",
@@ -1524,7 +1528,7 @@
       "que_contiene": "Resume la condena dictada tras juicio y la sentencia de marzo de 2024, incluidos hechos acreditados sobre fondos de clientes, privilegios de Alameda, información financiera y ocultamiento a clientes, inversionistas y prestamistas.",
       "como_leerla": "Úsala para estudiar segregación de fondos, partes relacionadas, autorización, tesorería y evidencia de gobierno. No copies tipos penales ni reglas estadounidenses a Chile: contrasta cada obligación local con contrato, actividad y norma chilena aplicable.",
       "nota": "Fuente penal oficial sobre FTX/Alameda y estado procesal concluido en sentencia.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "doj-onecoin",
@@ -1536,7 +1540,7 @@
       "title": "OneCoin: sentencia del cofundador Karl Sebastian Greenwood",
       "locator": "https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison",
       "authority": "Departamento de Justicia de Estados Unidos",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-13-data-room-y-due-diligence-de-inversion",
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-02-controles-preventivos-detectivos-y-correctivos",
@@ -1546,7 +1550,7 @@
       "que_contiene": "Documenta la sentencia de septiembre de 2023 de un cofundador y describe la comercialización multinivel de un producto presentado como criptomoneda, mientras la otra cofundadora permanecía prófuga a la fecha de la fuente.",
       "como_leerla": "Separa el estado procesal de cada persona. Para debida diligencia, verifica existencia y funcionamiento del producto, infraestructura, posibilidad real de transar, modelo comercial, gobierno y evidencia independiente antes de evaluar promesas de rentabilidad.",
       "nota": "Fuente penal oficial sobre OneCoin con estados procesales diferenciados.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "doj-terra",
@@ -1558,7 +1562,7 @@
       "title": "Terraform, UST y LUNA: declaración de culpabilidad y sentencia de Do Kwon",
       "locator": "https://www.justice.gov/usao-sdny/pr/crypto-enabled-fraudster-sentenced-orchestrating-40-billion-fraud",
       "authority": "Departamento de Justicia de Estados Unidos",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-12-escenarios-base-estres-y-supervivencia",
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-01-mapa-integral-de-riesgos",
@@ -1570,7 +1574,7 @@
       "que_contiene": "Registra la declaración de culpabilidad de agosto de 2025 y la sentencia de diciembre de 2025, y describe hechos sobre el funcionamiento comunicado de UST, intervenciones no reveladas y respuesta posterior a la pérdida de estabilidad.",
       "como_leerla": "Úsala para someter a estrés el mecanismo del producto, sus dependencias, incentivos, liquidez y comunicación. La sentencia estadounidense acredita conducta en ese proceso; no crea por sí sola una regla jurídica aplicable en Chile.",
       "nota": "Fuente penal oficial sobre Terraform, TerraUSD/UST y LUNA.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "fiscalia-ac-inversions",
@@ -1582,7 +1586,7 @@
       "title": "AC Inversions: reformalización y peritajes contables de la investigación",
       "locator": "https://www.fiscaliadechile.cl/actualidad/noticias/regionales/caso-ac-inversions-fiscalia-de-alta-complejidad-reformalizo",
       "authority": "Ministerio Público de Chile",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-13-data-room-y-due-diligence-de-inversion",
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-02-controles-preventivos-detectivos-y-correctivos",
@@ -1592,7 +1596,7 @@
       "que_contiene": "Informa la reformalización de febrero de 2018 y los resultados entonces atribuidos por la Fiscalía a peritajes contables sobre captación y perjuicio en la investigación por estafa, infracción a la Ley de Bancos y lavado de activos.",
       "como_leerla": "Es una fuente de investigación y reformalización, no una sentencia. Sirve para diseñar verificaciones chilenas sobre captación, contratos, cuentas receptoras, autorización para operar, procedencia del rendimiento y peritaje contable sin anticipar conclusiones penales.",
       "nota": "Fuente oficial chilena sobre una etapa investigativa del caso AC Inversions.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "sec-madoff-controls",
@@ -1617,8 +1621,8 @@
       "que_contiene": "Explica controles adoptados después del caso Madoff, entre ellos custodia independiente, exámenes sorpresa, revisión por terceros y confirmación de que los activos informados existen.",
       "como_leerla": "Toma los principios de independencia, confirmación y separación de custodia como aprendizaje de control. Sus exigencias concretas pertenecen al marco estadounidense y no deben presentarse como obligaciones chilenas sin una norma local aplicable.",
       "nota": "Controles oficiales derivados del caso Madoff; alcance regulatorio estadounidense.",
-      "last_checked": "2026-11-05",
-      "last_error": "2026-11-05: HTTP 403"
+      "last_checked": "2026-12-02",
+      "last_error": "2026-12-02: HTTP 403"
     },
     {
       "id": "fda-medvi",
@@ -1630,7 +1634,7 @@
       "title": "MEDVi, LLC dba MEDVi: Warning Letter MARCS-CMS 721455",
       "locator": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/medvi-llc-dba-medvi-721455-02202026",
       "authority": "U.S. Food and Drug Administration",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-13-empresa-tradicional-digital-y-habilitada-por-ia",
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-12-publicidad-afiliacion-y-contenido",
@@ -1646,7 +1650,7 @@
       "que_contiene": "Carta de advertencia fechada el 20 de febrero de 2026, dirigida a MEDVi, LLC dba MEDVi, sobre claims y rotulado observados por FDA en medvi.io durante diciembre de 2025.",
       "como_leerla": "Distingue lo que FDA observó y calificó como misbranding de cualquier conclusión penal o de falsificación. Registra destinatario, dominio, claims, normas citadas, plazo de respuesta y medidas advertidas sin ampliar su alcance.",
       "nota": "Actuación regulatoria primaria sobre MEDVi; una warning letter no se presenta como sentencia judicial.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "fda-compounding",
@@ -1658,7 +1662,7 @@
       "title": "Compounding and the FDA: Questions and Answers",
       "locator": "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers",
       "authority": "U.S. Food and Drug Administration",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-13-data-room-y-due-diligence-de-inversion",
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-02-controles-preventivos-detectivos-y-correctivos"
@@ -1667,7 +1671,7 @@
       "que_contiene": "Explica por qué algunos pacientes necesitan medicamentos compounded, que estos no son aprobados por FDA, en qué difieren de los genéricos aprobados y cómo se distribuye la supervisión de compounders.",
       "como_leerla": "Usa sus categorías literalmente: compounded no significa counterfeit ni generic. Que un producto no esté aprobado implica que FDA no verificó antes de comercializar su seguridad, eficacia y calidad, no que sea automáticamente falso.",
       "nota": "Definiciones regulatorias primarias para evitar equivalencias farmacéuticas incorrectas.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "fda-counterfeit",
@@ -1679,7 +1683,7 @@
       "title": "Counterfeit Medicine",
       "locator": "https://www.fda.gov/drugs/buying-using-medicine-safely/counterfeit-medicine",
       "authority": "U.S. Food and Drug Administration",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-13-data-room-y-due-diligence-de-inversion",
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-02-controles-preventivos-detectivos-y-correctivos"
@@ -1688,7 +1692,7 @@
       "que_contiene": "Define los medicamentos counterfeit como productos falsos o falsificados que se hacen pasar por auténticos y pueden contener ingredientes equivocados, cantidades incorrectas, ningún principio activo u otras sustancias dañinas.",
       "como_leerla": "Contrasta identidad y autenticidad del producto con su vía regulatoria. Un compounded puede ser legítimamente preparado sin aprobación previa; un counterfeit se presenta falsamente como auténtico. No intercambies ambas categorías.",
       "nota": "Definición primaria de falsificación farmacéutica y señales de riesgo.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "fda-glp1-unapproved",
@@ -1700,7 +1704,7 @@
       "title": "FDA's Concerns with Unapproved GLP-1 Drugs Used for Weight Loss",
       "locator": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
       "authority": "U.S. Food and Drug Administration",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-12-agentes-de-ia-con-humano-en-el-circuito",
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-02-controles-preventivos-detectivos-y-correctivos"
@@ -1709,7 +1713,7 @@
       "que_contiene": "Describe riesgos y señales de alerta de versiones no aprobadas de GLP-1, incluidos claims de equivalencia, dosificación, almacenamiento, formas salinas, productos fraudulentos y reportes de eventos adversos.",
       "como_leerla": "Separa riesgos generales del mercado de una imputación a una empresa concreta. Usa la carta específica de MEDVi para atribuciones del caso y esta página para el contexto farmacéutico y de telehealth.",
       "nota": "Contexto vigente de FDA sobre GLP-1 no aprobados; contenido actualizado al 1 de octubre de 2026.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "medvi-response",
@@ -1721,7 +1725,7 @@
       "title": "MEDVi statement in response to external speculation",
       "locator": "https://home.medvi.org/communication",
       "authority": "MEDVi · versión corporativa",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-13-empresa-tradicional-digital-y-habilitada-por-ia",
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-12-publicidad-afiliacion-y-contenido",
@@ -1734,7 +1738,7 @@
       "que_contiene": "Declaración corporativa del 8 de abril de 2026 sobre la carta FDA, un supuesto sitio de afiliado, publicidad con posibles médicos generados por IA, correcciones y estructura de proveedores clínicos y farmacias.",
       "como_leerla": "Trátala como la versión de MEDVi, no como verificación independiente. Contrasta cada afirmación con el destinatario y contenido de la carta FDA, archivos del sitio, contratos, responsables y evidencia de las medidas correctivas.",
       "nota": "Fuente corporativa identificada expresamente como respuesta de la empresa.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "nyt-medvi-profile",
@@ -1760,8 +1764,8 @@
       "que_contiene": "Perfil empresarial que declara acceso del New York Times a estados financieros y contrapartes, y documenta capital inicial, tiempo de construcción, ventas, margen, herramientas de IA, contratistas y proveedores externos.",
       "como_leerla": "Distingue cifras verificadas por el medio, afirmaciones del fundador y proyecciones. La meta de US$1.800 millones es una proyección de ventas, no valoración; dos empleados no significa dos ejecutores de toda la cadena.",
       "nota": "Periodismo reconocido sobre el modelo operativo; la URL accesible reproduce el artículo del New York Times.",
-      "last_checked": "2026-11-05",
-      "last_error": "2026-11-05: HTTP 403"
+      "last_checked": "2026-12-02",
+      "last_error": "2026-12-02: HTTP 403"
     },
     {
       "id": "futurism-medvi",
@@ -1773,7 +1777,7 @@
       "title": "Look Out for AI-Generated Ozempic!",
       "locator": "https://futurism.com/medvi-ai-ozempic",
       "authority": "Futurism · investigación periodística",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-12-publicidad-afiliacion-y-contenido",
         "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-13-data-room-y-due-diligence-de-inversion",
@@ -1783,7 +1787,7 @@
       "que_contiene": "Investigación publicada el 29 de mayo de 2025 sobre imágenes de pacientes, anuncios, logos de medios, testimonios y profesionales presentados en el sitio de MEDVi, con metodología y ejemplos rastreados.",
       "como_leerla": "Atribuye cada hallazgo al medio y conserva la diferencia entre evidencia reproducida, inferencia periodística y acusación de terceros. Contrástala con la respuesta posterior de MEDVi y con la actuación primaria de FDA.",
       "nota": "Fuente periodística de investigación; no sustituye un hallazgo regulatorio o judicial.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "uaf",
@@ -1795,7 +1799,7 @@
       "title": "Sujetos obligados · Ley 19.913",
       "locator": "https://www.uaf.cl/es-cl/sujetos-obligados/sector-privado/quienes-deben-reportar",
       "authority": "Unidad de Análisis Financiero",
-      "accessed": "2026-11-05",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-06-constitucion-formal-de-la-empresa-en-chile/class-13-cuenta-bancaria-empresarial-y-debida-diligencia-bancaria",
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial",
@@ -1809,7 +1813,7 @@
       "que_contiene": "Enumera los sectores obligados a reportar, las obligaciones que se activan —designar oficial de cumplimiento, mantener registros, reportar ROS y ROE— y los umbrales aplicables.",
       "como_leerla": "Busca tu actividad en la lista literal antes de asumir que no te aplica: inmobiliarias, casas de cambio, corredores y varias actividades con manejo de efectivo entran sin ser instituciones financieras.",
       "nota": "Quiénes deben reportar operaciones sospechosas y en efectivo.",
-      "last_checked": "2026-11-05"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-20169-bcn",
@@ -1821,7 +1825,7 @@
       "title": "Ley 20.169 — Regula la competencia desleal",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=258377",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-07-competidores-directos-indirectos-y-sustitutos",
         "curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-12-contratos-con-proveedores-criticos"
@@ -1830,7 +1834,7 @@
       "que_contiene": "Define el acto de competencia desleal como la conducta contraria a la buena fe o a las buenas costumbres que, por medios ilegítimos, persigue desviar clientela; enumera conductas particulares y las acciones de cesación, declaración, remoción de efectos e indemnización.",
       "como_leerla": "La enumeración del artículo 4 no es taxativa y no menciona expresamente la obtención de secretos, que se trata en la ley de propiedad industrial y en el Código Penal. Úsala para inducción a incumplir contratos, engaño y denigración, y para ejercer acciones civiles.",
       "nota": "Competencia desleal: conductas y acciones. Última versión 04-07-2019.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "dfl4-propiedad-industrial-bcn",
@@ -1842,7 +1846,7 @@
       "title": "DFL 4 de 2022 — Texto refundido de la Ley 19.039 de Propiedad Industrial",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1179684",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-08-licencias-royalties-y-propiedad-intelectual",
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-07-switching-costs-marca-datos-y-propiedad-intelectual",
@@ -1856,7 +1860,7 @@
       "que_contiene": "Fija el texto vigente de la ley de propiedad industrial. Sus artículos 86 a 88 definen el secreto comercial por tres requisitos copulativos, describen qué constituye su violación y remiten a las acciones de observancia del Título X.",
       "como_leerla": "Lee primero el artículo 86: sin las medidas razonables de reserva que exige, la información puede no calificar como secreto comercial. El artículo 87 exige ánimo de provecho propio o ajeno, o de perjudicar al poseedor; no basta con haber accedido.",
       "nota": "Secreto comercial: definición, violación y acciones.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "codigo-penal-secreto-comercial-bcn",
@@ -1868,7 +1872,7 @@
       "title": "Código Penal — Artículos 284 a 284 sexies (secreto comercial)",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-05-nda-y-confidencialidad",
         "curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-11-patentes-disenos-y-secretos-empresariales",
@@ -1879,7 +1883,7 @@
       "que_contiene": "Tipifica el acceso a un secreto comercial mediante intromisión indebida, su revelación por quien tenía un deber de confidencialidad profesional, contractual o laboral, su aprovechamiento económico, y excluye el uso de la experiencia y competencias legítimamente adquiridas.",
       "como_leerla": "Distingue quién se introduce (artículo 284), quién viola un deber (284 bis) y quién usa lo obtenido (284 ter). El artículo 284 quinquies protege al trabajador que ejerce su oficio; el 284 sexies remite a la ley de propiedad industrial para definir el secreto.",
       "nota": "Delitos contra el secreto comercial. Versión consultada: 20-08-2026.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-21595-bcn",
@@ -1891,7 +1895,7 @@
       "title": "Ley 21.595 — Ley de Delitos Económicos",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1195119",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-04-ley-21-595-de-delitos-economicos",
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-05-modelo-de-prevencion-de-delitos"
@@ -1900,7 +1904,7 @@
       "que_contiene": "Clasifica los delitos económicos en categorías y fija reglas de determinación de penas. Su artículo 2 incluye entre los de segunda categoría los artículos 284, 284 bis y 284 ter del Código Penal cuando se cometen en ejercicio de un cargo en una empresa o en su beneficio.",
       "como_leerla": "Úsala para saber cuándo la obtención o el uso de secretos comerciales deja de ser un problema individual y pasa a ser un riesgo para la empresa. Revisa en la versión vigente las categorías y las remisiones antes de aplicarla a un caso.",
       "nota": "Delitos económicos. Versión consultada: 29-09-2025.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-21459-bcn",
@@ -1912,7 +1916,7 @@
       "title": "Ley 21.459 — Delitos informáticos",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1177743",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-14-respuesta-a-incidentes-y-evidencia",
         "curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-03-dominio-correo-identidad-y-accesos",
@@ -1923,7 +1927,7 @@
       "que_contiene": "Tipifica el ataque a la integridad de un sistema, el acceso ilícito, la interceptación ilícita, el ataque a datos, la falsificación y el fraude informáticos, la receptación de datos y las circunstancias agravantes, además de reglas de investigación.",
       "como_leerla": "El acceso ilícito exige superar barreras técnicas o excederse de la autorización; no cubre el uso indebido por quien accede con permiso. «Espionaje informático» es una categoría de estudio, no el nombre de un delito de esta ley.",
       "nota": "Acceso, interceptación y receptación de datos. Versión consultada: 01-04-2025.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "codigo-trabajo-reserva-bcn",
@@ -1935,7 +1939,7 @@
       "title": "Código del Trabajo — Artículos 154 ter y 160 (reserva y causales)",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-02-contrato-de-trabajo-y-clausulas-esenciales",
         "curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-14-termino-de-contrato-y-documentacion-de-salida"
@@ -1944,7 +1948,7 @@
       "que_contiene": "El artículo 154 ter obliga al empleador a mantener reserva de la información privada del trabajador; el artículo 160 enumera causales de término sin indemnización, entre ellas la falta de probidad y las negociaciones prohibidas por escrito dentro del giro del negocio.",
       "como_leerla": "El Código no enumera expresamente la revelación de secretos entre las letras del número 1 del artículo 160. Por eso conviene escribir el deber de reserva en el contrato y en el reglamento interno, y consultar a un abogado laboralista antes de invocar una causal.",
       "nota": "Reserva de datos del trabajador y causales de término. Versión consultada: 23-07-2026.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "crs-economic-espionage-act",
@@ -1956,7 +1960,7 @@
       "title": "Stealing Trade Secrets and Economic Espionage: An Overview of the Economic Espionage Act (R42681)",
       "locator": "https://www.everycrsreport.com/reports/R42681.html",
       "authority": "Congressional Research Service",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-13-post-mortem-y-aprendizaje-organizacional"
       ],
@@ -1964,7 +1968,7 @@
       "que_contiene": "Explica la Economic Espionage Act de 1996 y su distinción entre el espionaje económico en beneficio de un Estado extranjero (18 U.S.C. § 1831) y el robo de secretos comerciales con fin comercial (§ 1832), con sanciones y reformas posteriores.",
       "como_leerla": "Es derecho estadounidense: sirve para entender el vocabulario y la distinción conceptual, no como norma aplicable en Chile. La página es una copia pública del informe; su fecha de actualización figura en el encabezado.",
       "nota": "Espionaje económico y robo de secretos comerciales en EE. UU.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "doj-coca-cola-secretos",
@@ -1976,16 +1980,15 @@
       "title": "Condena de una ex asistente de Coca-Cola por conspirar para robar secretos comerciales (2007)",
       "locator": "https://www.justice.gov/archive/usao/gan/press/2007/02-02-07.pdf",
       "authority": "Departamento de Justicia de EE. UU.",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-13-post-mortem-y-aprendizaje-organizacional"
       ],
-      "status": "pendiente",
+      "status": "verificada",
       "que_contiene": "Comunicado archivado de la fiscalía federal de Atlanta sobre el veredicto contra una ex asistente administrativa de Coca-Cola por conspirar para robar y vender secretos comerciales de la empresa, con la investigación encubierta del FBI.",
       "como_leerla": "Es un caso de amenaza interna con acceso cotidiano. Los detalles de quién alertó a la empresa provienen de la cobertura de prensa del juicio y deben contrastarse con el comunicado, cuyo PDF archivado no se pudo abrir en esta consulta.",
       "nota": "Caso histórico de amenaza interna.",
-      "last_checked": "2026-11-12",
-      "last_error": "PDF archivado devolvió 403 o descarga al consultarlo; contenido contrastado solo por resultados de búsqueda"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "doj-kolon-dupont-kevlar",
@@ -1997,7 +2000,7 @@
       "title": "Kolon Industries se declara culpable de conspirar para robar secretos de DuPont sobre Kevlar (2015)",
       "locator": "https://www.justice.gov/usao-edva/pr/kolon-industries-inc-pleads-guilty-conspiring-steal-dupont-trade-secrets-involving",
       "authority": "Departamento de Justicia de EE. UU.",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-13-post-mortem-y-aprendizaje-organizacional"
       ],
@@ -2005,7 +2008,7 @@
       "que_contiene": "Relata que entre junio de 2006 y febrero de 2009 una empresa conspiró con ex empleados de DuPont para obtener secretos de fabricación de Kevlar, y que fue sentenciada el 30-04-2015 a US$ 85 millones de multa y US$ 275 millones de restitución.",
       "como_leerla": "Muestra que contratar a personas con conocimiento de otra empresa puede ser el canal de transferencia indebida. Es un acuerdo de culpabilidad de una empresa; no extiende responsabilidad a terceros que no aparecen en la declaración de hechos.",
       "nota": "Caso histórico de contratación de ex empleados.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "doj-levandowski-waymo",
@@ -2017,7 +2020,7 @@
       "title": "Ex ejecutivo de Uber condenado a 18 meses por robo de secretos comerciales de Google (2020)",
       "locator": "https://www.justice.gov/usao-ndca/pr/former-uber-executive-sentenced-18-months-jail-trade-secret-theft-google",
       "authority": "Departamento de Justicia de EE. UU.",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-13-post-mortem-y-aprendizaje-organizacional"
       ],
@@ -2025,7 +2028,7 @@
       "que_contiene": "Informa que el 04-08-2020 un ex ingeniero se declaró culpable y fue sentenciado a 18 meses por descargar en 2016 archivos del programa de autos autónomos de su empleador al prepararse para irse, con multa y restitución.",
       "como_leerla": "Ilustra que la salida de personal es el momento de mayor riesgo de fuga. La condena corresponde a uno de los 33 cargos originales, por acuerdo de culpabilidad, y se refiere al hecho admitido, no al conjunto de la disputa entre las empresas.",
       "nota": "Caso histórico de fuga al salir un empleado.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "cnbc-nvidia-huang",
@@ -2037,7 +2040,7 @@
       "title": "Nvidia investigates CEO Jensen Huang's relationship with alleged Chinese spy (08-11-2026)",
       "locator": "https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html",
       "authority": "CNBC",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-05-diseno-societario-y-gobierno-inicial/class-12-conflictos-de-interes-y-partes-relacionadas",
         "curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-13-riesgo-de-proveedores-tecnologicos-y-saas",
@@ -2047,7 +2050,7 @@
       "que_contiene": "Reporta la comunicación del director ejecutivo al personal, la investigación independiente abierta por el directorio, las alegaciones atribuidas a agencias de inteligencia y a otros medios, la vinculación con un cliente llamado Megaspeed y la solicitud de tres comisiones del Congreso.",
       "como_leerla": "Es prensa y el caso sigue abierto: úsala para fijar quién afirma qué y cuándo, no como prueba. Separa lo declarado por la empresa de lo atribuido a fuentes, y verifica los comunicados oficiales de NVIDIA a medida que avance la investigación.",
       "nota": "Caso en desarrollo; consulta del 12-11-2026.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "nbc-nvidia-investigacion",
@@ -2059,7 +2062,7 @@
       "title": "Nvidia hires former acting U.S. attorney to probe Jensen Huang affair (10-11-2026)",
       "locator": "https://www.nbcnews.com/business/corporations/ex-prosecutor-probe-jensen-huang-chinese-spy-affair-nvidia-rcna608628",
       "authority": "NBC News",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-09-anticorrupcion-regalos-y-conflictos",
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-04-gestion-de-crisis-reputacional"
@@ -2068,7 +2071,7 @@
       "que_contiene": "Informa la contratación, por los directores independientes, de un ex fiscal federal interino y su estudio para investigar los hechos, la declaración del directorio, la continuidad del ejecutivo y la caída bursátil, y distingue lo que NBC confirmó de lo que no.",
       "como_leerla": "Distingue con cuidado entre lo que el medio confirma, lo que atribuye a sus fuentes y lo que otros medios reportaron sin confirmación de NBC. La mención de una investigación del FBI proviene de declaraciones del presidente, no de una declaración del FBI.",
       "nota": "Caso en desarrollo; consulta del 12-11-2026.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "nextgov-nvidia-contrainteligencia",
@@ -2080,7 +2083,7 @@
       "title": "Nvidia spying allegations test Washington's defenses against tech espionage (11-11-2026)",
       "locator": "https://www.nextgov.com/cybersecurity/2026/11/nvidia-spying-allegations-test-washingtons-defenses-against-tech-espionage/417170/",
       "authority": "Nextgov/FCW",
-      "accessed": "2026-11-12",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-01-mapa-integral-de-riesgos",
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-01-mapa-de-amenazas-y-escenarios-de-crisis"
@@ -2089,7 +2092,7 @@
       "que_contiene": "Analiza el apoyo de contrainteligencia del Estado a las empresas tecnológicas, recoge las posiciones de legisladores, funcionarios y ejecutivos, y subraya el rol de la cultura de reporte y de los equipos de seguridad para detectar aproximaciones antes del acceso.",
       "como_leerla": "Úsala para el enfoque defensivo y para ver qué apoyo estatal existe en Estados Unidos. Sus hechos sobre el caso son atribuciones y posiciones de parte; lo que no se informa figura como desconocido y no debe completarse con suposiciones.",
       "nota": "Análisis defensivo del caso; consulta del 12-11-2026.",
-      "last_checked": "2026-11-12"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-19496-bcn",
@@ -2101,7 +2104,7 @@
       "title": "Ley 19.496 — Protección de los derechos de los consumidores",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=61438",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-10-manufactura-y-venta-de-productos",
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-12-publicidad-afiliacion-y-contenido",
@@ -2127,7 +2130,7 @@
       "que_contiene": "Fija los derechos básicos del consumidor, la obligación de cumplir lo ofrecido (art. 12), la publicidad veraz (arts. 28 y 33), la seguridad del producto y el deber de informar a la autoridad los peligros descubiertos después de vender (arts. 45 a 49) y las funciones de fiscalización del SERNAC (art. 58).",
       "como_leerla": "Úsala para distinguir qué debe hacer un proveedor ante un producto riesgoso o una publicidad cuestionada de lo que solo conviene hacer. Lee el artículo completo en la versión vigente antes de aplicarlo a un caso concreto.",
       "nota": "Texto consolidado leído el 25-11-2026.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-19733-bcn",
@@ -2139,7 +2142,7 @@
       "title": "Ley 19.733 — Libertades de opinión e información y ejercicio del periodismo",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=186049",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-04-gestion-de-crisis-reputacional"
       ],
@@ -2147,7 +2150,7 @@
       "que_contiene": "Regula en el título IV el derecho de aclaración y rectificación de toda persona natural o jurídica ofendida o injustamente aludida por un medio de comunicación social: difusión gratuita, extensión máxima de mil palabras, prescripción a los veinte días y exclusión de las apreciaciones de crítica especializada (arts. 16 a 21).",
       "como_leerla": "Úsala para decidir si una publicación falsa de un medio permite exigir una aclaración y en qué plazo. No es una vía contra redes sociales de personas; consulta a un abogado sobre el alcance.",
       "nota": "Texto consolidado leído el 25-11-2026.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-20730-bcn",
@@ -2159,7 +2162,7 @@
       "title": "Ley 20.730 — Regula el lobby y las gestiones que representen intereses particulares",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1060115",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-10-adquisicion-de-competidores-o-capacidades"
       ],
@@ -2167,7 +2170,7 @@
       "que_contiene": "Define los sujetos pasivos (autoridades y funcionarios), obliga a registrar audiencias y reuniones y sanciona con multa a quien omite o falsea, al pedir una reunión, a nombre de quién gestiona y si recibe remuneración.",
       "como_leerla": "Úsala para ordenar las reuniones de la empresa con autoridades y para saber qué información debe entregar quien las solicita. Revisa en la norma si la autoridad concreta es sujeto pasivo.",
       "nota": "Texto consolidado leído el 25-11-2026.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "codigo-del-trabajo-bcn",
@@ -2179,7 +2182,7 @@
       "title": "Código del Trabajo (DFL 1 de 2002)",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-09-reglamento-interno-y-politicas",
         "curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-10-ley-karin-prevencion-denuncia-e-investigacion",
@@ -2191,7 +2194,7 @@
       "que_contiene": "Incluye el contenido del reglamento interno y el protocolo contra el acoso y la violencia (art. 154), el procedimiento de investigación de denuncias (art. 211-C), las causales de término y su comunicación (arts. 161 y 162), las prácticas antisindicales (arts. 289 y 291) y la prohibición de reemplazar a trabajadores en huelga (art. 345).",
       "como_leerla": "Úsalo para separar lo que el empleador debe hacer en un conflicto laboral de lo que solo conviene comunicar. Verifica siempre la versión vigente del artículo antes de citarlo.",
       "nota": "Texto consolidado leído el 25-11-2026.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-21643-bcn",
@@ -2203,7 +2206,7 @@
       "title": "Ley 21.643 — Prevención, investigación y sanción del acoso laboral, sexual y la violencia en el trabajo",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1200096",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-09-reglamento-interno-y-politicas",
         "curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-10-ley-karin-prevencion-denuncia-e-investigacion",
@@ -2213,7 +2216,7 @@
       "que_contiene": "Modifica el Código del Trabajo para exigir un protocolo de prevención, fija la investigación de las denuncias en treinta días y dispone su vigencia el primer día del sexto mes subsiguiente a su publicación.",
       "como_leerla": "Úsala para diseñar el protocolo y el procedimiento de investigación; la fecha de vigencia se calcula desde la publicación y debe comprobarse en el Diario Oficial.",
       "nota": "Texto leído el 25-11-2026; la fecha exacta de publicación se confirma en la ficha de la BCN.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-16744-bcn",
@@ -2225,7 +2228,7 @@
       "title": "Ley 16.744 — Seguro social contra riesgos de accidentes del trabajo y enfermedades profesionales",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=28650",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-12-ley-16-744-y-seguro-de-accidentes"
       ],
@@ -2233,7 +2236,7 @@
       "que_contiene": "Su artículo 76 obliga a denunciar los accidentes al organismo administrador, a informar de inmediato los fatales y graves a la Inspección del Trabajo y a la SEREMI de Salud y a suspender las faenas afectadas, con multa por incumplimiento.",
       "como_leerla": "Úsala para ordenar las primeras horas de un accidente grave: primero la persona, después los avisos exigidos y la comunicación. Las instrucciones de forma las imparte la Superintendencia de Seguridad Social.",
       "nota": "Texto consolidado leído el 25-11-2026.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-21131-bcn",
@@ -2245,7 +2248,7 @@
       "title": "Ley 21.131 — Establece pago a treinta días",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1127890",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-13-operaciones-compras-inventario-y-calidad/class-11-continuidad-de-proveedores-criticos",
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-05-fuga-de-caja-y-plan-de-30-dias",
@@ -2256,7 +2259,7 @@
       "que_contiene": "Sustituye el artículo 2 de la Ley 19.983: el saldo de la factura se paga en treinta días corridos desde su recepción y un plazo mayor exige acuerdo escrito inscrito en el registro del Ministerio de Economía.",
       "como_leerla": "Úsala para conocer qué plazo se puede prometer a un proveedor y qué debe constar por escrito al renegociar pagos.",
       "nota": "Texto leído el 25-11-2026.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-20720-bcn",
@@ -2268,7 +2271,7 @@
       "title": "Ley 20.720 — Reorganización y liquidación de empresas y personas",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1058072",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-09-ley-20-720-reorganizacion-y-liquidacion"
       ],
@@ -2276,7 +2279,7 @@
       "que_contiene": "Regula el procedimiento concursal de reorganización de la empresa deudora (art. 54) y define la protección financiera concursal, durante la cual no se puede solicitar ni declarar la liquidación ni iniciar ejecuciones.",
       "como_leerla": "Úsala para comprender la decisión de reorganizar y su efecto antes de comunicarla; la estrategia concreta la define un abogado de insolvencia.",
       "nota": "Texto consolidado leído el 25-11-2026; no se verificaron en esta pasada otros artículos de la ley.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-18045-bcn",
@@ -2288,7 +2291,7 @@
       "title": "Ley 18.045 — Ley de Mercado de Valores",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=29472",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-05-fuga-de-caja-y-plan-de-30-dias"
       ],
@@ -2296,7 +2299,7 @@
       "que_contiene": "Obliga a las entidades inscritas en el Registro de Valores a divulgar información esencial veraz, suficiente y oportuna (arts. 9 y 10).",
       "como_leerla": "Úsala solo si la empresa tiene valores inscritos; una empresa privada no está sujeta a este deber de divulgación por esta ley.",
       "nota": "Texto consolidado leído el 25-11-2026.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-21663-bcn",
@@ -2308,7 +2311,7 @@
       "title": "Ley 21.663 — Ley Marco de Ciberseguridad",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1202434",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-13-ley-marco-de-ciberseguridad-y-ciberhigiene-empresarial",
         "curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-14-respuesta-a-incidentes-y-evidencia",
@@ -2318,7 +2321,7 @@
       "que_contiene": "Define las instituciones comprendidas (servicios esenciales y operadores de importancia vital), el deber de reportar ciberincidentes al CSIRT Nacional con alerta a las tres horas, actualización a las setenta y dos y informe final a los quince días corridos (art. 9) y el concepto de incidente de efecto significativo (art. 27).",
       "como_leerla": "Úsala para saber si la empresa es una institución comprendida antes de que ocurra el incidente. Los reglamentos y las instrucciones de la Agencia cambian los detalles; consúltalos en su sitio.",
       "nota": "Texto consolidado leído el 25-11-2026; reglamentos y normas técnicas no verificados.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-21719-bcn",
@@ -2330,7 +2333,7 @@
       "title": "Ley 21.719 — Protección y tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1209272",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-06-privacidad-bajo-ley-19-628-vigente",
         "curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-07-preparacion-para-ley-21-719-desde-1-dic-2026",
@@ -2348,7 +2351,7 @@
       "que_contiene": "Reemplaza el texto de la Ley 19.628. Su artículo 14 sexies obliga a reportar a la Agencia las vulneraciones de seguridad con riesgo razonable para los titulares y a avisar a estos cuando hay datos sensibles, de menores de catorce años o económicos.",
       "como_leerla": "Úsala como estándar de diseño del protocolo de incidentes. La vigencia de sus modificaciones se fijó en el 15-10-2027 por la Ley 21.855: comprueba la fecha en la ficha de la BCN antes de planificar.",
       "nota": "Texto leído el 25-11-2026; sanciones no verificadas en esta pasada.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ley-21855-bcn",
@@ -2360,7 +2363,7 @@
       "title": "Ley 21.855 — Modifica la Ley 21.719 (vigencia y consejo de la Agencia)",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-07-preparacion-para-ley-21-719-desde-1-dic-2026",
         "curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-14-respuesta-a-incidentes-y-evidencia",
@@ -2370,7 +2373,7 @@
       "que_contiene": "Sustituye la fecha de vigencia de la Ley 21.719 por el 15 de octubre de 2027, eleva a cinco los consejeros de la Agencia y ajusta su designación (Diario Oficial 44606).",
       "como_leerla": "Úsala para corregir cualquier material que fije la vigencia de la Ley 21.719 el 1-12-2026. Es una ley breve: léela completa.",
       "nota": "Texto leído el 25-11-2026, dos días después de su publicación.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "codigo-penal-honra-bcn",
@@ -2382,7 +2385,7 @@
       "title": "Código Penal — Calumnia e injuria (arts. 412 a 431)",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
       "authority": "Biblioteca del Congreso Nacional",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-04-gestion-de-crisis-reputacional"
       ],
@@ -2390,7 +2393,7 @@
       "que_contiene": "Define la calumnia como la imputación de un delito determinado pero falso (art. 412) y la injuria como toda expresión en deshonra, descrédito o menosprecio (art. 416), con penas mayores cuando se propaga por escrito y con publicidad (arts. 413 y 418).",
       "como_leerla": "Úsalo para entender cuándo una publicación falsa sobre la empresa puede ser calumnia o injuria; la decisión de acudir a la vía penal la toma un abogado.",
       "nota": "Texto consolidado leído el 25-11-2026.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "moore-crossing-the-chasm",
@@ -2403,7 +2406,7 @@
       "isbn13": "9780062292988",
       "locator": "https://openlibrary.org/isbn/9780062292988",
       "authority": "HarperBusiness",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-08-estrategia-de-nicho-y-beachhead-market",
         "curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-01-icp-y-segmentacion-comercial",
@@ -2414,7 +2417,7 @@
       "que_contiene": "Explica cómo una empresa con tecnología o servicio nuevo pasa de los primeros adoptantes al mercado mayoritario concentrándose en un segmento acotado antes de ampliar.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "dunford-obviously-awesome",
@@ -2427,7 +2430,7 @@
       "isbn13": "9781999023003",
       "locator": "https://openlibrary.org/isbn/9781999023003",
       "authority": "Ambient Press",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-09-posicionamiento-estrategico",
         "curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-01-icp-y-segmentacion-comercial",
@@ -2437,7 +2440,7 @@
       "que_contiene": "Propone un método para definir el posicionamiento de un producto partiendo de los clientes que mejor encajan y del valor que reconocen.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "weinberg-mares-traction",
@@ -2451,7 +2454,7 @@
       "isbn13": "9781591848363",
       "locator": "https://openlibrary.org/isbn/9781591848363",
       "authority": "Portfolio",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-03-embudo-de-adquisicion",
         "curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-04-marketing-de-contenidos",
@@ -2462,7 +2465,7 @@
       "que_contiene": "Catálogo de canales de adquisición de clientes y un método para probarlos con experimentos pequeños y concentrar el esfuerzo en el que funciona.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ross-tyler-predictable-revenue",
@@ -2476,7 +2479,7 @@
       "isbn13": "9780984380213",
       "locator": "https://openlibrary.org/isbn/9780984380213",
       "authority": "PebbleStorm",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-06-prospeccion-b2b",
         "curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-09-crm-y-pipeline",
@@ -2486,7 +2489,7 @@
       "que_contiene": "Describe la prospección saliente como un proceso con roles especializados, listas acotadas y métricas, para volver predecible la generación de ingresos.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "rackham-spin-selling",
@@ -2499,7 +2502,7 @@
       "isbn13": "9780070511132",
       "locator": "https://openlibrary.org/isbn/9780070511132",
       "authority": "McGraw-Hill",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-07-discovery-comercial-y-calificacion"
       ],
@@ -2507,7 +2510,7 @@
       "que_contiene": "Presenta los resultados de un estudio amplio de llamadas de venta y propone una secuencia de preguntas (situación, problema, implicancia, necesidad) para ventas complejas.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "fitzpatrick-the-mom-test",
@@ -2520,7 +2523,7 @@
       "isbn13": "9781492180746",
       "locator": "https://openlibrary.org/isbn/9781492180746",
       "authority": "CreateSpace",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-03-problema-necesidad-deseo-y-trabajo-por-resolver",
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-03-entrevistas-de-descubrimiento-sin-sesgos",
@@ -2531,7 +2534,7 @@
       "que_contiene": "Enseña a conversar con clientes sobre su vida y sus problemas reales para obtener información útil y no cortesías sobre una idea.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "fisher-ury-patton-getting-to-yes",
@@ -2546,7 +2549,7 @@
       "isbn13": "9780143118756",
       "locator": "https://openlibrary.org/isbn/9780143118756",
       "authority": "Penguin",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-01-anatomia-de-un-contrato-comercial",
         "curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-03-contrato-de-prestacion-de-servicios",
@@ -2559,7 +2562,7 @@
       "que_contiene": "Expone la negociación basada en intereses: separar a las personas del problema, generar opciones de beneficio mutuo y usar criterios objetivos.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "mehta-steinman-murphy-customer-success",
@@ -2574,7 +2577,7 @@
       "isbn13": "9781119167969",
       "locator": "https://openlibrary.org/isbn/9781119167969",
       "authority": "Wiley",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-10-onboarding-de-clientes",
         "curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-11-customer-success-y-expansion"
@@ -2583,7 +2586,7 @@
       "que_contiene": "Define el éxito del cliente como disciplina de negocio recurrente: onboarding, salud de cuenta, retención y expansión.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ries-the-lean-startup",
@@ -2596,7 +2599,7 @@
       "isbn13": "9780307887894",
       "locator": "https://openlibrary.org/isbn/9780307887894",
       "authority": "Crown Business",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-01-formulacion-del-problema-empresarial",
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-10-hipotesis-criticas-del-negocio",
@@ -2611,7 +2614,7 @@
       "que_contiene": "Propone construir, medir y aprender con ciclos cortos y con indicadores accionables, en lugar de métricas de vanidad.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "osterwalder-business-model-generation",
@@ -2625,7 +2628,7 @@
       "isbn13": "9780470876411",
       "locator": "https://openlibrary.org/isbn/9780470876411",
       "authority": "Wiley",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-01-que-es-una-empresa-y-como-crea-valor",
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-05-producto-servicio-solucion-y-experiencia",
@@ -2639,7 +2642,7 @@
       "que_contiene": "Presenta el lienzo del modelo de negocio de nueve bloques y patrones para describir, diseñar y comparar modelos.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "osterwalder-value-proposition-design",
@@ -2655,7 +2658,7 @@
       "isbn13": "9781118968055",
       "locator": "https://openlibrary.org/isbn/9781118968055",
       "authority": "Wiley",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-03-problema-necesidad-deseo-y-trabajo-por-resolver",
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-04-cliente-usuario-pagador-y-beneficiario",
@@ -2668,7 +2671,7 @@
       "que_contiene": "Método para ajustar una propuesta de valor a las tareas, los dolores y las ganancias del cliente.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "kaufman-the-personal-mba",
@@ -2681,7 +2684,7 @@
       "isbn13": "9780670919536",
       "locator": "https://openlibrary.org/isbn/9780670919536",
       "authority": "Portfolio",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-01-que-es-una-empresa-y-como-crea-valor",
         "curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-01-elegir-tesis-y-linea-de-negocio"
@@ -2690,7 +2693,7 @@
       "que_contiene": "Resume conceptos esenciales de gestión de empresas: valor, marketing, ventas, finanzas y sistemas. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "blank-the-startup-owner-s-manual",
@@ -2713,11 +2716,12 @@
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-04-segmentacion-y-perfil-de-cliente-ideal",
         "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-08-start-up-chile-y-ecosistema-emprendedor"
       ],
-      "status": "verificada",
+      "status": "pendiente",
       "que_contiene": "Guía de desarrollo de clientes: validar hipótesis de negocio hablando con clientes antes de escalar.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02",
+      "last_error": "2026-12-02: HTTP 404"
     },
     {
       "id": "christensen-the-innovator-s-dilemma",
@@ -2730,7 +2734,7 @@
       "isbn13": "9780066620695",
       "locator": "https://openlibrary.org/isbn/9780066620695",
       "authority": "Harper Business",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-05-jobs-to-be-done-y-resultados-esperados"
       ],
@@ -2738,7 +2742,7 @@
       "que_contiene": "Explica por qué empresas bien gestionadas pueden perder frente a tecnologías o modelos disruptivos. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "kim-blue-ocean-strategy",
@@ -2752,7 +2756,7 @@
       "isbn13": "9781591396192",
       "locator": "https://openlibrary.org/isbn/9781591396192",
       "authority": "Harvard Business School Press",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-07-competidores-directos-indirectos-y-sustitutos",
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-03-cinco-fuerzas-y-estructura-competitiva",
@@ -2763,7 +2767,7 @@
       "que_contiene": "Propone crear espacios de mercado sin competencia redefiniendo el valor ofrecido y la estructura de costos.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "porter-competitive-strategy",
@@ -2776,7 +2780,7 @@
       "isbn13": "9780029253601",
       "locator": "https://openlibrary.org/isbn/9780029253601",
       "authority": "Free Press",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-07-competidores-directos-indirectos-y-sustitutos",
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-03-cinco-fuerzas-y-estructura-competitiva",
@@ -2786,7 +2790,7 @@
       "que_contiene": "Presenta el análisis de las cinco fuerzas y las estrategias genéricas para estudiar una industria.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "lafley-playing-to-win",
@@ -2800,7 +2804,7 @@
       "isbn13": "9781491528792",
       "locator": "https://openlibrary.org/isbn/9781491528792",
       "authority": "Harvard Business Review Press",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-04-cadena-de-valor",
         "curriculum/part-13-operaciones-compras-inventario-y-calidad/class-10-make-or-buy",
@@ -2810,7 +2814,7 @@
       "que_contiene": "Plantea la estrategia como una cascada de elecciones: dónde jugar y cómo ganar. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "thiel-zero-to-one",
@@ -2824,7 +2828,7 @@
       "isbn13": "9780753555187",
       "locator": "https://openlibrary.org/isbn/9780753555187",
       "authority": "Virgin Books",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-02-lean-canvas",
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-01-mision-vision-proposito-y-tesis-estrategica",
@@ -2834,7 +2838,7 @@
       "que_contiene": "Reflexiona sobre construir empresas que crean algo nuevo y sobre el valor de una ventaja diferenciada.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "kahneman-thinking-fast-and-slow",
@@ -2847,7 +2851,7 @@
       "isbn13": "9781464166174",
       "locator": "https://openlibrary.org/isbn/9781464166174",
       "authority": "Macmillan",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-08-mapa-de-alternativas-actuales-del-cliente",
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-13-precio-como-experimento-de-mercado",
@@ -2858,7 +2862,7 @@
       "que_contiene": "Describe sesgos y heurísticas de la decisión humana a partir de dos modos de pensar.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "duke-thinking-in-bets",
@@ -2871,7 +2875,7 @@
       "isbn13": "9780735216358",
       "locator": "https://openlibrary.org/isbn/9780735216358",
       "authority": "Portfolio",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-08-riesgo-incertidumbre-y-toma-de-decisiones",
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-14-decidir-perseverar-pivotar-o-abandonar",
@@ -2884,7 +2888,7 @@
       "que_contiene": "Aplica la lógica de las apuestas a la decisión bajo incertidumbre: separar la calidad de la decisión del resultado.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "gawande-the-checklist-manifesto",
@@ -2897,7 +2901,7 @@
       "isbn13": "9780312430009",
       "locator": "https://openlibrary.org/isbn/9780312430009",
       "authority": "Metropolitan Books",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-06-constitucion-formal-de-la-empresa-en-chile/class-14-checklist-de-empresa-juridicamente-lista",
         "curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-12-formulario-29-ppm-y-ciclo-mensual",
@@ -2912,7 +2916,7 @@
       "que_contiene": "Muestra cómo listas de verificación simples reducen errores evitables en trabajos complejos. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "berman-financial-intelligence",
@@ -2926,7 +2930,7 @@
       "isbn13": "9781591397649",
       "locator": "https://openlibrary.org/isbn/9781591397649",
       "authority": "Harvard Business Review Press",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-06-ingresos-costos-gastos-inversion-y-utilidad",
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-07-activos-pasivos-patrimonio-y-capital-de-trabajo",
@@ -2958,7 +2962,7 @@
       "que_contiene": "Explica a personas no financieras cómo leer estados financieros, márgenes, flujo de caja y capital de trabajo.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "crabtree-simple-numbers-straight-talk-big-profits",
@@ -2971,7 +2975,7 @@
       "isbn13": "9780989645232",
       "locator": "https://openlibrary.org/isbn/9780989645232",
       "authority": "Greg Crabtree",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-06-ingresos-costos-gastos-inversion-y-utilidad",
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-03-modelo-de-servicios-profesionales",
@@ -2986,7 +2990,7 @@
       "que_contiene": "Propone indicadores simples para pequeñas empresas, como el costo laboral sobre el margen bruto. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "goldratt-the-goal",
@@ -3000,7 +3004,7 @@
       "isbn13": "9781622313945",
       "locator": "https://openlibrary.org/isbn/9781622313945",
       "authority": "North River Press",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-10-manufactura-y-venta-de-productos",
         "curriculum/part-08-contabilidad-y-estados-financieros/class-12-existencias-y-costo-de-ventas",
@@ -3016,7 +3020,7 @@
       "que_contiene": "Novela que presenta la teoría de las restricciones: identificar y gestionar el cuello de botella de un sistema.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "grove-high-output-management",
@@ -3029,7 +3033,7 @@
       "isbn13": "9780330289634",
       "locator": "https://openlibrary.org/isbn/9780330289634",
       "authority": "Random House",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-11-okr-kpi-y-metricas-norte",
         "curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-02-diseno-organizacional-por-etapas",
@@ -3041,7 +3045,7 @@
       "que_contiene": "Aplica ideas de producción a la gestión directiva: indicadores, reuniones uno a uno y apalancamiento del tiempo.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "feld-venture-deals",
@@ -3055,7 +3059,7 @@
       "isbn13": "9781118443613",
       "locator": "https://openlibrary.org/isbn/9781118443613",
       "authority": "Wiley",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-05-diseno-societario-y-gobierno-inicial/class-09-capital-aportes-valorizacion-y-vesting",
         "curriculum/part-05-diseno-societario-y-gobierno-inicial/class-11-pactos-de-accionistas-y-acuerdos-de-fundadores",
@@ -3068,7 +3072,7 @@
       "que_contiene": "Explica los términos de una inversión de capital de riesgo: hoja de términos, valoración y derechos.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "horowitz-the-hard-thing-about-hard-things",
@@ -3081,7 +3085,7 @@
       "isbn13": "9780062273215",
       "locator": "https://openlibrary.org/isbn/9780062273215",
       "authority": "HarperBusiness",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-14-termino-de-contrato-y-documentacion-de-salida",
         "curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-01-de-fundador-a-organizacion",
@@ -3093,7 +3097,7 @@
       "que_contiene": "Relata decisiones difíciles de gestión al dirigir una empresa, incluidas las crisis. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "kupor-secrets-of-sand-hill-road",
@@ -3106,7 +3110,7 @@
       "isbn13": "9780593083581",
       "locator": "https://openlibrary.org/isbn/9780593083581",
       "authority": "Portfolio",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-05-diseno-societario-y-gobierno-inicial/class-04-sociedad-por-acciones-spa",
         "curriculum/part-05-diseno-societario-y-gobierno-inicial/class-08-socios-accionistas-porcentajes-y-control",
@@ -3123,7 +3127,7 @@
       "que_contiene": "Explica cómo funciona el capital de riesgo desde la perspectiva de quien levanta capital. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "gerber-the-e-myth-revisited",
@@ -3136,7 +3140,7 @@
       "isbn13": "9780061446788",
       "locator": "https://openlibrary.org/isbn/9780061446788",
       "authority": "HarperBusiness",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-02-emprender-autoemplearse-y-construir-una-organizacion",
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-11-ciclo-de-vida-completo-de-una-empresa",
@@ -3152,7 +3156,7 @@
       "que_contiene": "Plantea que la empresa debe funcionar por sus sistemas y no depender de la persona fundadora.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "warrillow-built-to-sell",
@@ -3165,7 +3169,7 @@
       "isbn13": "9781591845829",
       "locator": "https://openlibrary.org/isbn/9781591845829",
       "authority": "Portfolio",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-02-emprender-autoemplearse-y-construir-una-organizacion",
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-05-producto-servicio-solucion-y-experiencia",
@@ -3178,7 +3182,7 @@
       "que_contiene": "Propone hacer que una empresa de servicios sea vendible por su sistema y no por su dueño.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "harnish-scaling-up",
@@ -3191,7 +3195,7 @@
       "isbn13": "9780986019555",
       "locator": "https://openlibrary.org/isbn/9780986019555",
       "authority": "Gazelles",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-11-ciclo-de-vida-completo-de-una-empresa",
         "curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-02-diseno-organizacional-por-etapas",
@@ -3201,7 +3205,7 @@
       "que_contiene": "Reúne herramientas de gestión para crecer: personas, estrategia, ejecución y caja. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "nagle-the-strategy-and-tactics-of-pricing",
@@ -3215,7 +3219,7 @@
       "isbn13": "9780132043588",
       "locator": "https://openlibrary.org/isbn/9780132043588",
       "authority": "Prentice Hall",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-13-precio-como-experimento-de-mercado",
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-13-modelos-freemium-usage-based-y-outcome-based",
@@ -3226,7 +3230,7 @@
       "que_contiene": "Tratado de fijación de precios basada en el valor percibido por el cliente. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "kaplan-the-balanced-scorecard",
@@ -3240,7 +3244,7 @@
       "isbn13": "9781578514090",
       "locator": "https://openlibrary.org/isbn/9781578514090",
       "authority": "Harvard Business School Press",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-12-roadmap-estrategico-de-12-36-y-60-meses",
         "curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-09-analitica-y-bi-empresarial",
@@ -3250,7 +3254,7 @@
       "que_contiene": "Traduce la estrategia en indicadores financieros, de clientes, de procesos y de aprendizaje. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "womack-lean-thinking",
@@ -3264,7 +3268,7 @@
       "isbn13": "9780684810355",
       "locator": "https://openlibrary.org/isbn/9780684810355",
       "authority": "Free Press",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-06-retail-fisico-y-omnicanal",
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-04-cadena-de-valor",
@@ -3278,7 +3282,7 @@
       "que_contiene": "Presenta los principios lean: valor, flujo, tracción y perfección. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "deming-out-of-the-crisis",
@@ -3291,7 +3295,7 @@
       "isbn13": "9780521305532",
       "locator": "https://openlibrary.org/isbn/9780521305532",
       "authority": "Cambridge University Press",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-13-operaciones-compras-inventario-y-calidad/class-02-sop-y-controles-operacionales",
         "curriculum/part-13-operaciones-compras-inventario-y-calidad/class-08-gestion-de-calidad-y-no-conformidades",
@@ -3301,7 +3305,7 @@
       "que_contiene": "Expone los catorce puntos de Deming y la calidad como responsabilidad de la dirección, con foco en variación y sistema.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "ohno-toyota-production-system",
@@ -3314,7 +3318,7 @@
       "isbn13": "9781000056488",
       "locator": "https://openlibrary.org/isbn/9781000056488",
       "authority": "Productivity Press",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-13-operaciones-compras-inventario-y-calidad/class-12-mantenimiento-y-activos-operativos",
         "curriculum/part-13-operaciones-compras-inventario-y-calidad/class-14-mejora-continua-y-automatizacion"
@@ -3323,7 +3327,7 @@
       "que_contiene": "Describe el sistema de producción de Toyota: eliminación de desperdicio y producción justo a tiempo.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "kim-the-phoenix-project",
@@ -3338,7 +3342,7 @@
       "isbn13": "9781950508921",
       "locator": "https://openlibrary.org/isbn/9781950508921",
       "authority": "IT Revolution",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-05-backups-y-recuperacion"
       ],
@@ -3346,7 +3350,7 @@
       "que_contiene": "Novela sobre operaciones de tecnología, flujo de trabajo y los orígenes de DevOps. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "beyer-site-reliability-engineering",
@@ -3362,7 +3366,7 @@
       "isbn13": "9781491929124",
       "locator": "https://openlibrary.org/isbn/9781491929124",
       "authority": "O'Reilly",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-07-sla-soporte-y-niveles-de-servicio",
         "curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-14-respuesta-a-incidentes-y-evidencia",
@@ -3376,7 +3380,7 @@
       "que_contiene": "Prácticas de confiabilidad de servicios de Google: objetivos de nivel de servicio, presupuesto de error y gestión de incidentes.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "forsgren-accelerate",
@@ -3391,7 +3395,7 @@
       "isbn13": "9781942788379",
       "locator": "https://openlibrary.org/isbn/9781942788379",
       "authority": "IT Revolution",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-06-ciberseguridad-por-capas-para-pyme",
         "curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-07-gestion-de-secretos-y-privilegios",
@@ -3401,7 +3405,7 @@
       "que_contiene": "Presenta evidencia sobre qué prácticas de ingeniería se asocian con mejor desempeño en la entrega de software.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "kleppmann-designing-data-intensive-applications",
@@ -3414,7 +3418,7 @@
       "isbn13": "9781449373320",
       "locator": "https://openlibrary.org/isbn/9781449373320",
       "authority": "O'Reilly",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-04-cloud-hosting-y-continuidad"
       ],
@@ -3422,7 +3426,7 @@
       "que_contiene": "Explica los principios de sistemas de datos confiables, escalables y mantenibles. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "croll-lean-analytics",
@@ -3436,7 +3440,7 @@
       "isbn13": "9781449335717",
       "locator": "https://openlibrary.org/isbn/9781449335717",
       "authority": "O'Reilly",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-04-suscripcion-y-saas",
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-07-marketplace-de-dos-lados",
@@ -3456,7 +3460,7 @@
       "que_contiene": "Propone métricas por etapa de una startup y cómo elegir la métrica que importa en cada momento.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "mcchrystal-team-of-teams",
@@ -3472,7 +3476,7 @@
       "isbn13": "9781611763720",
       "locator": "https://openlibrary.org/isbn/9781611763720",
       "authority": "Portfolio",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-03-delegacion-y-accountability"
       ],
@@ -3480,7 +3484,7 @@
       "que_contiene": "Plantea cómo organizar equipos que se adaptan en entornos complejos mediante transparencia y autonomía. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "brealey-principles-of-corporate-finance",
@@ -3494,7 +3498,7 @@
       "isbn13": "9780071140539",
       "locator": "https://openlibrary.org/isbn/9780071140539",
       "authority": "McGraw-Hill",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-07-activos-pasivos-patrimonio-y-capital-de-trabajo",
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-14-portafolio-de-lineas-de-negocio-y-concentracion-de-riesgo",
@@ -3510,7 +3514,7 @@
       "que_contiene": "Texto de finanzas corporativas: valor presente, riesgo, costo de capital y decisiones de inversión. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "damodaran-the-little-book-of-valuation",
@@ -3523,7 +3527,7 @@
       "isbn13": "9781118004777",
       "locator": "https://openlibrary.org/isbn/9781118004777",
       "authority": "Wiley",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-05-margen-bruto-contribucion-y-ebitda",
         "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-12-valoracion-empresarial-basica",
@@ -3534,7 +3538,7 @@
       "que_contiene": "Introduce la valoración de empresas por flujo descontado y por múltiplos. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "maurya-running-lean",
@@ -3547,7 +3551,7 @@
       "isbn13": "9781449331900",
       "locator": "https://openlibrary.org/isbn/9781449331900",
       "authority": "O'Reilly",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-10-hipotesis-criticas-del-negocio",
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-12-mvp-prototipo-y-concierge-test",
@@ -3558,7 +3562,7 @@
       "que_contiene": "Método para iterar un modelo de negocio con el lienzo lean y experimentos cortos. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "senge-the-fifth-discipline",
@@ -3571,7 +3575,7 @@
       "isbn13": "9780385517829",
       "locator": "https://openlibrary.org/isbn/9780385517829",
       "authority": "Doubleday",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-13-escenarios-y-senales-tempranas",
         "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-13-post-mortem-y-aprendizaje-organizacional"
@@ -3580,7 +3584,7 @@
       "que_contiene": "Presenta las organizaciones que aprenden: pensamiento sistémico, modelos mentales y visión compartida. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "anderson-kanban",
@@ -3593,7 +3597,7 @@
       "isbn13": "9780984521401",
       "locator": "https://openlibrary.org/isbn/9780984521401",
       "authority": "Blue Hole Press",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-13-operaciones-compras-inventario-y-calidad/class-09-capacidad-y-cuellos-de-botella"
       ],
@@ -3601,7 +3605,7 @@
       "que_contiene": "Presenta el método Kanban: visualizar el trabajo, limitar lo que está en curso y gestionar el flujo.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "kim-the-devops-handbook",
@@ -3617,7 +3621,7 @@
       "isbn13": "9781942788003",
       "locator": "https://openlibrary.org/isbn/9781942788003",
       "authority": "IT Revolution",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-02-comprar-construir-o-integrar-software"
       ],
@@ -3625,7 +3629,7 @@
       "que_contiene": "Reúne principios y prácticas de DevOps: flujo, retroalimentación y aprendizaje continuo. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "taleb-the-black-swan",
@@ -3638,7 +3642,7 @@
       "isbn13": "9780812979183",
       "locator": "https://openlibrary.org/isbn/9780812979183",
       "authority": "Random House",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-08-riesgo-incertidumbre-y-toma-de-decisiones",
         "curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-14-portafolio-de-lineas-de-negocio-y-concentracion-de-riesgo",
@@ -3651,7 +3655,7 @@
       "que_contiene": "Examina el impacto de los eventos improbables y los límites de la predicción. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "rumelt-good-strategy-bad-strategy",
@@ -3664,7 +3668,7 @@
       "isbn13": "9780307886231",
       "locator": "https://openlibrary.org/isbn/9780307886231",
       "authority": "Crown Business",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-01-mision-vision-proposito-y-tesis-estrategica",
         "curriculum/part-04-estrategia-y-ventaja-competitiva/class-12-roadmap-estrategico-de-12-36-y-60-meses",
@@ -3674,7 +3678,7 @@
       "que_contiene": "Distingue una buena estrategia por su diagnóstico, política rectora y acciones coherentes. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     },
     {
       "id": "drucker-the-effective-executive",
@@ -3687,7 +3691,7 @@
       "isbn13": "9780060833459",
       "locator": "https://openlibrary.org/isbn/9780060833459",
       "authority": "Collins",
-      "accessed": "2026-11-25",
+      "accessed": "2026-12-02",
       "used_in": [
         "curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-14-mapa-personal-de-competencias-del-fundador"
       ],
@@ -3695,7 +3699,7 @@
       "que_contiene": "Presenta prácticas de eficacia directiva: gestionar el tiempo, enfocarse en contribuciones y decidir. Se usa como lectura de apoyo conceptual y no como fuente normativa.",
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-02"
     }
   ]
 }

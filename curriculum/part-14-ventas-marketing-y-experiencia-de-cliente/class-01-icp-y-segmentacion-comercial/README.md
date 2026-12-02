@@ -156,21 +156,21 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496, comercio electrónico y garantía legal» para definir a qué cuentas se dedica el tiempo comercial y a cuáles no.
 
 **Biblioteca del Congreso Nacional · LeyChile — Normativa oficial consolidada**  
-<https://www.bcn.cl/leychile/> · verificado 2026-11-05
+<https://www.bcn.cl/leychile/> · verificado 2026-12-02
 
 - *Qué contiene:* Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.
 - *Cómo leerla:* Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.
 - *Uso en esta clase:* aporta el marco de «Normativa oficial consolidada» para definir a qué cuentas se dedica el tiempo comercial y a cuáles no.
 
 **HarperBusiness — Crossing the Chasm (3.ª ed., 2014)**  
-<https://openlibrary.org/isbn/9780062292988> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780062292988> · verificado 2026-12-02
 
 - *Qué contiene:* Explica cómo una empresa con tecnología o servicio nuevo pasa de los primeros adoptantes al mercado mayoritario concentrándose en un segmento acotado antes de ampliar.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.
 - *Uso en esta clase:* aporta el marco de «Crossing the Chasm (3.ª ed., 2014)» para definir a qué cuentas se dedica el tiempo comercial y a cuáles no.
 
 **Ambient Press — Obviously Awesome (2019)**  
-<https://openlibrary.org/isbn/9781999023003> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781999023003> · verificado 2026-12-02
 
 - *Qué contiene:* Propone un método para definir el posicionamiento de un producto partiendo de los clientes que mejor encajan y del valor que reconocen.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

@@ -163,14 +163,14 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496, comercio electrónico y garantía legal» para implementar el control de tres vías antes de autorizar cualquier pago.
 
 **Servicio de Impuestos Internos — Registro de Compras y Ventas**  
-<https://www.sii.cl/destacados/f29/registrocompraventas.htm> · verificado 2026-11-05
+<https://www.sii.cl/destacados/f29/registrocompraventas.htm> · verificado 2026-12-02
 
 - *Qué contiene:* Explica cómo el SII consolida los documentos tributarios electrónicos recibidos y emitidos, y cómo esa consolidación propone la declaración mensual de IVA.
 - *Cómo leerla:* Fíjate en los plazos de aceptación o reclamo de una factura recibida: la página los trata como un detalle operativo, pero dejarlos vencer equivale a aceptar la factura con efecto tributario y mérito ejecutivo.
 - *Uso en esta clase:* aporta el marco de «Registro de Compras y Ventas» para implementar el control de tres vías antes de autorizar cualquier pago.
 
 **Metropolitan Books — The Checklist Manifesto**  
-<https://openlibrary.org/isbn/9780312430009> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780312430009> · verificado 2026-12-02
 
 - *Qué contiene:* Muestra cómo listas de verificación simples reducen errores evitables en trabajos complejos. Se usa como lectura de apoyo conceptual y no como fuente normativa.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

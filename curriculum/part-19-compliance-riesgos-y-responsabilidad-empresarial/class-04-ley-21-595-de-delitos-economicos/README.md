@@ -169,21 +169,21 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 ## 🔗 Fuentes oficiales
 
 **Biblioteca del Congreso Nacional · LeyChile — Normativa oficial consolidada**  
-<https://www.bcn.cl/leychile/> · verificado 2026-11-05
+<https://www.bcn.cl/leychile/> · verificado 2026-12-02
 
 - *Qué contiene:* Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.
 - *Cómo leerla:* Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.
 - *Uso en esta clase:* aporta el marco de «Normativa oficial consolidada» para reevaluar la exposición de la empresa tras la ampliación del catálogo.
 
 **Biblioteca del Congreso Nacional — Ley 21.595 — Ley de Delitos Económicos**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1195119> · verificado 2026-11-12
+<https://www.bcn.cl/leychile/navegar?idNorma=1195119> · verificado 2026-12-02
 
 - *Qué contiene:* Clasifica los delitos económicos en categorías y fija reglas de determinación de penas. Su artículo 2 incluye entre los de segunda categoría los artículos 284, 284 bis y 284 ter del Código Penal cuando se cometen en ejercicio de un cargo en una empresa o en su beneficio.
 - *Cómo leerla:* Úsala para saber cuándo la obtención o el uso de secretos comerciales deja de ser un problema individual y pasa a ser un riesgo para la empresa. Revisa en la versión vigente las categorías y las remisiones antes de aplicarla a un caso.
 - *Uso en esta clase:* aporta el marco de «Ley 21.595 — Ley de Delitos Económicos» para reevaluar la exposición de la empresa tras la ampliación del catálogo.
 
 **Biblioteca del Congreso Nacional — Código Penal — Artículos 284 a 284 sexies (secreto comercial)**  
-<https://www.bcn.cl/leychile/navegar?idNorma=1984> · verificado 2026-11-12
+<https://www.bcn.cl/leychile/navegar?idNorma=1984> · verificado 2026-12-02
 
 - *Qué contiene:* Tipifica el acceso a un secreto comercial mediante intromisión indebida, su revelación por quien tenía un deber de confidencialidad profesional, contractual o laboral, su aprovechamiento económico, y excluye el uso de la experiencia y competencias legítimamente adquiridas.
 - *Cómo leerla:* Distingue quién se introduce (artículo 284), quién viola un deber (284 bis) y quién usa lo obtenido (284 ter). El artículo 284 quinquies protege al trabajador que ejerce su oficio; el 284 sexies remite a la ley de propiedad industrial para definir el secreto.

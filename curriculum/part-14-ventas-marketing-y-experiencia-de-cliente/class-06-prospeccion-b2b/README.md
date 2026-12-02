@@ -174,7 +174,7 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496, comercio electrónico y garantía legal» para definir la lista objetivo y la secuencia de contacto.
 
 **PebbleStorm — Predictable Revenue (2011)**  
-<https://openlibrary.org/isbn/9780984380213> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780984380213> · verificado 2026-12-02
 
 - *Qué contiene:* Describe la prospección saliente como un proceso con roles especializados, listas acotadas y métricas, para volver predecible la generación de ingresos.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.

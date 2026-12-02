@@ -163,14 +163,14 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496, comercio electrónico y garantía legal» para identificar la restricción real del sistema antes de invertir en capacidad.
 
 **North River Press — The Goal**  
-<https://openlibrary.org/isbn/9781622313945> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9781622313945> · verificado 2026-12-02
 
 - *Qué contiene:* Novela que presenta la teoría de las restricciones: identificar y gestionar el cuello de botella de un sistema.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.
 - *Uso en esta clase:* aporta el marco de «The Goal» para identificar la restricción real del sistema antes de invertir en capacidad.
 
 **Blue Hole Press — Kanban**  
-<https://openlibrary.org/isbn/9780984521401> · verificado 2026-11-25
+<https://openlibrary.org/isbn/9780984521401> · verificado 2026-12-02
 
 - *Qué contiene:* Presenta el método Kanban: visualizar el trabajo, limitar lo que está en curso y gestionar el flujo.
 - *Cómo leerla:* Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.
