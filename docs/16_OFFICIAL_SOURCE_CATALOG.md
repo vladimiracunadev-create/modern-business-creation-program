@@ -58,6 +58,7 @@ ya había divergido del registro y enlazaba direcciones distintas para las misma
 | Diario Oficial de la República de Chile | Ley 21.850 publicada en el Diario Oficial N.º 44.576-B (17-10-2026) | <https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576-B/01/2888352.pdf> | ✅ verificada | 2026-11-05 | 17 |
 | Dirección del Trabajo | Relaciones laborales y obligaciones del empleador | <https://www.dt.gob.cl/> | ✅ verificada | 2026-11-05 | 44 |
 | Doubleday | The Fifth Discipline | <https://openlibrary.org/isbn/9780385517829> | ✅ verificada | 2026-11-25 | 2 |
+| Fondo Monetario Internacional | Debt-at-Risk (IMF Working Paper 2025/086) | <https://doi.org/10.5089/9798229010122.001> | ✅ verificada | 2026-12-03 | 9 |
 | Fondo Monetario Internacional | Global Financial Stability Report | <https://www.imf.org/en/publications/gfsr> | ✅ verificada | 2026-12-03 | 6 |
 | Fondo Monetario Internacional | Global Financial Stability Report, octubre 2017: Is Growth at Risk? | <https://www.imf.org/en/publications/gfsr/issues/2019/10/11/global-financial-stability-report-october-2017-is-growth-at-risk-45056> | ✅ verificada | 2026-12-03 | 2 |
 | Free Press | Competitive Strategy | <https://openlibrary.org/isbn/9780029253601> | ✅ verificada | 2026-11-25 | 3 |

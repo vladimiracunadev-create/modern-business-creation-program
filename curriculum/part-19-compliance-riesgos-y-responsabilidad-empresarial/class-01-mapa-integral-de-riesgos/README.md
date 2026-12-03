@@ -161,6 +161,16 @@ Ubica la dependencia bancaria en la matriz.
 
 *Las simulaciones no son predicciones ni recomendaciones universales.*
 
+## 🏛️ Deuda pública y Debt-at-Risk
+
+Registra cada mecanismo como hipótesis con señal, dueño y respuesta; no como consecuencia segura.
+
+**Actividad:** Agrega dos mecanismos a tu matriz y anota qué evidencia los descartaría.
+
+[Guía](../../../docs/24_DEUDA_PUBLICA_DEBT_AT_RISK.md) ·
+[situación A](../../../case-studies/25-deuda-publica-tres-situaciones.md#situación-a-un-crédito-por-renovar).
+Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -266,6 +276,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Informe periódico sobre riesgos del sistema financiero mundial y sobre las condiciones de financiamiento de las economías.
 - *Cómo leerla:* Lee el resumen de la edición más reciente y distingue un riesgo descrito de un pronóstico antes de usarlo en una decisión.
 - *Uso en esta clase:* aporta el marco de «Global Financial Stability Report» para identificar y priorizar riesgos de producto, liquidez, concentración y confianza con dueño y control.
+
+**Fondo Monetario Internacional — Debt-at-Risk (IMF Working Paper 2025/086)**  
+<https://doi.org/10.5089/9798229010122.001> · verificado 2026-12-03
+
+- *Qué contiene:* Marco de regresión de cuantiles sobre la distribución de la deuda pública futura de países y su cola de riesgo.
+- *Cómo leerla:* Aquí se leyó solo el resumen oficial; revisa muestra, método y límites en el texto antes de citar cifras.
+- *Uso en esta clase:* aporta el marco de «Debt-at-Risk (IMF Working Paper 2025/086)» para identificar y priorizar riesgos de producto, liquidez, concentración y confianza con dueño y control.
 
 **Random House — The Black Swan**  
 <https://openlibrary.org/isbn/9780812979183> · verificado 2026-11-25

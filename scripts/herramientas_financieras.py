@@ -15,18 +15,28 @@ Uso:
   python scripts/herramientas_financieras.py flujo --saldo 8000000 \
       --cobros 5e6 4e6 3e6 --pagos 6e6 6e6 6e6
   python scripts/herramientas_financieras.py concentracion 70000000 20000000 10000000
+  python scripts/herramientas_financieras.py convertir-tasa --anual 0.18
+  python scripts/herramientas_financieras.py percentiles 60 62 63 65 68 71 75 80
+  python scripts/herramientas_financieras.py escenario templates/38_escenario_deuda_publica.json
 """
 
 from __future__ import annotations
 
 import argparse
+import json
 import sys
+from datetime import date
+from pathlib import Path
+
+SEMANAS = 13
 
 
 def cuota(monto: float, tasa_mensual: float, meses: int) -> float:
     """Cuota fija (sistema francés): M·i / (1 − (1+i)^−n)."""
     if meses <= 0:
         raise ValueError("el plazo debe ser positivo")
+    if monto < 0 or tasa_mensual < 0:
+        raise ValueError("monto y tasa no pueden ser negativos")
     if tasa_mensual == 0:
         return monto / meses
     return monto * tasa_mensual / (1 - (1 + tasa_mensual) ** -meses)
@@ -140,6 +150,131 @@ def casos() -> dict:
     }
 
 
+def tasa_mensual(tasa_anual_efectiva: float) -> float:
+    """Convierte una tasa anual efectiva en su equivalente mensual (no es anual / 12)."""
+    if tasa_anual_efectiva < 0:
+        raise ValueError("la tasa no puede ser negativa")
+    return (1 + tasa_anual_efectiva) ** (1 / 12) - 1
+
+
+def percentil(valores: list[float], p: float) -> float:
+    """Percentil p (0 a 100) con interpolación lineal."""
+    if not valores or not 0 <= p <= 100:
+        raise ValueError("se necesitan valores y un percentil entre 0 y 100")
+    orden = sorted(valores)
+    posicion = (len(orden) - 1) * p / 100
+    bajo = int(posicion)
+    alto = min(bajo + 1, len(orden) - 1)
+    return orden[bajo] + (orden[alto] - orden[bajo]) * (posicion - bajo)
+
+
+def cola_deuda(razones_deuda_pib: list[float]) -> dict:
+    """P50, P95 y su distancia sobre resultados hipotéticos de deuda/PIB.
+
+    Es aritmética para entender los términos: no estima el Debt-at-Risk del FMI,
+    que usa regresiones de cuantiles sobre un panel de países.
+    """
+    p50, p95 = percentil(razones_deuda_pib, 50), percentil(razones_deuda_pib, 95)
+    return {"p50": p50, "p95": p95, "brecha": p95 - p50}
+
+
+def evaluar_escenario(empresa: dict, escenario: dict) -> dict:
+    """Aplica un escenario externo hipotético a una empresa ficticia.
+
+    Montos en la moneda de la empresa; ventas, costos y flujo son mensuales; las
+    tasas son anuales efectivas; el tipo de cambio es moneda local por US$. La
+    deuda que vence se paga en la parte no renovada y la parte renovada pasa a
+    cuotas desde la semana siguiente. Las líneas no comprometidas no se suman.
+    """
+    venta = empresa["ventas"] * (1 - escenario.get("caida_ventas", 0))
+    actividad = 1 - escenario.get("caida_ventas", 0)
+    importado = empresa.get("importaciones_usd", 0) * actividad * escenario.get("tc", 0)
+    operacion = venta - venta * empresa["variable"] - importado - empresa["fijos"]
+
+    vence = empresa.get("vencimiento", {"semana": 0, "monto": 0})
+    renovado = vence["monto"] * escenario.get("renovacion", 1)
+    sin_renovar = vence["monto"] - renovado
+    nuevo = renovado + empresa.get("credito_nuevo", 0)
+    tasa = tasa_mensual(escenario.get("tasa_anual", 0))
+    cuota_nueva = cuota(nuevo, tasa, empresa["plazo_meses"]) if nuevo else 0.0
+    servicio = cuota_nueva + empresa.get("servicio_actual", 0)
+    flujo = operacion - servicio
+
+    caja = empresa["caja"] + empresa.get("credito_nuevo", 0) - empresa.get("inversion", 0)
+    semana_factor = 12 / 52
+    cobros, pagos = [], []
+    for semana in range(1, SEMANAS + 1):
+        entra = venta * semana_factor
+        if semana <= escenario.get("semanas_atraso_cobro", 0):
+            entra *= 0.5
+        sale = (venta - operacion) * semana_factor + empresa.get("servicio_actual", 0) * semana_factor
+        if semana > vence["semana"]:
+            sale += cuota_nueva * semana_factor
+        if semana == vence["semana"]:
+            sale += sin_renovar
+        cobros.append(entra)
+        pagos.append(sale)
+    semanal = flujo_semanal(caja, cobros, pagos)
+
+    caja_libre = caja - sin_renovar
+    meses = None if flujo >= 0 else max(caja_libre, 0) / -flujo
+    resultado = {
+        "tasa_mensual": tasa,
+        "cuota_nueva": cuota_nueva,
+        "dscr": operacion / servicio if servicio > 0 else None,
+        "flujo_mensual": flujo,
+        "meses_supervivencia": meses,
+        "saldo_minimo_13s": min(semanal["minimo"], caja),
+        "semana_negativa": semanal["semana_negativa"],
+        "saldo_semana_13": semanal["saldos"][-1],
+        "margen_bruto": venta - venta * empresa["variable"] - importado,
+    }
+    if empresa.get("financistas"):
+        resultado.update(concentracion(list(empresa["financistas"].values())))
+    return resultado
+
+
+def cargar_escenarios(ruta: str | Path) -> dict:
+    """Lee el archivo de escenarios y exige fecha, moneda y supuestos escritos."""
+    datos = json.loads(Path(ruta).read_text(encoding="utf-8"))
+    for campo in ("fecha", "moneda", "unidades", "casos"):
+        if not datos.get(campo):
+            raise ValueError(f"al archivo de escenarios le falta «{campo}»")
+    date.fromisoformat(datos["fecha"])
+    for nombre, caso in datos["casos"].items():
+        for clave, escenario in caso["escenarios"].items():
+            if not escenario.get("supuesto"):
+                raise ValueError(f"{nombre}/{clave}: escribe el supuesto del escenario")
+    return datos
+
+
+def tablero(datos: dict) -> dict:
+    """Resultados por caso y escenario."""
+    return {
+        nombre: {clave: evaluar_escenario(caso["empresa"], e) for clave, e in caso["escenarios"].items()}
+        for nombre, caso in datos["casos"].items()
+    }
+
+
+def formato_tablero(datos: dict) -> str:
+    """Tablero ejecutivo en Markdown."""
+    lineas = [f"Escenarios hipotéticos con fecha {datos['fecha']} · {datos['moneda']} · {datos['unidades']}"]
+    for nombre, resultados in tablero(datos).items():
+        lineas += ["", f"## {nombre}", "",
+                   "| Escenario | Cuota nueva | DSCR | Flujo mensual | Meses | Mínimo 13 semanas | Semana negativa |",
+                   "|---|---:|---:|---:|---:|---:|---:|"]
+        for clave, r in resultados.items():
+            dscr = "sin deuda" if r["dscr"] is None else f"{r['dscr']:.2f}"
+            meses = "sin déficit" if r["meses_supervivencia"] is None else f"{r['meses_supervivencia']:.1f}"
+            lineas.append(
+                f"| {clave} | {pesos(r['cuota_nueva'])} | {dscr} | {pesos(r['flujo_mensual'])} | {meses} | "
+                f"{pesos(r['saldo_minimo_13s'])} | {r['semana_negativa'] or 'ninguna'} |")
+        primero = next(iter(resultados.values()))
+        if "hhi" in primero:
+            lineas.append(f"\nMayor financista {primero['mayor']:.0%} · HHI {primero['hhi']:.2f}")
+    return "\n".join(lineas)
+
+
 def pesos(valor: float) -> str:
     """Formato chileno: $1.234.567 (negativos con signo delante)."""
     signo = "-" if valor < 0 else ""
@@ -174,6 +309,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--pagos", type=float, nargs="+", required=True)
     p = sub.add_parser("concentracion")
     p.add_argument("montos", type=float, nargs="+")
+    p = sub.add_parser("convertir-tasa")
+    p.add_argument("--anual", type=float, required=True)
+    p = sub.add_parser("percentiles")
+    p.add_argument("valores", type=float, nargs="+")
+    p = sub.add_parser("escenario")
+    p.add_argument("archivo")
     a = parser.parse_args(argv)
 
     if a.orden == "casos":
@@ -204,6 +345,13 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Semana {semana:2d}: {pesos(saldo)}")
         print(f"Saldo mínimo {pesos(r['minimo'])} · primera semana negativa: "
               f"{r['semana_negativa'] or 'ninguna'}")
+    elif a.orden == "convertir-tasa":
+        print(f"Anual efectiva {a.anual:.2%} = mensual {tasa_mensual(a.anual):.4%}")
+    elif a.orden == "percentiles":
+        r = cola_deuda(a.valores)
+        print(f"P50 {r['p50']:.1f} · P95 {r['p95']:.1f} · P95-P50 {r['brecha']:.1f} puntos del PIB (hipotético)")
+    elif a.orden == "escenario":
+        print(formato_tablero(cargar_escenarios(a.archivo)))
     else:
         r = concentracion(a.montos)
         print(f"Mayor financista: {r['mayor']:.0%} · HHI: {r['hhi']:.2f}")

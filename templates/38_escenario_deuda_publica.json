@@ -1,0 +1,130 @@
+{
+  "fecha": "2026-12-03",
+  "moneda": "CLP",
+  "unidades": "montos en pesos; ventas, costos y servicio mensuales; tasas anuales efectivas",
+  "advertencia": "Datos ficticios y shocks elegidos para practicar. No provienen del FMI ni son pronósticos.",
+  "casos": {
+    "A. Crédito por renovar": {
+      "empresa": {
+        "caja": 30000000,
+        "ventas": 70000000,
+        "variable": 0.62,
+        "fijos": 20000000,
+        "servicio_actual": 1500000,
+        "plazo_meses": 36,
+        "vencimiento": {
+          "semana": 8,
+          "monto": 80000000
+        },
+        "financistas": {
+          "Banco 1": 80000000,
+          "Leasing": 15000000
+        }
+      },
+      "escenarios": {
+        "base": {
+          "supuesto": "Renueva el 100 % a 12 % anual",
+          "tasa_anual": 0.12,
+          "renovacion": 1
+        },
+        "restrictivo": {
+          "supuesto": "Renueva el 75 % a 18 % anual; ventas -5 %",
+          "tasa_anual": 0.18,
+          "renovacion": 0.75,
+          "caida_ventas": 0.05
+        },
+        "severo": {
+          "supuesto": "Renueva el 50 % a 24 % anual; ventas -12 %",
+          "tasa_anual": 0.24,
+          "renovacion": 0.5,
+          "caida_ventas": 0.12
+        }
+      }
+    },
+    "B. Importadora": {
+      "empresa": {
+        "caja": 25000000,
+        "ventas": 120000000,
+        "variable": 0.08,
+        "importaciones_usd": 80000,
+        "fijos": 22000000,
+        "servicio_actual": 3000000,
+        "plazo_meses": 24,
+        "vencimiento": {
+          "semana": 6,
+          "monto": 40000000
+        },
+        "financistas": {
+          "Banco 1": 40000000,
+          "Banco 2": 20000000
+        }
+      },
+      "escenarios": {
+        "base": {
+          "supuesto": "US$ a $950; renueva a 12 %",
+          "tc": 950,
+          "tasa_anual": 0.12,
+          "renovacion": 1
+        },
+        "restrictivo": {
+          "supuesto": "US$ a $1.045; renueva 80 % a 17 %; dos semanas con medio cobro",
+          "tc": 1045,
+          "tasa_anual": 0.17,
+          "renovacion": 0.8,
+          "semanas_atraso_cobro": 2
+        },
+        "severo": {
+          "supuesto": "US$ a $1.140; renueva 50 % a 22 %; ventas -10 %; cuatro semanas con medio cobro",
+          "tc": 1140,
+          "tasa_anual": 0.22,
+          "renovacion": 0.5,
+          "caida_ventas": 0.1,
+          "semanas_atraso_cobro": 4
+        }
+      }
+    },
+    "C1. Tecnológica que expande con deuda": {
+      "empresa": {
+        "caja": 180000000,
+        "ventas": 90000000,
+        "variable": 0.25,
+        "fijos": 78000000,
+        "plazo_meses": 36,
+        "credito_nuevo": 100000000,
+        "inversion": 60000000,
+        "financistas": {
+          "Banco 1": 100000000
+        }
+      },
+      "escenarios": {
+        "base": {
+          "supuesto": "La expansión aporta ventas desde el inicio (supuesto optimista); 14 % anual",
+          "tasa_anual": 0.14
+        },
+        "estres": {
+          "supuesto": "Ventas -30 % y 20 % anual",
+          "tasa_anual": 0.2,
+          "caida_ventas": 0.3
+        }
+      }
+    },
+    "C2. Tecnológica que conserva liquidez": {
+      "empresa": {
+        "caja": 180000000,
+        "ventas": 70000000,
+        "variable": 0.25,
+        "fijos": 55000000,
+        "plazo_meses": 36
+      },
+      "escenarios": {
+        "base": {
+          "supuesto": "Sin expansión ni deuda nueva"
+        },
+        "estres": {
+          "supuesto": "Ventas -30 %",
+          "caida_ventas": 0.3
+        }
+      }
+    }
+  }
+}

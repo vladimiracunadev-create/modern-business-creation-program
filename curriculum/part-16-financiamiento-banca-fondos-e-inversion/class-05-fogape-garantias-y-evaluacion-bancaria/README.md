@@ -114,6 +114,16 @@ Usa el caso para preparar la conversación con la entidad.
 
 *Las simulaciones no son predicciones ni recomendaciones universales.*
 
+## 🏛️ Deuda pública y Debt-at-Risk
+
+La evaluación bancaria puede endurecerse: prepara antecedentes meses antes del vencimiento y no des por hecha la renovación.
+
+**Actividad:** Arma el calendario de la situación A hacia atrás desde la semana del vencimiento.
+
+[Guía](../../../docs/24_DEUDA_PUBLICA_DEBT_AT_RISK.md) ·
+[situación A](../../../case-studies/25-deuda-publica-tres-situaciones.md#situación-a-un-crédito-por-renovar).
+Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -219,6 +229,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Calendario de publicación en el Diario Oficial de la tasa máxima convencional; la página no muestra los valores.
 - *Cómo leerla:* Usa el calendario para saber cuándo cambia y lee el valor vigente en la publicación oficial.
 - *Uso en esta clase:* aporta el marco de «Agenda de publicación de la tasa máxima convencional» para evaluar si corresponde acceder a garantías estatales y qué exige el proceso.
+
+**Fondo Monetario Internacional — Debt-at-Risk (IMF Working Paper 2025/086)**  
+<https://doi.org/10.5089/9798229010122.001> · verificado 2026-12-03
+
+- *Qué contiene:* Marco de regresión de cuantiles sobre la distribución de la deuda pública futura de países y su cola de riesgo.
+- *Cómo leerla:* Aquí se leyó solo el resumen oficial; revisa muestra, método y límites en el texto antes de citar cifras.
+- *Uso en esta clase:* aporta el marco de «Debt-at-Risk (IMF Working Paper 2025/086)» para evaluar si corresponde acceder a garantías estatales y qué exige el proceso.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·

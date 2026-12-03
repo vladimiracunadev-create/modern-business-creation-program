@@ -65,6 +65,15 @@ NEGRITA = re.compile(r"\*\*([^*]+)\*\*")
 CURSIVA = re.compile(r"(?<!\*)\*([^*\n]+)\*(?!\*)")
 CODIGO = re.compile(r"`([^`]+)`")
 HTML_BR = re.compile(r"<br\s*/?>")
+# Insignias e imágenes del README: en papel solo ensucian (quedaban como Markdown crudo).
+IMAGEN_ENLAZADA = re.compile(r"\[!\[[^\]]*\]\([^)]*\)\]\([^)]*\)")
+IMAGEN = re.compile(r"!\[[^\]]*\]\([^)]*\)")
+# Símbolos que la fuente del PDF no tiene: se traducen antes de descartar emojis,
+# porque borrarlos dejaba columnas de estado vacías y frases sin flechas.
+SIMBOLOS = {"→": "->", "←": "<-", "↔": "<->", "ᵢ": "_i"}
+# Una marca sola en una celda es el dato; acompañando a un texto es solo adorno.
+MARCAS_SOLAS = {"✅": "Sí", "❌": "No", "⏳": "Pendiente", "⚠️": "Atención", "⚠": "Atención"}
+HTML_BLOQUE = re.compile(r"</?(?:div|p|img|details|summary|section)\b[^>]*>", re.I)
 
 
 NODO = re.compile(r'^([A-Za-z0-9_]+)\s*[\[\{\(]{1,2}"?(.*?)"?[\]\}\)]{1,2}\s*$')
@@ -122,6 +131,11 @@ def mermaid_a_texto(fuente: str) -> list[str]:
 
 def limpiar(texto: str) -> str:
     """Convierte Markdown en línea al subconjunto de marcado que acepta reportlab."""
+    texto = IMAGEN.sub("", IMAGEN_ENLAZADA.sub("", texto))
+    texto = HTML_BLOQUE.sub("", texto)
+    texto = MARCAS_SOLAS.get(texto.strip(), texto)
+    for simbolo, reemplazo in SIMBOLOS.items():
+        texto = texto.replace(simbolo, reemplazo)
     texto = EMOJI.sub("", texto)
     texto = ENLACE.sub(r"\1", texto)
     texto = texto.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
@@ -155,6 +169,8 @@ def estilos() -> dict:
         "cuerpo": ParagraphStyle(
             "Cuerpo", parent=base["BodyText"], fontSize=9.3, leading=13.4,
             alignment=TA_JUSTIFY, spaceAfter=5),
+        "referencia": ParagraphStyle(
+            "Referencia", parent=base["BodyText"], fontSize=9.3, leading=13.4, spaceAfter=5),
         "meta": ParagraphStyle(
             "Meta", parent=base["BodyText"], fontSize=8.2, leading=11,
             textColor=GRIS, spaceAfter=6),
@@ -264,7 +280,7 @@ def convertir(markdown: str, est: dict, nivel_titulo: str = "h1") -> list:
                 flujo.append(Paragraph(
                     "<b>Diagrama</b> — esquema de razonamiento. La versión renderizada está en "
                     "el repositorio y en el sitio del programa.", est["meta"]))
-                for paso in mermaid_a_texto(EMOJI.sub("", "\n".join(cuerpo))):
+                for paso in mermaid_a_texto("\n".join(cuerpo)):
                     flujo.append(Paragraph(limpiar(paso), est["diagrama"]))
             else:
                 flujo.append(Preformatted("\n".join(cuerpo), est["codigo"]))
@@ -324,9 +340,16 @@ def convertir(markdown: str, est: dict, nivel_titulo: str = "h1") -> list:
             if casilla:
                 marca = "☑" if casilla.group(1).lower() == "x" else "☐"
                 contenido = casilla.group(2)
+            indice += 1
+            # Las líneas sangradas que siguen son la continuación de este punto.
+            while indice < len(lineas) and lineas[indice].startswith("  ") and lineas[indice].strip() \
+                    and not re.match(r"^([-*+]\s|\d+[.)]\s|\||```|>|#)", lineas[indice].strip()):
+                contenido += " " + lineas[indice].strip()
+                indice += 1
+            if not limpiar(contenido):
+                continue
             flujo.append(Paragraph(limpiar(contenido), est["lista"],
                                    bulletText=marca if marca == "•" else "-"))
-            indice += 1
             continue
 
         if set(despojada) <= {"-"} and len(despojada) >= 3:
@@ -340,7 +363,11 @@ def convertir(markdown: str, est: dict, nivel_titulo: str = "h1") -> list:
             parrafo_txt.append(lineas[indice].strip())
             indice += 1
         if parrafo_txt:
-            flujo.append(Paragraph(limpiar(" ".join(parrafo_txt)), est["cuerpo"]))
+            texto = limpiar(" ".join(parrafo_txt))
+            if texto:
+                # Una URL en un párrafo justificado abre huecos enormes entre palabras.
+                estilo = est["referencia"] if "http" in texto else est["cuerpo"]
+                flujo.append(Paragraph(texto, estilo))
 
     volcar_tabla()
     return flujo
@@ -382,6 +409,15 @@ def partes_ordenadas() -> list[Path]:
 
 def clases_de(parte: Path) -> list[Path]:
     return sorted(parte.glob("class-*"), key=lambda p: p.name)
+
+
+# Guías y casos que las clases enlazan: sin ellos, el PDF remite a páginas que no trae.
+ANEXOS_ENTORNO = (
+    "docs/23_RIESGO_MACROFINANCIERO.md",
+    "case-studies/24-riesgo-macrofinanciero-siete-casos.md",
+    "docs/24_DEUDA_PUBLICA_DEBT_AT_RISK.md",
+    "case-studies/25-deuda-publica-tres-situaciones.md",
+)
 
 
 def construir_manual(est: dict, solo_parte: Path | None = None) -> tuple[Path, int]:
@@ -431,6 +467,9 @@ def construir_manual(est: dict, solo_parte: Path | None = None) -> tuple[Path, i
             flujo.append(PageBreak())
 
     if not solo_parte:
+        for ruta in ANEXOS_ENTORNO:
+            flujo += convertir(leer(RAIZ / ruta), est)
+            flujo.append(PageBreak())
         flujo += convertir(leer(RAIZ / "docs" / "19_GLOSSARY.md"), est)
 
     documento.multiBuild(flujo)

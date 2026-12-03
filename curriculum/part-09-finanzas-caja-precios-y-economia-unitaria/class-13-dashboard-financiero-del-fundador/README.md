@@ -114,6 +114,16 @@ Construye el indicador que habría mostrado la dependencia.
 
 *Las simulaciones no son predicciones ni recomendaciones universales.*
 
+## 🏛️ Deuda pública y Debt-at-Risk
+
+El tablero muestra por escenario cuota, cobertura, saldo mínimo, semana negativa y concentración, con fecha y supuestos.
+
+**Actividad:** Ejecuta el tablero con tus cifras ficticias y marca qué indicador dispararía una reunión.
+
+[Guía](../../../docs/24_DEUDA_PUBLICA_DEBT_AT_RISK.md) ·
+[situación A](../../../case-studies/25-deuda-publica-tres-situaciones.md#situación-a-un-crédito-por-renovar).
+Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -219,6 +229,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
 - *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
 - *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para definir los pocos indicadores que la empresa revisará efectivamente.
+
+**Fondo Monetario Internacional — Debt-at-Risk (IMF Working Paper 2025/086)**  
+<https://doi.org/10.5089/9798229010122.001> · verificado 2026-12-03
+
+- *Qué contiene:* Marco de regresión de cuantiles sobre la distribución de la deuda pública futura de países y su cola de riesgo.
+- *Cómo leerla:* Aquí se leyó solo el resumen oficial; revisa muestra, método y límites en el texto antes de citar cifras.
+- *Uso en esta clase:* aporta el marco de «Debt-at-Risk (IMF Working Paper 2025/086)» para definir los pocos indicadores que la empresa revisará efectivamente.
 
 **Harvard Business Review Press — Financial Intelligence**  
 <https://openlibrary.org/isbn/9781591397649> · verificado 2026-11-25

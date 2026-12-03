@@ -280,6 +280,11 @@ semana 5. Ver el [manual de crisis](../docs/14_CRISIS_INSOLVENCY_CLOSURE.md).
 
 **Evaluación.** Rehaz el flujo suponiendo que el aporte de $5.000.000 no llega y decide qué cambia.
 
+## Ampliación: deuda pública
+
+Los casos 1, 2, 3 y 6 se amplían con vencimientos, golpes simultáneos y flujo semanal en las
+[tres situaciones de deuda pública](25-deuda-publica-tres-situaciones.md).
+
 ## Rúbrica común
 
 | Criterio | Insuficiente | Logrado |

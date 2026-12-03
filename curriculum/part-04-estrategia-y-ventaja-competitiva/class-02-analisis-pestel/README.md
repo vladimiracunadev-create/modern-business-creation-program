@@ -114,6 +114,16 @@ Sigue cómo una sola variable externa cambia el margen.
 
 *Las simulaciones no son predicciones ni recomendaciones universales.*
 
+## 🏛️ Deuda pública y Debt-at-Risk
+
+En el PESTEL, la deuda pública es un dato del entorno: anota fuente, fecha y qué mecanismo podría tocar tu empresa.
+
+**Actividad:** Escribe un hecho publicado, una hipótesis de transmisión y un supuesto propio, sin mezclarlos.
+
+[Guía](../../../docs/24_DEUDA_PUBLICA_DEBT_AT_RISK.md) ·
+[situación A](../../../case-studies/25-deuda-publica-tres-situaciones.md#situación-a-un-crédito-por-renovar).
+Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -226,6 +236,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Artículo de 2019 sobre la relación entre condiciones financieras y riesgo a la baja del crecimiento.
 - *Cómo leerla:* Lectura técnica opcional; este programa usa solo su idea de riesgo a la baja y no replica sus modelos.
 - *Uso en esta clase:* aporta el marco de «Vulnerable Growth» para identificar qué factores del entorno exigen preparación y en qué plazo.
+
+**Fondo Monetario Internacional — Debt-at-Risk (IMF Working Paper 2025/086)**  
+<https://doi.org/10.5089/9798229010122.001> · verificado 2026-12-03
+
+- *Qué contiene:* Marco de regresión de cuantiles sobre la distribución de la deuda pública futura de países y su cola de riesgo.
+- *Cómo leerla:* Aquí se leyó solo el resumen oficial; revisa muestra, método y límites en el texto antes de citar cifras.
+- *Uso en esta clase:* aporta el marco de «Debt-at-Risk (IMF Working Paper 2025/086)» para identificar qué factores del entorno exigen preparación y en qué plazo.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·

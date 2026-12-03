@@ -114,6 +114,16 @@ Identifica qué señal habría avisado antes.
 
 *Las simulaciones no son predicciones ni recomendaciones universales.*
 
+## 🏛️ Deuda pública y Debt-at-Risk
+
+Debt-at-Risk motiva a vigilar la cola desfavorable; tus señales deben ser propias: cotizaciones, plazos y renovaciones.
+
+**Actividad:** Define una señal observable y un umbral para cada mecanismo que vigiles.
+
+[Guía](../../../docs/24_DEUDA_PUBLICA_DEBT_AT_RISK.md) ·
+[situación A](../../../case-studies/25-deuda-publica-tres-situaciones.md#situación-a-un-crédito-por-renovar).
+Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -233,6 +243,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* README de una tesis de magíster con datos de 13 economías emergentes; reporta asociaciones entre fragilidad bancaria, riesgo de cola y spread.
 - *Cómo leerla:* Es investigación sobre países y no causal; lee sus limitaciones antes de citar una cifra.
 - *Uso en esta clase:* aporta el marco de «Fragilidad bancaria, riesgo de cola del crecimiento y spread soberano en economías emergentes (repositorio de tesis)» para definir escenarios relevantes, sus señales y la respuesta preparada.
+
+**Fondo Monetario Internacional — Debt-at-Risk (IMF Working Paper 2025/086)**  
+<https://doi.org/10.5089/9798229010122.001> · verificado 2026-12-03
+
+- *Qué contiene:* Marco de regresión de cuantiles sobre la distribución de la deuda pública futura de países y su cola de riesgo.
+- *Cómo leerla:* Aquí se leyó solo el resumen oficial; revisa muestra, método y límites en el texto antes de citar cifras.
+- *Uso en esta clase:* aporta el marco de «Debt-at-Risk (IMF Working Paper 2025/086)» para definir escenarios relevantes, sus señales y la respuesta preparada.
 
 **Doubleday — The Fifth Discipline**  
 <https://openlibrary.org/isbn/9780385517829> · verificado 2026-11-25

@@ -116,6 +116,16 @@ Comprueba si la cuota nueva cabe en el flujo.
 
 *Las simulaciones no son predicciones ni recomendaciones universales.*
 
+## 🏛️ Deuda pública y Debt-at-Risk
+
+Un deterioro fiscal no fija tu tasa; estresa la renovación con una tasa anual declarada y conviértela a mensual.
+
+**Actividad:** Calcula cuota y cobertura de la situación A y explica por qué la cuota baja en el escenario severo.
+
+[Guía](../../../docs/24_DEUDA_PUBLICA_DEBT_AT_RISK.md) ·
+[situación A](../../../case-studies/25-deuda-publica-tres-situaciones.md#situación-a-un-crédito-por-renovar).
+Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -221,6 +231,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Calendario de publicación en el Diario Oficial de la tasa máxima convencional; la página no muestra los valores.
 - *Cómo leerla:* Usa el calendario para saber cuándo cambia y lee el valor vigente en la publicación oficial.
 - *Uso en esta clase:* aporta el marco de «Agenda de publicación de la tasa máxima convencional» para determinar qué se financia con deuda, en qué plazo y a qué costo máximo aceptable.
+
+**Fondo Monetario Internacional — Debt-at-Risk (IMF Working Paper 2025/086)**  
+<https://doi.org/10.5089/9798229010122.001> · verificado 2026-12-03
+
+- *Qué contiene:* Marco de regresión de cuantiles sobre la distribución de la deuda pública futura de países y su cola de riesgo.
+- *Cómo leerla:* Aquí se leyó solo el resumen oficial; revisa muestra, método y límites en el texto antes de citar cifras.
+- *Uso en esta clase:* aporta el marco de «Debt-at-Risk (IMF Working Paper 2025/086)» para determinar qué se financia con deuda, en qué plazo y a qué costo máximo aceptable.
 
 **McGraw-Hill — Principles of Corporate Finance**  
 <https://openlibrary.org/isbn/9780071140539> · verificado 2026-11-25

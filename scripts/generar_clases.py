@@ -265,6 +265,23 @@ tipos de cambio y programas son `DINAMICO`.
 """
 
 
+def render_deuda_publica(d: dict | None) -> str:
+    """Bloque opcional: cómo leer el riesgo de deuda pública en esta materia."""
+    if not d:
+        return ""
+    return f"""## 🏛️ Deuda pública y Debt-at-Risk
+
+{d['lente']}
+
+**Actividad:** {d['actividad']}
+
+[Guía](../../../docs/24_DEUDA_PUBLICA_DEBT_AT_RISK.md) ·
+[situación {d['caso']}](../../../case-studies/25-deuda-publica-tres-situaciones.md#{d['ancla']}).
+Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
+
+"""
+
+
 def diagrama_clase(clase: dict, spec: dict) -> str:
     """Construye el diagrama de razonamiento propio de la clase.
 
@@ -505,7 +522,7 @@ Al finalizar esta clase podrás:
 **Profesionales de apoyo:** {profesionales}. La participación concreta depende del riesgo, del
 tamaño de la empresa y de la actividad económica.
 {bloque_ejemplo_y_fundamento}
-{bloque_caso}{bloque_actualizacion}{bloque_proteccion}{bloque_reputacion}{render_entorno(spec.get("entorno"))}## 🧪 Taller guiado
+{bloque_caso}{bloque_actualizacion}{bloque_proteccion}{bloque_reputacion}{render_entorno(spec.get("entorno"))}{render_deuda_publica(spec.get("deuda_publica"))}## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
 una segunda línea de carga regulatoria distinta:

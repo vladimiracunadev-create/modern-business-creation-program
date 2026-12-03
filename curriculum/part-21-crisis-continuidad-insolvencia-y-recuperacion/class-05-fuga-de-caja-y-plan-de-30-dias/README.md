@@ -150,6 +150,16 @@ Reproduce el flujo y quita el aporte supuesto.
 
 *Las simulaciones no son predicciones ni recomendaciones universales.*
 
+## 🏛️ Deuda pública y Debt-at-Risk
+
+Con crédito restringido, el flujo de 13 semanas manda: prioriza obligaciones y acuerda antes de la semana negativa.
+
+**Actividad:** Propón un plan para el escenario restrictivo de la situación B y declara qué requiere aceptación de terceros.
+
+[Guía](../../../docs/24_DEUDA_PUBLICA_DEBT_AT_RISK.md) ·
+[situación B](../../../case-studies/25-deuda-publica-tres-situaciones.md#situación-b-importadora-con-crédito-y-dólar-a-la-vez).
+Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -283,6 +293,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
 - *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
 - *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para ejecutar el plan de estabilización de caja con prioridades definidas.
+
+**Fondo Monetario Internacional — Debt-at-Risk (IMF Working Paper 2025/086)**  
+<https://doi.org/10.5089/9798229010122.001> · verificado 2026-12-03
+
+- *Qué contiene:* Marco de regresión de cuantiles sobre la distribución de la deuda pública futura de países y su cola de riesgo.
+- *Cómo leerla:* Aquí se leyó solo el resumen oficial; revisa muestra, método y límites en el texto antes de citar cifras.
+- *Uso en esta clase:* aporta el marco de «Debt-at-Risk (IMF Working Paper 2025/086)» para ejecutar el plan de estabilización de caja con prioridades definidas.
 
 **HarperBusiness — The Hard Thing About Hard Things**  
 <https://openlibrary.org/isbn/9780062273215> · verificado 2026-11-25

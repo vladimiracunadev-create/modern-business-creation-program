@@ -383,8 +383,9 @@ img{max-width:100%;height:auto}
 footer{border-top:1px solid var(--borde);color:var(--tenue);font-size:.85rem;
   padding:1.4rem 1.1rem;text-align:center}
 @media (max-width:900px){
-  .envoltura{grid-template-columns:1fr;gap:1rem}
-  aside{position:static;max-height:none;border-bottom:1px solid var(--borde);padding-bottom:1rem}
+  .envoltura{grid-template-columns:minmax(0,1fr);gap:1rem}
+  aside{order:2;position:static;max-height:none;border-top:1px solid var(--borde);padding-top:1rem}
+  main{order:1}
 }
 """
 
@@ -694,7 +695,7 @@ def main() -> int:
         if indice.exists():
             continue
         enlaces = "".join(
-            f'<li><a href="{p.relative_to(SALIDA / carpeta).as_posix()}">{p.stem}</a></li>'
+            f'<li><a href="{p.relative_to(SALIDA / carpeta).as_posix()}">{titulo_de(p)}</a></li>'
             for p in sorted((SALIDA / carpeta).glob("*.html"))
         )
         indice.parent.mkdir(parents=True, exist_ok=True)
@@ -713,6 +714,12 @@ def main() -> int:
 
     print(f"OK: sitio generado en site/ con {len(paginas)} páginas y sin enlaces internos rotos.")
     return 0
+
+
+def titulo_de(pagina_html: Path) -> str:
+    """Título legible de una página ya generada, para los índices de carpeta."""
+    hallado = re.search(r"<title>(.*?)(?: · [^<]*)?</title>", pagina_html.read_text(encoding="utf-8"))
+    return hallado.group(1) if hallado else pagina_html.stem
 
 
 def verificar_enlaces() -> dict[str, int]:

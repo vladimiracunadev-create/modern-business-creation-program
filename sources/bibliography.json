@@ -3864,6 +3864,39 @@
       "como_leerla": "Programas, requisitos y montos cambian: confirma la vigencia con el intermediario y anota la fecha de consulta.",
       "nota": "Riesgo macrofinanciero.",
       "last_checked": "2026-12-03"
+    },
+    {
+      "id": "fmi-debt-at-risk",
+      "manifest_id": "IMF_DAR",
+      "type": "paper",
+      "authors": [
+        "Davide Furceri",
+        "Domenico Giannone",
+        "Faizaan Kisat",
+        "Waikei R. Lam",
+        "Hongchi Li"
+      ],
+      "title": "Debt-at-Risk (IMF Working Paper 2025/086)",
+      "locator": "https://doi.org/10.5089/9798229010122.001",
+      "authority": "Fondo Monetario Internacional",
+      "accessed": "2026-12-03",
+      "used_in": [
+        "curriculum/part-04-estrategia-y-ventaja-competitiva/class-02-analisis-pestel",
+        "curriculum/part-04-estrategia-y-ventaja-competitiva/class-13-escenarios-y-senales-tempranas",
+        "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-11-deuda-buena-deuda-mala-y-costo-de-capital",
+        "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-12-escenarios-base-estres-y-supervivencia",
+        "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-13-dashboard-financiero-del-fundador",
+        "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-05-fogape-garantias-y-evaluacion-bancaria",
+        "curriculum/part-18-comercio-exterior-e-internacionalizacion/class-10-fx-y-riesgo-cambiario",
+        "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-01-mapa-integral-de-riesgos",
+        "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-05-fuga-de-caja-y-plan-de-30-dias"
+      ],
+      "status": "verificada",
+      "que_contiene": "Marco de regresión de cuantiles sobre la distribución de la deuda pública futura de países y su cola de riesgo.",
+      "como_leerla": "Aquí se leyó solo el resumen oficial; revisa muestra, método y límites en el texto antes de citar cifras.",
+      "nota": "Deuda pública y escenarios.",
+      "last_checked": "2026-12-03",
+      "doi": "10.5089/9798229010122.001"
     }
   ]
 }

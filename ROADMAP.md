@@ -30,6 +30,8 @@ material complementario.
 - [x] Integrar inteligencia económica, espionaje industrial y protección del conocimiento en 38 clases existentes, con guía, caso NVIDIA (en curso) y marco legal chileno verificado, sin añadir clases.
 - [x] Integrar reputación, crisis y confianza en 31 clases existentes con guía, siete simulaciones, nueve plantillas y base legal leída en la BCN (2026-11-25), sin añadir clases.
 - [x] Integrar riesgo macrofinanciero, resiliencia y financiamiento en 21 clases existentes con guía, siete casos, calculadoras con pruebas y plantillas 34 a 37, sin añadir clases.
+- [x] Integrar deuda pública y Debt-at-Risk en 9 clases existentes con guía, tres situaciones reproducibles y escenarios ejecutables.
+- [ ] Leer el texto completo de Debt-at-Risk (hasta ahora solo el resumen oficial) y completar muestra, método y límites.
 - [ ] Leer los reglamentos de la Ley 21.663 y la Ley 21.719 cuando se publiquen y las sanciones de la Ley 21.719 cuando se acerque su vigencia (15-10-2027).
 - [ ] Actualizar el caso NVIDIA cuando el directorio, el Congreso o las autoridades publiquen resultados oficiales.
 - [ ] Revalidar contra fuente oficial las clases marcadas `DINAMICO` (partes 11, 15 y 16) y registrar la fecha de verificación por clase.

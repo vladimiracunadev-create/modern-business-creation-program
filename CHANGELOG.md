@@ -7,6 +7,9 @@ Versionado según [SemVer](https://semver.org/lang/es/).
 
 ### Añadido
 
+- **Deuda pública y Debt-at-Risk**: guía `docs/24`, tres situaciones (`case-studies/25`), archivo de escenarios
+  (plantilla 38), comandos `escenario`, `convertir-tasa` y `percentiles`, bloque en 9 clases existentes y la fuente
+  del FMI (leído solo su resumen oficial).
 - **Riesgo macrofinanciero, resiliencia y financiamiento**: guía `docs/23_RIESGO_MACROFINANCIERO.md`, bloque
   «Entorno macrofinanciero» en 21 clases existentes (sin crear ni renumerar clases), siete casos sintéticos
   (`case-studies/24`), plantillas 34 a 37, calculadoras `scripts/herramientas_financieras.py` con pruebas, y
@@ -98,6 +101,9 @@ Versionado según [SemVer](https://semver.org/lang/es/).
 
 ### Corregido
 
+- PDF: sin insignias ni HTML del README impresos como texto, subíndice legible, puntos de lista partidos unidos,
+  referencias con URL sin huecos, y las guías y casos que enlazan las clases ahora van incluidos.
+- Sitio: en móvil el contenido aparece antes que el menú y no se corta; los índices de carpeta muestran títulos.
 - **Vigencia de la Ley 21.719.** La Ley 21.855 (Diario Oficial, 23-11-2026) sustituyó el 1-12-2026
   por el **15-10-2027**. Se corrigió en clases, partes, glosario, guías, manifiestos y README. El
   título histórico de la clase 147 conserva «desde 1-dic-2026» para no alterar la numeración ni los

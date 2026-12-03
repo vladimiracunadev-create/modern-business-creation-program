@@ -10,7 +10,7 @@ son sintéticos (`GUIA-PRACTICA`). Fecha de consulta de fuentes: **2026-12-03**.
 ## 1. El camino de transmisión
 
 ```mermaid
-flowchart LR
+flowchart TD
     ECO["Economía:<br/>ciclo, inflación, tipo de cambio,<br/>riesgo país"] --> FIN["Sistema financiero:<br/>costo y disponibilidad de crédito"]
     ECO --> DEM["Clientes y proveedores"]
     FIN --> CAJA["Caja de la empresa"]
@@ -162,6 +162,9 @@ quién lo tiene?
 - [ ] se comparan al menos tres alternativas con sus riesgos;
 - [ ] la decisión tiene responsable, umbral y fecha de revisión;
 - [ ] ninguna simulación se presenta como predicción.
+
+Para deuda pública y escenarios de refinanciamiento sigue en la
+[guía de Debt-at-Risk](24_DEUDA_PUBLICA_DEBT_AT_RISK.md).
 
 ## 12. Glosario
 
