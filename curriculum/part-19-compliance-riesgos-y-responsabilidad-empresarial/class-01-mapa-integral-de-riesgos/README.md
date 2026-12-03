@@ -171,6 +171,19 @@ Registra cada mecanismo como hipótesis con señal, dueño y respuesta; no como 
 [situación A](../../../case-studies/25-deuda-publica-tres-situaciones.md#situación-a-un-crédito-por-renovar).
 Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
 
+## 🔁 Renovación de créditos
+
+El riesgo de renovación se registra con probabilidad supuesta, señal, dueño y respuesta.
+
+- **Fórmula:** `Tasa supuesta = tasa actual + traspaso × cambio del spread`
+- **Ejercicio:** Registra el riesgo con traspaso 0, 50 y 100 % y explica por qué es una hipótesis.
+- **Error frecuente:** Tratar el spread soberano como la tasa propia.
+
+[Guía](../../../docs/25_RENOVACION_DE_CREDITOS.md) ·
+[caso resuelto](../../../case-studies/26-renovacion-anual-de-credito.md) ·
+[rúbrica](../../../docs/25_RENOVACION_DE_CREDITOS.md#9-ejercicios-y-rúbrica). Cifras ficticias; toda
+respuesta se justifica con números.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con

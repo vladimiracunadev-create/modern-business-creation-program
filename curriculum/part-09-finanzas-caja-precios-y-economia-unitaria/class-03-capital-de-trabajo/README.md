@@ -114,6 +114,19 @@ Mira cuánto capital queda atrapado en cuentas por cobrar e inventario.
 
 *Las simulaciones no son predicciones ni recomendaciones universales.*
 
+## 🔁 Renovación de créditos
+
+El capital de trabajo financiado con crédito anual depende de que lo renueven.
+
+- **Fórmula:** `Interés = principal × tasa`
+- **Ejercicio:** Con 1.000.000 y tasa que pasa de 6 % a 10 %, calcula el interés adicional y compáralo con el flujo de 90.000.
+- **Error frecuente:** Financiar un déficit permanente como si fuera estacional.
+
+[Guía](../../../docs/25_RENOVACION_DE_CREDITOS.md) ·
+[caso resuelto](../../../case-studies/26-renovacion-anual-de-credito.md) ·
+[rúbrica](../../../docs/25_RENOVACION_DE_CREDITOS.md#9-ejercicios-y-rúbrica). Cifras ficticias; toda
+respuesta se justifica con números.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con

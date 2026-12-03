@@ -31,6 +31,7 @@ material complementario.
 - [x] Integrar reputación, crisis y confianza en 31 clases existentes con guía, siete simulaciones, nueve plantillas y base legal leída en la BCN (2026-11-25), sin añadir clases.
 - [x] Integrar riesgo macrofinanciero, resiliencia y financiamiento en 21 clases existentes con guía, siete casos, calculadoras con pruebas y plantillas 34 a 37, sin añadir clases.
 - [x] Integrar deuda pública y Debt-at-Risk en 9 clases existentes con guía, tres situaciones reproducibles y escenarios ejecutables.
+- [x] Integrar renovación de créditos y supervivencia en 8 clases existentes con guía, caso de diez escenarios y calculadora anual.
 - [ ] Leer el texto completo de Debt-at-Risk (hasta ahora solo el resumen oficial) y completar muestra, método y límites.
 - [ ] Leer los reglamentos de la Ley 21.663 y la Ley 21.719 cuando se publiquen y las sanciones de la Ley 21.719 cuando se acerque su vigencia (15-10-2027).
 - [ ] Actualizar el caso NVIDIA cuando el directorio, el Congreso o las autoridades publiquen resultados oficiales.

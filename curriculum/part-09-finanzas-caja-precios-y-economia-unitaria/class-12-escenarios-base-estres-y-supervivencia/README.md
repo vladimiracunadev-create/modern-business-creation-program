@@ -124,6 +124,19 @@ El escenario severo debe combinar ventas, costo y disponibilidad de crédito, si
 [situación C](../../../case-studies/25-deuda-publica-tres-situaciones.md#situación-c-expandir-con-deuda-o-conservar-liquidez).
 Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
 
+## 🔁 Renovación de créditos
+
+Los escenarios combinan tasa, renovación, ventas y costos durante varios años.
+
+- **Fórmula:** `Caja final = caja + flujo − servicio + activos + aporte`
+- **Ejercicio:** Ejecuta los escenarios parcial, ventas y cliente y ordena cuál deja antes sin caja.
+- **Error frecuente:** Declarar insolvencia sin comparar activos, deudas y alternativas.
+
+[Guía](../../../docs/25_RENOVACION_DE_CREDITOS.md) ·
+[caso resuelto](../../../case-studies/26-renovacion-anual-de-credito.md) ·
+[rúbrica](../../../docs/25_RENOVACION_DE_CREDITOS.md#9-ejercicios-y-rúbrica). Cifras ficticias; toda
+respuesta se justifica con números.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con

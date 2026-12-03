@@ -150,6 +150,19 @@ Parte de la cuota estresada del caso.
 
 *Las simulaciones no son predicciones ni recomendaciones universales.*
 
+## 🔁 Renovación de créditos
+
+Reestructurar sirve si la cuota nueva cabe en el flujo y el acreedor la acepta.
+
+- **Fórmula:** `Cuota = M·i / (1 − (1+i)^−n), con i y n anuales`
+- **Ejercicio:** Compara la reestructuración sola con la que suma aporte y decide cuál se puede proponer.
+- **Error frecuente:** Negociar después del atraso.
+
+[Guía](../../../docs/25_RENOVACION_DE_CREDITOS.md) ·
+[caso resuelto](../../../case-studies/26-renovacion-anual-de-credito.md) ·
+[rúbrica](../../../docs/25_RENOVACION_DE_CREDITOS.md#9-ejercicios-y-rúbrica). Cifras ficticias; toda
+respuesta se justifica con números.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con

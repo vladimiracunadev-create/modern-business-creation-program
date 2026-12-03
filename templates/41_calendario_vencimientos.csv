@@ -1,0 +1,6 @@
+mes,deuda,flujo_disponible,intereses,capital_que_vence,renovacion_supuesta,nota
+2027-01,Banco A,7500,0,0,0,ficticio
+2027-02,Banco A,7500,0,0,0,ficticio
+2027-03,Banco A,7500,80000,1000000,1,renovacion anual supuesta
+2027-03,Proveedor,0,0,60000,0,se paga al vencer
+2027-04,Banco A,7500,0,0,0,ficticio

@@ -18,11 +18,19 @@ Uso:
   python scripts/herramientas_financieras.py convertir-tasa --anual 0.18
   python scripts/herramientas_financieras.py percentiles 60 62 63 65 68 71 75 80
   python scripts/herramientas_financieras.py escenario templates/38_escenario_deuda_publica.json
+  python scripts/herramientas_financieras.py renovacion templates/39_renovacion_credito.csv
+  python scripts/herramientas_financieras.py renovacion templates/39_renovacion_credito.csv --detalle rechazada
+  python scripts/herramientas_financieras.py vencimientos templates/41_calendario_vencimientos.csv --caja 100000
+  python scripts/herramientas_financieras.py transmision --tasa 0.08 --spread 0.02 --traspaso 0.5
+  python scripts/herramientas_financieras.py soberano
+  python scripts/herramientas_financieras.py liquidacion --obligaciones 1150000 \\
+      --activos 120000:1 250000:0.8 300000:0.5 600000:0.4
 """
 
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import sys
 from datetime import date
@@ -275,6 +283,237 @@ def formato_tablero(datos: dict) -> str:
     return "\n".join(lineas)
 
 
+def flujo_operativo(ventas: float, variable: float, fijos: float) -> float:
+    """Flujo anual disponible antes de intereses y capital."""
+    return ventas * (1 - variable) - fijos
+
+
+def tasa_empresa(tasa_actual: float, delta_spread: float, traspaso: float) -> float:
+    """Tasa ofrecida bajo una hipótesis explícita: solo una fracción del spread llega a la empresa."""
+    if not 0 <= traspaso <= 1:
+        raise ValueError("el traspaso es una fracción entre 0 y 1")
+    return tasa_actual + traspaso * delta_spread
+
+
+def tabla_credito(deuda: float, tasas: list[float], flujos: list[float], caja: float,
+                  renovaciones: list[float] | None = None, costo_renovacion: float = 0.0,
+                  caja_minima: float = 0.0, otra_monto: float = 0.0, otra_tasa: float = 0.0,
+                  venta_activos: float = 0.0, aporte: float = 0.0,
+                  reestructurar_en: int = 0, plazo_reestructuracion: int = 0,
+                  tasa_reestructuracion: float = 0.0) -> list[dict]:
+    """Tabla anual de un crédito que vence cada año.
+
+    Tasas anuales efectivas, montos en una sola moneda. `renovaciones[t]` es la
+    fracción del capital que el acreedor renueva al final del año t. Otra
+    institución, venta de activos y aporte solo actúan en el primer año en que la
+    renovación no es completa, y nunca prestan más que el capital no renovado
+    (así no se cuenta dos veces un préstamo refinanciado).
+    """
+    anios = len(tasas)
+    renovaciones = renovaciones or [1.0] * anios
+    if not len(flujos) == len(renovaciones) == anios or not anios:
+        raise ValueError("tasas, flujos y renovaciones deben tener el mismo largo")
+    if deuda < 0 or any(t < 0 for t in tasas) or any(not 0 <= r <= 1 for r in renovaciones):
+        raise ValueError("deuda y tasas no negativas; renovación entre 0 y 1")
+    principal, otro, cuota_anual = deuda, 0.0, 0.0
+    apoyo_usado, restantes = False, 0
+    filas = []
+    for t in range(anios):
+        inicial_caja = caja
+        tasa_usada = tasa_reestructuracion if restantes else tasas[t]
+        otro_vigente = otro
+        interes = principal * tasa_usada + otro * otra_tasa
+        costos = vence = renovado = nuevo_otro = pagado = activos = capital = 0.0
+        if restantes:
+            interes_principal = principal * tasa_reestructuracion
+            vence = pagado = principal if restantes == 1 else min(principal, cuota_anual - interes_principal)
+            principal -= pagado
+            restantes -= 1
+        else:
+            vence = principal + otro
+            if reestructurar_en == t + 1 and plazo_reestructuracion:
+                # Aporte y venta de activos abonan capital antes de pactar las cuotas.
+                activos = min(venta_activos, vence)
+                capital = min(aporte, vence - activos)
+                pagado = activos + capital
+                principal, otro = vence - pagado, 0.0
+                restantes = plazo_reestructuracion
+                cuota_anual = cuota(principal, tasa_reestructuracion, plazo_reestructuracion)
+                costos = principal * costo_renovacion
+                vence = 0.0
+            else:
+                renovado = principal * renovaciones[t]
+                sin_renovar = principal - renovado
+                if sin_renovar > 0 and not apoyo_usado:
+                    nuevo_otro = min(otra_monto, sin_renovar)
+                    activos, capital = venta_activos, aporte
+                    apoyo_usado = True
+                pagado = sin_renovar - nuevo_otro
+                # El crédito ya tomado en otra entidad se supone renovado cada año.
+                costos = (renovado + nuevo_otro + otro_vigente) * costo_renovacion
+                principal, otro = renovado, otro + nuevo_otro
+        servicio = interes + costos + pagado
+        caja = inicial_caja + flujos[t] - servicio + activos + capital
+        operativo = flujos[t] - interes - costos
+        alertas = []
+        if caja < 0:
+            alertas.append("no alcanza a pagar")
+        elif caja < caja_minima:
+            alertas.append("bajo la caja mínima")
+        if servicio > 0 and flujos[t] < servicio:
+            alertas.append("cobertura bajo 1")
+        filas.append({
+            "anio": t + 1,
+            "tasa": tasa_usada,
+            "interes": interes, "costos": costos, "vence": vence, "refinanciado": renovado + nuevo_otro + (otro_vigente if vence else 0),
+            "capital_pagado": pagado, "deuda_final": principal + otro,
+            "costo_financiero": interes + costos,
+            "dscr": flujos[t] / servicio if servicio > 0 else None,
+            "cobertura_sin_renovar": flujos[t] / (interes + vence) if interes + vence > 0 else None,
+            "caja_final": caja,
+            "capital_adicional": max(0.0, caja_minima - caja),
+            "meses_supervivencia": max(caja, 0) / (-operativo / 12) if operativo < 0 else None,
+            "alertas": alertas,
+        })
+    return filas
+
+
+def _lista(texto: str) -> list[float]:
+    return [float(x) for x in texto.split("|")]
+
+
+def cargar_renovacion(ruta: str | Path) -> dict:
+    """Lee la plantilla 39: una fila por escenario; las series anuales se separan con «|»."""
+    salida = {}
+    with open(ruta, encoding="utf-8", newline="") as archivo:
+        for fila in csv.DictReader(archivo):
+            if not fila["supuesto"].strip():
+                raise ValueError(f"{fila['escenario']}: falta el supuesto escrito")
+            tasas = _lista(fila["tasas"])
+            numero = {k: float(fila[k] or 0) for k in (
+                "deuda", "caja", "caja_minima", "variable", "fijos", "costo_renovacion", "otra_monto",
+                "otra_tasa", "venta_activos", "aporte", "plazo_reestructuracion", "tasa_reestructuracion",
+                "reestructurar_en")}
+            ventas = _lista(fila["ventas"])
+            salida[fila["escenario"]] = {
+                "supuesto": fila["supuesto"], "moneda": fila["moneda"],
+                "args": {
+                    "deuda": numero["deuda"], "tasas": tasas, "caja": numero["caja"],
+                    "flujos": [flujo_operativo(v, numero["variable"], numero["fijos"]) for v in ventas],
+                    "renovaciones": _lista(fila["renovaciones"]),
+                    "costo_renovacion": numero["costo_renovacion"], "caja_minima": numero["caja_minima"],
+                    "otra_monto": numero["otra_monto"], "otra_tasa": numero["otra_tasa"],
+                    "venta_activos": numero["venta_activos"], "aporte": numero["aporte"],
+                    "reestructurar_en": int(numero["reestructurar_en"]),
+                    "plazo_reestructuracion": int(numero["plazo_reestructuracion"]),
+                    "tasa_reestructuracion": numero["tasa_reestructuracion"],
+                },
+            }
+    return salida
+
+
+def resumen_renovacion(filas: list[dict]) -> dict:
+    negativa = next((f["anio"] for f in filas if f["caja_final"] < 0), None)
+    return {
+        "costo_financiero": sum(f["costo_financiero"] for f in filas),
+        "caja_minima": min(f["caja_final"] for f in filas),
+        "caja_final": filas[-1]["caja_final"],
+        "deuda_final": filas[-1]["deuda_final"],
+        "primer_anio_sin_caja": negativa,
+        "capital_adicional": max(f["capital_adicional"] for f in filas),
+    }
+
+
+def trece_semanas(caja: float, flujo_anual: float, semana_vencimiento: int,
+                  interes: float, capital_no_renovado: float) -> dict:
+    """Flujo de 13 semanas alrededor de un vencimiento: operación pareja y pago en una semana."""
+    if not 1 <= semana_vencimiento <= SEMANAS:
+        raise ValueError("la semana de vencimiento va de 1 a 13")
+    semanal = flujo_anual / 52
+    cobros = [max(semanal, 0)] * SEMANAS
+    pagos = [max(-semanal, 0)] * SEMANAS
+    pagos[semana_vencimiento - 1] += interes + capital_no_renovado
+    return flujo_semanal(caja, cobros, pagos)
+
+
+def liquidacion(activos: list[tuple[float, float]], obligaciones: float) -> dict:
+    """Cuánto cubren los activos al valor recuperable: (valor libro, fracción recuperable).
+
+    Es una señal para pedir asesoría, no una declaración de insolvencia: no ordena
+    preferencias ni calcula costos del procedimiento.
+    """
+    recuperable = sum(valor * fraccion for valor, fraccion in activos)
+    return {"recuperable": recuperable, "brecha": max(0.0, obligaciones - recuperable),
+            "cobertura": recuperable / obligaciones if obligaciones > 0 else None}
+
+
+def calendario(ruta: str | Path, caja: float, caja_minima: float = 0.0) -> list[dict]:
+    """Calendario de vencimientos (plantilla 41) con saldo tras cada mes."""
+    meses: dict[str, dict] = {}
+    with open(ruta, encoding="utf-8", newline="") as archivo:
+        for fila in csv.DictReader(archivo):
+            m = meses.setdefault(fila["mes"], {"mes": fila["mes"], "flujo": 0.0, "intereses": 0.0,
+                                               "capital": 0.0, "renovado": 0.0})
+            m["flujo"] += float(fila["flujo_disponible"] or 0)
+            m["intereses"] += float(fila["intereses"] or 0)
+            capital = float(fila["capital_que_vence"] or 0)
+            m["capital"] += capital
+            m["renovado"] += capital * float(fila["renovacion_supuesta"] or 0)
+    salida = []
+    for m in sorted(meses.values(), key=lambda x: x["mes"]):
+        caja += m["flujo"] - m["intereses"] - m["capital"] + m["renovado"]
+        salida.append(dict(m, caja=caja, alerta=caja < caja_minima))
+    return salida
+
+
+SOBERANO = {"deuda": 6000.0, "vence_por_anio": 600.0, "cupon": 0.05, "referencia": 0.04,
+            "spreads": [0.02, 0.04, 0.06], "reservas": 1500.0}
+
+
+def soberano(deuda: float, vence_por_anio: float, cupon: float, referencia: float,
+             spreads: list[float], reservas: float) -> dict:
+    """Estado ficticio en millones de US$: solo lo que se refinancia toma la tasa nueva."""
+    costo, nuevos, filas = deuda * cupon, 0.0, []
+    for anio, spread in enumerate(spreads, 1):
+        tasa = referencia + spread
+        # El cupón pactado de lo no vencido no cambia; cada tramo nuevo fija el suyo.
+        nuevos += vence_por_anio
+        costo += vence_por_anio * (tasa - cupon)
+        filas.append({"anio": anio, "spread": spread, "tasa_nueva": tasa, "refinanciado": vence_por_anio,
+                      "intereses": costo, "deuda": deuda})
+    return {"filas": filas, "anios_sin_acceso": reservas / vence_por_anio}
+
+
+def miles(valor: float) -> str:
+    return f"{round(valor):,}".replace(",", ".")
+
+
+def formato_renovacion(datos: dict, detalle: str | None = None) -> str:
+    if detalle:
+        if detalle not in datos:
+            raise ValueError(f"no existe el escenario «{detalle}»: {', '.join(datos)}")
+        e = datos[detalle]
+        lineas = [f"{detalle}: {e['supuesto']} ({e['moneda']})",
+                  "| Año | Tasa | Interés | Costos | Vence | Refinanciado | DSCR | Caja final | Falta | Meses | Alertas |",
+                  "|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
+        for f in tabla_credito(**e["args"]):
+            dscr = "-" if f["dscr"] is None else f"{f['dscr']:.2f}"
+            lineas.append(
+                f"| {f['anio']} | {f['tasa']:.0%} | {miles(f['interes'])} | {miles(f['costos'])} | "
+                f"{miles(f['vence'])} | {miles(f['refinanciado'])} | {dscr} | {miles(f['caja_final'])} | "
+                f"{miles(f['capital_adicional'])} | "
+                f"{'-' if f['meses_supervivencia'] is None else format(f['meses_supervivencia'], '.1f')} | {'; '.join(f['alertas']) or '-'} |")
+        return "\n".join(lineas)
+    lineas = ["| Escenario | Costo financiero | Caja mínima | Caja final | Deuda final | Primer año sin caja |",
+              "|---|---:|---:|---:|---:|---:|"]
+    for nombre, e in datos.items():
+        r = resumen_renovacion(tabla_credito(**e["args"]))
+        lineas.append(f"| {nombre} | {miles(r['costo_financiero'])} | {miles(r['caja_minima'])} | "
+                      f"{miles(r['caja_final'])} | {miles(r['deuda_final'])} | "
+                      f"{r['primer_anio_sin_caja'] or 'ninguno'} |")
+    return "\n".join(lineas)
+
+
 def pesos(valor: float) -> str:
     """Formato chileno: $1.234.567 (negativos con signo delante)."""
     signo = "-" if valor < 0 else ""
@@ -315,6 +554,20 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("valores", type=float, nargs="+")
     p = sub.add_parser("escenario")
     p.add_argument("archivo")
+    p = sub.add_parser("renovacion")
+    p.add_argument("archivo")
+    p.add_argument("--detalle")
+    p = sub.add_parser("vencimientos")
+    p.add_argument("archivo")
+    p.add_argument("--caja", type=float, required=True)
+    p.add_argument("--minima", type=float, default=0)
+    p = sub.add_parser("liquidacion")
+    p.add_argument("--obligaciones", type=float, required=True)
+    p.add_argument("--activos", nargs="+", required=True, help="valor:fracción recuperable")
+    p = sub.add_parser("transmision")
+    for nombre in ("tasa", "spread", "traspaso"):
+        p.add_argument(f"--{nombre}", type=float, required=True)
+    sub.add_parser("soberano")
     a = parser.parse_args(argv)
 
     if a.orden == "casos":
@@ -350,6 +603,25 @@ def main(argv: list[str] | None = None) -> int:
     elif a.orden == "percentiles":
         r = cola_deuda(a.valores)
         print(f"P50 {r['p50']:.1f} · P95 {r['p95']:.1f} · P95-P50 {r['brecha']:.1f} puntos del PIB (hipotético)")
+    elif a.orden == "renovacion":
+        print(formato_renovacion(cargar_renovacion(a.archivo), a.detalle))
+    elif a.orden == "vencimientos":
+        for m in calendario(a.archivo, a.caja, a.minima):
+            print(f"{m['mes']}: vence {miles(m['capital'])} · renovado {miles(m['renovado'])} · "
+                  f"intereses {miles(m['intereses'])} · caja {miles(m['caja'])}{' · ALERTA' if m['alerta'] else ''}")
+    elif a.orden == "liquidacion":
+        r = liquidacion([tuple(map(float, x.split(":"))) for x in a.activos], a.obligaciones)
+        print(f"Recuperable {miles(r['recuperable'])} · brecha {miles(r['brecha'])} · cobertura {r['cobertura']:.0%}")
+    elif a.orden == "transmision":
+        print(f"Tasa ofrecida supuesta: {tasa_empresa(a.tasa, a.spread, a.traspaso):.2%} "
+              f"(traspaso {a.traspaso:.0%}, hipótesis)")
+    elif a.orden == "soberano":
+        r = soberano(**SOBERANO)
+        print("Estado ficticio, millones de US$")
+        for f in r["filas"]:
+            print(f"Año {f['anio']}: spread {f['spread']:.0%} · tasa nueva {f['tasa_nueva']:.0%} · "
+                  f"refinancia {miles(f['refinanciado'])} · intereses {miles(f['intereses'])}")
+        print(f"Sin acceso al crédito, las reservas cubren {r['anios_sin_acceso']:.1f} años de vencimientos")
     elif a.orden == "escenario":
         print(formato_tablero(cargar_escenarios(a.archivo)))
     else:

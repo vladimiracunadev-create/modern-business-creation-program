@@ -417,6 +417,8 @@ ANEXOS_ENTORNO = (
     "case-studies/24-riesgo-macrofinanciero-siete-casos.md",
     "docs/24_DEUDA_PUBLICA_DEBT_AT_RISK.md",
     "case-studies/25-deuda-publica-tres-situaciones.md",
+    "docs/25_RENOVACION_DE_CREDITOS.md",
+    "case-studies/26-renovacion-anual-de-credito.md",
 )
 
 

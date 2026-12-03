@@ -124,6 +124,19 @@ La evaluación bancaria puede endurecerse: prepara antecedentes meses antes del 
 [situación A](../../../case-studies/25-deuda-publica-tres-situaciones.md#situación-a-un-crédito-por-renovar).
 Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
 
+## 🔁 Renovación de créditos
+
+La evaluación bancaria decide cuánto se renueva; prepara alternativas antes.
+
+- **Fórmula:** `Capital pagado = principal − refinanciado`
+- **Ejercicio:** Calcula qué ocurre si renuevan 50 % y cuánto falta para volver a la caja mínima.
+- **Error frecuente:** Suponer que la garantía asegura la renovación.
+
+[Guía](../../../docs/25_RENOVACION_DE_CREDITOS.md) ·
+[caso resuelto](../../../case-studies/26-renovacion-anual-de-credito.md) ·
+[rúbrica](../../../docs/25_RENOVACION_DE_CREDITOS.md#9-ejercicios-y-rúbrica). Cifras ficticias; toda
+respuesta se justifica con números.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con

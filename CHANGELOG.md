@@ -7,6 +7,9 @@ Versionado según [SemVer](https://semver.org/lang/es/).
 
 ### Añadido
 
+- **Renovación de créditos y supervivencia**: guía `docs/25`, caso de diez escenarios (`case-studies/26`),
+  plantillas 39 a 41, comandos `renovacion`, `vencimientos`, `transmision`, `soberano` y `liquidacion` con pruebas, y
+  bloque en 8 clases existentes.
 - **Deuda pública y Debt-at-Risk**: guía `docs/24`, tres situaciones (`case-studies/25`), archivo de escenarios
   (plantilla 38), comandos `escenario`, `convertir-tasa` y `percentiles`, bloque en 9 clases existentes y la fuente
   del FMI (leído solo su resumen oficial).

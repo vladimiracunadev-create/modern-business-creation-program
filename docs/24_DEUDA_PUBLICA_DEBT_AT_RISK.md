@@ -155,6 +155,9 @@ sobre supuestos inventados; el flujo semanal reparte los montos en forma pareja 
 ni comisiones. La [investigación sobre fragilidad bancaria y spread soberano](https://github.com/mauriciovalenzuela742/Financial-fragility-tail-risk-and-sovereign-spread-in-emerging-economies)
 es una referencia distinta, con asociaciones y no efectos causales (ver la sección 8 de la guía anterior).
 
+Para seguir un crédito que se renueva cada año, ve a la
+[guía de renovación de créditos](25_RENOVACION_DE_CREDITOS.md).
+
 ## 12. Glosario
 
 | Término | Definición operacional |

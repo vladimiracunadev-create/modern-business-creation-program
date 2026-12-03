@@ -124,6 +124,19 @@ El tablero muestra por escenario cuota, cobertura, saldo mínimo, semana negativ
 [situación A](../../../case-studies/25-deuda-publica-tres-situaciones.md#situación-a-un-crédito-por-renovar).
 Los escenarios son ficticios: una variación de la deuda pública no fija la tasa de tu crédito.
 
+## 🔁 Renovación de créditos
+
+El tablero lleva vencimientos, cobertura, caja mínima y alertas con fecha.
+
+- **Fórmula:** `DSCR = flujo / (intereses + costos + capital pagado)`
+- **Ejercicio:** Arma el calendario de vencimientos y define la alerta que convoca a la dirección.
+- **Error frecuente:** Mirar solo el saldo de la deuda.
+
+[Guía](../../../docs/25_RENOVACION_DE_CREDITOS.md) ·
+[caso resuelto](../../../case-studies/26-renovacion-anual-de-credito.md) ·
+[rúbrica](../../../docs/25_RENOVACION_DE_CREDITOS.md#9-ejercicios-y-rúbrica). Cifras ficticias; toda
+respuesta se justifica con números.
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
