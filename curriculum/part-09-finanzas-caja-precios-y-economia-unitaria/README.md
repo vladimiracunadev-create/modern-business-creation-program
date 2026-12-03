@@ -143,7 +143,7 @@ flowchart TB
 
 ## 🔗 Cómo se conecta
 
-Completa la sección 03 Costos y prepara la sección 06 Proyección del Expediente de viabilidad. Traduce a números el modelo de la parte 03 con los datos de la parte 08, define el límite de crecimiento que la parte 20 no puede exceder y produce las proyecciones que la parte 16 presenta a financiadores.
+Completa la sección 03 Costos y prepara la sección 06 Proyección del Expediente de viabilidad. Traduce a números el modelo de la parte 03 con los datos de la parte 08, define el límite de crecimiento que la parte 20 no puede exceder y produce las proyecciones que la parte 16 presenta a financiadores. Tasas, capacidad de pago, estrés y reservas se profundizan en la [guía de riesgo macrofinanciero](../../docs/23_RIESGO_MACROFINANCIERO.md).
 
 ## 📖 Pauta bibliográfica
 

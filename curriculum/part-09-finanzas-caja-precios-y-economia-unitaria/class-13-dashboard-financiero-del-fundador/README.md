@@ -70,6 +70,50 @@ Antes: un fundador recibe un reporte de 30 indicadores cada mes y no logra saber
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: indicadores de exposición en el tablero
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#3-fórmulas) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** El tablero muestra el resultado del mes, pero no avisa cuánto cambiaría si el entorno cambia.
+- **Por qué ocurre:** Faltan indicadores de sensibilidad: cobertura, vencimientos, concentración y exposición cambiaria.
+- **Cómo afecta a la empresa:** Se decide con una foto favorable que puede deteriorarse en una sola renovación o alza del dólar.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Cobertura de obligaciones | `(caja + líneas comprometidas) / obligaciones a 90 días` | solo líneas que el prestamista no puede retirar |
+| Vencimientos a 12 meses | `deuda que vence / deuda total` | saldos a la fecha |
+
+**Ejemplo con cifras ficticias:** Caja $18.000.000, línea comprometida $10.000.000 y obligaciones a 90 días $35.000.000 dan una cobertura de 0,80: no alcanza.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Sumar pocos indicadores con umbral | Más trabajo de captura |
+| Automatizar datos | Errores silenciosos |
+| Mantener el tablero actual | Se pierde el aviso temprano |
+
+- **Información que falta para decidir:** Condiciones de las líneas, calendario de deuda y saldos en moneda extranjera.
+- **Cómo documentar la decisión:** Fórmula, fuente, umbral, dueño y acción por indicador.
+- **Cómo evaluar el resultado:** Verificar si cada alerta produjo una acción y eliminar la que nunca informa.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Mira los meses de caja cada semana. |
+| **Intermedio** | Añade cobertura, vencimientos y peso del mayor cliente. |
+| **Profesional** | Integra límites aprobados y reporte periódico al directorio o consejo. |
+
+**Actividad:** Agrega al tablero tres indicadores de exposición con su umbral y la acción asociada.
+
+**Caso sintético:** [caso 5 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-5-dependencia-de-un-solo-banco).
+Construye el indicador que habría mostrado la dependencia.
+
+**Plantilla:** [Tablero macrofinanciero](../../../templates/37_tablero_macrofinanciero.csv)
+
+- **Umbral:** valor que obliga a actuar.
+- **Línea comprometida:** crédito que el prestamista no puede retirar libremente.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -168,6 +212,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Reúne los instrumentos de fomento a la innovación y la inversión, incluidos programas de capital semilla, escalamiento, garantías y cobertura de riesgo para el sistema financiero.
 - *Cómo leerla:* Filtra por etapa de la empresa antes que por monto. Y verifica el componente de innovación que exige cada instrumento: presentar una expansión comercial como innovación es la causa más común de rechazo.
 - *Uso en esta clase:* aporta el marco de «Innovación, inversión y garantías» para definir los pocos indicadores que la empresa revisará efectivamente.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para definir los pocos indicadores que la empresa revisará efectivamente.
 
 **Harvard Business Review Press — Financial Intelligence**  
 <https://openlibrary.org/isbn/9781591397649> · verificado 2026-11-25

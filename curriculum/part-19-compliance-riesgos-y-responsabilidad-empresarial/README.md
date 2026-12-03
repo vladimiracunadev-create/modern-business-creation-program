@@ -147,7 +147,7 @@ flowchart TB
 
 ## 🔗 Cómo se conecta
 
-Recoge obligaciones de las partes 07, 11, 12 y 17 y las convierte en un sistema con controles y evidencia. Su canal de denuncias comparte infraestructura con el de la Ley Karin de la parte 12, y sus hallazgos se limpian antes de la venta en la parte 22.
+Recoge obligaciones de las partes 07, 11, 12 y 17 y las convierte en un sistema con controles y evidencia. Su canal de denuncias comparte infraestructura con el de la Ley Karin de la parte 12, y sus hallazgos se limpian antes de la venta en la parte 22. El riesgo financiero del mapa integral se profundiza en la [guía de riesgo macrofinanciero](../../docs/23_RIESGO_MACROFINANCIERO.md).
 
 ## 📖 Pauta bibliográfica
 

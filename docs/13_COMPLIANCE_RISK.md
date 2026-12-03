@@ -636,3 +636,9 @@ Al diseñar el modelo, ante indicios de delito, en investigaciones internas y fi
 **Límites:** este manual no es asesoría legal; se leyó la Ley 20.393 pero no la Ley 21.595 ni la Ley 21.663 en su
 totalidad; las cifras de los ejemplos son ilustrativas. Para saber a quién consultar, usa la
 [guía de cuándo llamar a un profesional](18_WHEN_TO_CALL_A_PROFESSIONAL.md).
+
+## Riesgo macrofinanciero
+
+El costo y la disponibilidad del crédito, el tipo de cambio y el ciclo cambian lo que aquí se decide. La
+[guía de riesgo macrofinanciero](23_RIESGO_MACROFINANCIERO.md) da las fórmulas y los
+[siete casos](../case-studies/24-riesgo-macrofinanciero-siete-casos.md) permiten practicarlas.

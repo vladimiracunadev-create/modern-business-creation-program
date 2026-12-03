@@ -141,7 +141,7 @@ flowchart TB
 
 ## 🔗 Cómo se conecta
 
-Se apoya en los estados financieros de la parte 08 y en las proyecciones de la parte 09. La estructura societaria de la parte 05 determina qué instrumentos son posibles, y el data room que aquí se arma es el mismo que exige la parte 22.
+Se apoya en los estados financieros de la parte 08 y en las proyecciones de la parte 09. La estructura societaria de la parte 05 determina qué instrumentos son posibles, y el data room que aquí se arma es el mismo que exige la parte 22. La concentración del financiamiento y la contracción del crédito se profundizan en la [guía de riesgo macrofinanciero](../../docs/23_RIESGO_MACROFINANCIERO.md).
 
 ## 📖 Pauta bibliográfica
 

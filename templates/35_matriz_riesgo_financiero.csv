@@ -1,0 +1,5 @@
+risk_id,variable,evento,canal_de_transmision,exposicion_clp,probabilidad_1_a_5,impacto_1_a_5,nivel,indicador,umbral,accion,owner,evidencia,fecha_revision
+F01,tasa,renovacion con tasa mayor,cuota y cobertura,60000000,3,3,9,cobertura servicio deuda,menor que 1.2,cotizar alternativas,gerencia,cotizaciones,2027-01-15
+F02,tipo de cambio,alza del dolar,costo de importacion,90000000,3,4,12,distancia a equilibrio,menor que 8%,cubrir parte comprometida,finanzas,contrato,2027-01-15
+F03,concentracion,banco no renueva linea,liquidez,70000000,2,5,10,hhi financiamiento,mayor que 0.5,abrir segunda relacion,gerencia,carta oferta,2027-01-15
+F04,demanda,caida de ventas,flujo de caja,40000000,3,4,12,meses de caja,menor que 6,plan de 13 semanas,gerencia,flujo semanal,2027-01-15

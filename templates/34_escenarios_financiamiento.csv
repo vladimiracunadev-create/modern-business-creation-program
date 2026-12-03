@@ -1,0 +1,3 @@
+escenario,fuente,monto_clp,tasa_mensual_pct,plazo_meses,cuota_clp,costo_total_clp,garantia,covenants,probabilidad_de_obtener,plan_si_no_llega,tipo_dato,fecha_dato,supuesto
+base,credito banco A,60000000,1.0,36,1992859,71742912,fianza socios,ninguno,media,usar linea de proveedor,ficticio,2026-12-03,ejemplo didactico
+estres,credito banco A,60000000,1.6,36,2205433,79395588,fianza socios,ninguno,baja,reducir inversion,ficticio,2026-12-03,ejemplo didactico

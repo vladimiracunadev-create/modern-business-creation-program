@@ -659,3 +659,9 @@ obligaciones que seguían vigentes. **Lección:** cerrar de hecho no cierra obli
 Este manual no es asesoría legal ni financiera; **no se leyó el texto íntegro de la Ley 20.720** y solo se la menciona
 como marco; las cifras de los ejemplos son ilustrativas. Las reglas concursales, laborales y tributarias son técnicas y
 cambian: verifica en las fuentes oficiales y consulta a un abogado de insolvencia antes de decidir.
+
+## Riesgo macrofinanciero
+
+El costo y la disponibilidad del crédito, el tipo de cambio y el ciclo cambian lo que aquí se decide. La
+[guía de riesgo macrofinanciero](23_RIESGO_MACROFINANCIERO.md) da las fórmulas y los
+[siete casos](../case-studies/24-riesgo-macrofinanciero-siete-casos.md) permiten practicarlas.

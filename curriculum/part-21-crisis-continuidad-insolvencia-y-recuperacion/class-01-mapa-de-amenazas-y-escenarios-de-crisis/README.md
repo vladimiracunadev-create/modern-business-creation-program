@@ -114,6 +114,50 @@ Una empresa de ingeniería escribe sus amenazas. Las más llamativas son un ince
 
 *Distingue lo que la ley exige de lo que conviene hacer. Las normas se leyeron en la Biblioteca del Congreso Nacional; verifica la versión vigente y consulta a un abogado antes de aplicarlas a un caso real.*
 
+## 🌐 Entorno macrofinanciero: escenarios de crisis financiera en el mapa de amenazas
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#1-el-camino-de-transmisión) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** Una crisis financiera puede reducir a la vez ventas, cobros y crédito.
+- **Por qué ocurre:** El deterioro de prestamistas y actividad se transmite por la cadena de pagos.
+- **Cómo afecta a la empresa:** La amenaza no es un solo evento sino una secuencia que consume el tiempo de reacción.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Tiempo hasta caja negativa | `primera semana con saldo menor que cero` | flujo semanal |
+| Estrés inverso | `caída que agota la caja en el plazo tolerable` | supuestos declarados |
+
+**Ejemplo con cifras ficticias:** En el caso 7, sin medidas la primera semana negativa es la quinta.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Plan por escenario | Requiere mantenimiento |
+| Reserva y líneas | Costo |
+| Seguros donde existan | No cubren toda pérdida |
+
+- **Información que falta para decidir:** Dependencias entre clientes, proveedores y financistas.
+- **Cómo documentar la decisión:** Escenario con secuencia, señales, responsables y primeras acciones.
+- **Cómo evaluar el resultado:** Simular una vez al año y registrar cuánto tardó cada decisión.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Piensa qué harías si un cliente grande no paga este mes. |
+| **Intermedio** | Describe un escenario combinado con su cronología. |
+| **Profesional** | Ejercita la crisis con comité, vocería y flujo actualizado. |
+
+**Actividad:** Escribe un escenario de tres golpes con fechas y marca la última fecha útil para decidir.
+
+**Caso sintético:** [caso 7 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-7-continuidad-comprometida-durante-una-crisis-financiera).
+Sigue la secuencia semana a semana.
+
+**Plantilla:** [Plan de continuidad financiera](../../../templates/36_plan_continuidad_financiera.md)
+
+- **Contagio:** propagación de problemas de una entidad o empresa a otras.
+- **Cadena de pagos:** dependencia entre cobros y pagos de empresas.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -212,6 +256,20 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Analiza el apoyo de contrainteligencia del Estado a las empresas tecnológicas, recoge las posiciones de legisladores, funcionarios y ejecutivos, y subraya el rol de la cultura de reporte y de los equipos de seguridad para detectar aproximaciones antes del acceso.
 - *Cómo leerla:* Úsala para el enfoque defensivo y para ver qué apoyo estatal existe en Estados Unidos. Sus hechos sobre el caso son atribuciones y posiciones de parte; lo que no se informa figura como desconocido y no debe completarse con suposiciones.
 - *Uso en esta clase:* aporta el marco de «Nvidia spying allegations test Washington's defenses against tech espionage (11-11-2026)» para identificar las amenazas concretas del negocio y su tiempo tolerable de indisponibilidad.
+
+**Fondo Monetario Internacional — Global Financial Stability Report**  
+<https://www.imf.org/en/publications/gfsr> · verificado 2026-12-03
+
+- *Qué contiene:* Informe periódico sobre riesgos del sistema financiero mundial y sobre las condiciones de financiamiento de las economías.
+- *Cómo leerla:* Lee el resumen de la edición más reciente y distingue un riesgo descrito de un pronóstico antes de usarlo en una decisión.
+- *Uso en esta clase:* aporta el marco de «Global Financial Stability Report» para identificar las amenazas concretas del negocio y su tiempo tolerable de indisponibilidad.
+
+**Repositorio académico en GitHub — Fragilidad bancaria, riesgo de cola del crecimiento y spread soberano en economías emergentes (repositorio de tesis)**  
+<https://github.com/mauriciovalenzuela742/Financial-fragility-tail-risk-and-sovereign-spread-in-emerging-economies> · verificado 2026-12-03
+
+- *Qué contiene:* README de una tesis de magíster con datos de 13 economías emergentes; reporta asociaciones entre fragilidad bancaria, riesgo de cola y spread.
+- *Cómo leerla:* Es investigación sobre países y no causal; lee sus limitaciones antes de citar una cifra.
+- *Uso en esta clase:* aporta el marco de «Fragilidad bancaria, riesgo de cola del crecimiento y spread soberano en economías emergentes (repositorio de tesis)» para identificar las amenazas concretas del negocio y su tiempo tolerable de indisponibilidad.
 
 **Random House — The Black Swan**  
 <https://openlibrary.org/isbn/9780812979183> · verificado 2026-11-25

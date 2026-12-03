@@ -70,6 +70,50 @@ Prepara la carpeta bancaria de tu empresa. Reúne en una lista los últimos esta
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: dependencia de entidades y concentración del financiamiento
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#3-fórmulas) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** Si la línea de crédito, las garantías y la cuenta están en un lugar, una decisión ajena puede detener la operación.
+- **Por qué ocurre:** Una entidad puede recortar un sector por pérdidas o cambios de política aunque la empresa pague bien.
+- **Cómo afecta a la empresa:** El capital de trabajo desaparece en la fecha de renovación sin tiempo para reemplazarlo.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Concentración | `HHI = Σ sᵢ²` | sᵢ participación de cada financista |
+| Mayor financista | `máximo sᵢ` | sobre el financiamiento total |
+
+**Ejemplo con cifras ficticias:** Un solo banco da HHI 1,00; una mezcla de $42.000.000, $18.000.000 y $10.000.000 da 0,45.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Abrir una segunda relación | Comisiones y más gestión |
+| Crédito de proveedores | Puede encarecer compras |
+| Factoring | Costo recurrente |
+
+- **Información que falta para decidir:** Cláusulas de aceleración, garantías generales y aviso previo de no renovación.
+- **Cómo documentar la decisión:** Registro de deuda con acreedor, monto, vencimiento, garantía y covenant.
+- **Cómo evaluar el resultado:** Recalcular la concentración y comprobar una vez al año que la alternativa siga disponible.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Conoce una segunda opción de cuenta y crédito antes de necesitarla. |
+| **Intermedio** | Mide la concentración y escalona los vencimientos. |
+| **Profesional** | Fija límites por acreedor, moneda e instrumento y vigila cada contraparte. |
+
+**Actividad:** Calcula tu HHI con deuda ficticia y propone una mezcla que lo baje sin superar el costo total que aceptas.
+
+**Caso sintético:** [caso 5 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-5-dependencia-de-un-solo-banco).
+Decide qué hacer si el banco no renueva.
+
+**Plantilla:** [Escenarios de financiamiento](../../../templates/34_escenarios_financiamiento.csv)
+
+- **Concentración de financiamiento:** peso excesivo de pocas fuentes.
+- **Refinanciamiento:** reemplazar deuda que vence por deuda nueva.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -161,6 +205,20 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Establece qué servicios financieros tecnológicos requieren inscripción o autorización ante la CMF, con qué requisitos de capital, gobierno corporativo y gestión de riesgos.
 - *Cómo leerla:* Califica primero tu servicio contra la lista de actividades reguladas; el nombre comercial no decide. Si califica, los requisitos de capital y gobierno son la variable que define si el modelo es viable, antes que el producto.
 - *Uso en esta clase:* aporta el marco de «Registro de Prestadores de Servicios Financieros · Ley 21.521» para preparar la carpeta bancaria y evaluar las condiciones antes de aceptar.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para preparar la carpeta bancaria y evaluar las condiciones antes de aceptar.
+
+**CORFO — Financiamiento MiPymes**  
+<https://www.corfo.gob.cl/sites/cpp/financiamiento-mipymes/> · verificado 2026-12-03
+
+- *Qué contiene:* Presenta el crédito Corfo MiPyme a través de intermediarios no bancarios y las coberturas de garantía.
+- *Cómo leerla:* Programas, requisitos y montos cambian: confirma la vigencia con el intermediario y anota la fecha de consulta.
+- *Uso en esta clase:* aporta el marco de «Financiamiento MiPymes» para preparar la carpeta bancaria y evaluar las condiciones antes de aceptar.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·

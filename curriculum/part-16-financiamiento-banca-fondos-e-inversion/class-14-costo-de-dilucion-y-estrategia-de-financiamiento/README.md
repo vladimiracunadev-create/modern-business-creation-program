@@ -70,6 +70,50 @@ Un fundador tiene el 100 % de una empresa valorada en 1. Levanta capital cediend
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: escenarios de financiamiento y plan alternativo
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#6-decisiones-de-dirección) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** La fuente que se daba por segura puede cambiar de precio o de monto, o desaparecer.
+- **Por qué ocurre:** Cada fuente depende de condiciones distintas del ciclo, las tasas y el apetito por riesgo.
+- **Cómo afecta a la empresa:** La estrategia de una sola fuente convierte un cambio externo en una crisis propia.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Costo total | `Σ cuotas + comisiones − monto recibido` | mismo horizonte para comparar |
+| Brecha | `necesidad − fuentes comprometidas` | no incluir lo solo conversado |
+
+**Ejemplo con cifras ficticias:** Para $60.000.000 a 36 meses, pasar de 1,0 % a 1,6 % mensual sube la cuota en $212.574 y el total pagado en cerca de $7.650.000.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Mezclar fuentes | Complejidad |
+| Conseguir antes de necesitar | Costo de mantener recursos |
+| Reducir el plan | Menor alcance |
+
+- **Información que falta para decidir:** Condiciones escritas, plazo de desembolso y requisitos previos.
+- **Cómo documentar la decisión:** Escenarios con probabilidad y plan si la fuente no llega.
+- **Cómo evaluar el resultado:** Contrastar fuentes obtenidas contra planificadas y su costo real.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Ten un plan alternativo que no dependa de otro préstamo. |
+| **Intermedio** | Asigna probabilidad y fecha a cada fuente. |
+| **Profesional** | Aprueba una política de financiamiento con límites y revisión periódica. |
+
+**Actividad:** Completa dos escenarios en la plantilla 34 y escribe qué harás si la fuente principal falla.
+
+**Caso sintético:** [caso 6 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-6-expansión-endeudamiento-o-conservación-de-liquidez).
+Compara expandir con deuda contra conservar liquidez.
+
+**Plantilla:** [Escenarios de financiamiento](../../../templates/34_escenarios_financiamiento.csv)
+
+- **Brecha de financiamiento:** monto necesario aún sin fuente comprometida.
+- **Costo total:** todo lo pagado por sobre lo recibido.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -168,6 +212,20 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Describe los programas de aceleración, sus cohortes, el aporte que entregan y las contrapartidas exigidas en permanencia, reporte y actividades.
 - *Cómo leerla:* Evalúa el programa por la red y la validación que aporta, no por el monto. La contrapartida de permanencia tiene costo operativo real y debe compararse contra lo que la empresa necesita en su etapa.
 - *Uso en esta clase:* aporta el marco de «Aceleración de startups» para planificar la secuencia de financiamiento y qué hito habilita cada ronda.
+
+**Fondo Monetario Internacional — Global Financial Stability Report**  
+<https://www.imf.org/en/publications/gfsr> · verificado 2026-12-03
+
+- *Qué contiene:* Informe periódico sobre riesgos del sistema financiero mundial y sobre las condiciones de financiamiento de las economías.
+- *Cómo leerla:* Lee el resumen de la edición más reciente y distingue un riesgo descrito de un pronóstico antes de usarlo en una decisión.
+- *Uso en esta clase:* aporta el marco de «Global Financial Stability Report» para planificar la secuencia de financiamiento y qué hito habilita cada ronda.
+
+**CORFO — Financiamiento MiPymes**  
+<https://www.corfo.gob.cl/sites/cpp/financiamiento-mipymes/> · verificado 2026-12-03
+
+- *Qué contiene:* Presenta el crédito Corfo MiPyme a través de intermediarios no bancarios y las coberturas de garantía.
+- *Cómo leerla:* Programas, requisitos y montos cambian: confirma la vigencia con el intermediario y anota la fecha de consulta.
+- *Uso en esta clase:* aporta el marco de «Financiamiento MiPymes» para planificar la secuencia de financiamiento y qué hito habilita cada ronda.
 
 **Portfolio — Secrets of Sand Hill Road**  
 <https://openlibrary.org/isbn/9780593083581> · verificado 2026-11-25

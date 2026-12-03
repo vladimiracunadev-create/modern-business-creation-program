@@ -8,7 +8,8 @@ ya había divergido del registro y enlazaba direcciones distintas para las misma
 | Fuente | Tema | Localizador | Estado | Resolvió | Citas |
 |---|---|---|---|---:|---:|
 | Ambient Press | Obviously Awesome (2019) | <https://openlibrary.org/isbn/9781999023003> | ✅ verificada | 2026-11-25 | 3 |
-| Banco Central de Chile | Estadísticas macroeconómicas, tipo de cambio y UF | <https://www.bcentral.cl/> | ✅ verificada | 2026-11-05 | 3 |
+| American Economic Review | Vulnerable Growth | <https://doi.org/10.1257/aer.20161923> | ✅ verificada | 2026-12-03 | 2 |
+| Banco Central de Chile | Estadísticas macroeconómicas, tipo de cambio y UF | <https://www.bcentral.cl/> | ✅ verificada | 2026-11-05 | 15 |
 | Biblioteca del Congreso Nacional | Código Penal — Artículos 284 a 284 sexies (secreto comercial) | <https://www.bcn.cl/leychile/navegar?idNorma=1984> | ✅ verificada | 2026-11-12 | 4 |
 | Biblioteca del Congreso Nacional | Código Penal — Calumnia e injuria (arts. 412 a 431) | <https://www.bcn.cl/leychile/navegar?idNorma=1984> | ✅ verificada | 2026-11-25 | 1 |
 | Biblioteca del Congreso Nacional | Código del Trabajo (DFL 1 de 2002) | <https://www.bcn.cl/leychile/navegar?idNorma=207436> | ✅ verificada | 2026-11-25 | 5 |
@@ -32,11 +33,13 @@ ya había divergido del registro y enlazaba direcciones distintas para las misma
 | Biblioteca del Congreso Nacional · LeyChile | Normativa oficial consolidada | <https://www.bcn.cl/leychile/> | ✅ verificada | 2026-11-05 | 250 |
 | Blue Hole Press | Kanban | <https://openlibrary.org/isbn/9780984521401> | ✅ verificada | 2026-11-25 | 1 |
 | CNBC | Nvidia investigates CEO Jensen Huang's relationship with alleged Chinese spy (08-11-2026) | <https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html> | ✅ verificada | 2026-11-12 | 3 |
+| CORFO | Financiamiento MiPymes | <https://www.corfo.gob.cl/sites/cpp/financiamiento-mipymes/> | ✅ verificada | 2026-12-03 | 3 |
 | Cambridge University Press | Out of the Crisis | <https://openlibrary.org/isbn/9780521305532> | ✅ verificada | 2026-11-25 | 3 |
 | ChileAtiende · Autoridad Sanitaria Regional | Autorización sanitaria de alimentos | <https://www.chileatiende.gob.cl/fichas/172-autorizacion-sanitaria-de-alimentos> | ✅ verificada | 2026-11-05 | 24 |
 | ChileAtiende · Instituto de Previsión Social | Cotización adicional del empleador de la reforma de pensiones | <https://www.chileatiende.gob.cl/fichas/130987> | ✅ verificada | 2026-11-05 | 1 |
 | ChileCompra | Compras públicas y ventas al Estado | <https://www.chilecompra.cl/> | ✅ verificada | 2026-11-05 | 2 |
 | Collins | The Effective Executive | <https://openlibrary.org/isbn/9780060833459> | ✅ verificada | 2026-11-25 | 1 |
+| Comisión para el Mercado Financiero | Agenda de publicación de la tasa máxima convencional | <https://www.cmfchile.cl/portal/estadisticas/626/w4-propertyvalue-46544.html> | ✅ verificada | 2026-12-03 | 3 |
 | Comisión para el Mercado Financiero | Alertas sobre entidades y plataformas de inversión no supervisadas | <https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48784.html> | ✅ verificada | 2026-11-05 | 1 |
 | Comisión para el Mercado Financiero | Registro de Prestadores de Servicios Financieros · Ley 21.521 | <https://www.cmfchile.cl/portal/principal/623/w4-article-60920.html> | ✅ verificada | 2026-11-05 | 15 |
 | Comisión para el Mercado Financiero | Sistema de Finanzas Abiertas | <https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html> | ✅ verificada | 2026-11-05 | 1 |
@@ -55,6 +58,8 @@ ya había divergido del registro y enlazaba direcciones distintas para las misma
 | Diario Oficial de la República de Chile | Ley 21.850 publicada en el Diario Oficial N.º 44.576-B (17-10-2026) | <https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576-B/01/2888352.pdf> | ✅ verificada | 2026-11-05 | 17 |
 | Dirección del Trabajo | Relaciones laborales y obligaciones del empleador | <https://www.dt.gob.cl/> | ✅ verificada | 2026-11-05 | 44 |
 | Doubleday | The Fifth Discipline | <https://openlibrary.org/isbn/9780385517829> | ✅ verificada | 2026-11-25 | 2 |
+| Fondo Monetario Internacional | Global Financial Stability Report | <https://www.imf.org/en/publications/gfsr> | ✅ verificada | 2026-12-03 | 6 |
+| Fondo Monetario Internacional | Global Financial Stability Report, octubre 2017: Is Growth at Risk? | <https://www.imf.org/en/publications/gfsr/issues/2019/10/11/global-financial-stability-report-october-2017-is-growth-at-risk-45056> | ✅ verificada | 2026-12-03 | 2 |
 | Free Press | Competitive Strategy | <https://openlibrary.org/isbn/9780029253601> | ✅ verificada | 2026-11-25 | 3 |
 | Free Press | Lean Thinking | <https://openlibrary.org/isbn/9780684810355> | ✅ verificada | 2026-11-25 | 7 |
 | Futurism · investigación periodística | Look Out for AI-Generated Ozempic! | <https://futurism.com/medvi-ai-ozempic> | ✅ verificada | 2026-11-05 | 3 |
@@ -80,6 +85,7 @@ ya había divergido del registro y enlazaba direcciones distintas para las misma
 | McGraw-Hill | SPIN Selling (1988) | <https://openlibrary.org/isbn/9780070511132> | ✅ verificada | 2026-11-25 | 1 |
 | Metropolitan Books | The Checklist Manifesto | <https://openlibrary.org/isbn/9780312430009> | ✅ verificada | 2026-11-25 | 8 |
 | Ministerio Público de Chile | AC Inversions: reformalización y peritajes contables de la investigación | <https://www.fiscaliadechile.cl/actualidad/noticias/regionales/caso-ac-inversions-fiscalia-de-alta-complejidad-reformalizo> | ✅ verificada | 2026-11-05 | 3 |
+| Ministerio de Hacienda | Oficina de la Deuda Pública | <https://www.hacienda.cl/areas-de-trabajo/finanzas-internacionales/oficina-de-la-deuda-publica> | ✅ verificada | 2026-12-03 | 1 |
 | NBC News | Nvidia hires former acting U.S. attorney to probe Jensen Huang affair (10-11-2026) | <https://www.nbcnews.com/business/corporations/ex-prosecutor-probe-jensen-huang-chinese-spy-affair-nvidia-rcna608628> | ✅ verificada | 2026-11-12 | 2 |
 | Nextgov/FCW | Nvidia spying allegations test Washington's defenses against tech espionage (11-11-2026) | <https://www.nextgov.com/cybersecurity/2026/11/nvidia-spying-allegations-test-washingtons-defenses-against-tech-espionage/417170/> | ✅ verificada | 2026-11-12 | 2 |
 | North River Press | The Goal | <https://openlibrary.org/isbn/9781622313945> | ✅ verificada | 2026-11-25 | 9 |
@@ -102,6 +108,7 @@ ya había divergido del registro y enlazaba direcciones distintas para las misma
 | Random House | High Output Management | <https://openlibrary.org/isbn/9780330289634> | ✅ verificada | 2026-11-25 | 5 |
 | Random House | The Black Swan | <https://openlibrary.org/isbn/9780812979183> | ✅ verificada | 2026-11-25 | 6 |
 | Registro de Empresas y Sociedades / ChileAtiende | Constitución de empresas | <https://www.chileatiende.gob.cl/fichas/21409-tu-empresa> | ✅ verificada | 2026-11-05 | 32 |
+| Repositorio académico en GitHub | Fragilidad bancaria, riesgo de cola del crecimiento y spread soberano en economías emergentes (repositorio de tesis) | <https://github.com/mauriciovalenzuela742/Financial-fragility-tail-risk-and-sovereign-spread-in-emerging-economies> | ✅ verificada | 2026-12-03 | 3 |
 | Servicio Nacional de Aduanas | Importación, exportación y clasificación arancelaria | <https://www.aduana.cl/> | ✅ verificada | 2026-11-05 | 9 |
 | Servicio Nacional de Capacitación y Empleo | OTEC, franquicia tributaria y cursos | <https://sence.gob.cl/> | ✅ verificada | 2026-11-05 | 6 |
 | Servicio Nacional de Turismo | Registro de prestadores de servicios turísticos | <https://www.sernatur.cl/> | ✅ verificada | 2026-11-05 | 6 |

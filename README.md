@@ -64,7 +64,7 @@ responsable y qué evidencia debe quedar**.
 |---|---|
 | Currículo | ✅ 336/336 clases generadas desde manifiesto |
 | Contenido por clase | ✅ propósito, conceptos, desarrollo en tres bloques, taller, reto, errores y preguntas propias |
-| Profundidad | ✅ 1.144–3.064 palabras por clase (mediana 1.343), 467.439 palabras totales |
+| Profundidad | ✅ 1.343–3.322 palabras por clase (mediana 1.668), 585.552 palabras totales |
 | Diagramas | ✅ 336 modelos mentales SVG (uno distinto por clase, 14 arquetipos) y 24 diagramas mermaid por parte |
 | Conceptos definidos | ✅ 1.344 definiciones operacionales · glosario maestro de 1.251 términos |
 | Preguntas de comprobación | ✅ 1.008 (3 por clase) |
@@ -73,7 +73,7 @@ responsable y qué evidencia debe quedar**.
 | Casos empresariales y sectoriales | ✅ 20 líneas de negocio + casos transversales MEDVi, NVIDIA y siete simulaciones de reputación y crisis |
 | Plantillas operativas | ✅ 33 artefactos editables, incluidos el expediente de viabilidad y el kit de reputación y crisis |
 | Fuentes registradas | ✅ fuente primaria, corporativa o periodística identificada con localizador, uso y fecha — cifras en [Fuentes y revalidación](#-fuentes-y-revalidación) |
-| Manual en PDF | ✅ 1.633 páginas + 24 PDF por parte |
+| Manual en PDF | ✅ 1.729 páginas + 24 PDF por parte |
 | Sitio HTML | ✅ 439 páginas de contenido con buscador, diagramas y tema claro/oscuro |
 | CI | ✅ estructura, enlaces, codificación, sincronía, markdownlint, sitio, PDF y tests |
 | Licencias | ✅ MIT para código · CC BY-NC-SA 4.0 para contenido original |
@@ -90,7 +90,7 @@ Toda afirmación del programa se apoya en una entrada del registro
 localizador, el organismo que responde por ella y la fecha en que se comprobó. Por eso **cada clase
 muestra la fecha de su propia fuente** y no una fecha global del programa.
 
-Estas son las **126 fuentes citadas** por las 336 clases y las 24 partes,
+Estas son las **133 fuentes citadas** por las 336 clases y las 24 partes,
 ordenadas por peso en el material. Las primeras son las que gobiernan el programa: la normativa
 consolidada de la BCN y la doctrina del SII sostienen por sí solas la mayor parte de las citas.
 
@@ -109,6 +109,7 @@ consolidada de la BCN y la doctrina del SII sostienen por sí solas la mayor par
 | [Ley 19.496 — Protección de los derechos de los consumidores](https://www.bcn.cl/leychile/navegar?idNorma=61438) | Biblioteca del Congreso Nacional | 19 | ✅ | 2026-11-25 |
 | [Ley 21.850, para la Reconstrucción Nacional y el Desarrollo Económico y Social](https://www.bcn.cl/leychile/navegar?idNorma=1229250) | Biblioteca del Congreso Nacional · LeyChile | 17 | ✅ | 2026-11-05 |
 | [Ley 21.850 publicada en el Diario Oficial N.º 44.576-B (17-10-2026)](https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576-B/01/2888352.pdf) | Diario Oficial de la República de Chile | 17 | ✅ | 2026-11-05 |
+| [Estadísticas macroeconómicas, tipo de cambio y UF](https://www.bcentral.cl/) | Banco Central de Chile | 15 | ✅ | 2026-11-05 |
 | [Registro de Prestadores de Servicios Financieros · Ley 21.521](https://www.cmfchile.cl/portal/principal/623/w4-article-60920.html) | Comisión para el Mercado Financiero | 15 | ✅ | 2026-11-05 |
 | [Programas, estudios de mercado y promoción](https://www.prochile.gob.cl/) | ProChile | 15 | ✅ | 2026-11-05 |
 | [Marcas, patentes y diseños industriales](https://www.inapi.cl/) | Instituto Nacional de Propiedad Industrial | 14 | ✅ | 2026-11-05 |
@@ -130,6 +131,7 @@ consolidada de la BCN y la doctrina del SII sostienen por sí solas la mayor par
 | [Site Reliability Engineering](https://openlibrary.org/isbn/9781491929124) | O'Reilly | 7 | ✅ | 2026-11-25 |
 | [Sujetos obligados · Ley 19.913](https://www.uaf.cl/es-cl/sujetos-obligados/sector-privado/quienes-deben-reportar) | Unidad de Análisis Financiero | 7 | ✅ | 2026-11-05 |
 | [Business Model Generation](https://openlibrary.org/isbn/9780470876411) | Wiley | 7 | ✅ | 2026-11-25 |
+| [Global Financial Stability Report](https://www.imf.org/en/publications/gfsr) | Fondo Monetario Internacional | 6 | ✅ | 2026-12-03 |
 | [The Startup Owner's Manual](https://openlibrary.org/isbn/9780984999309) | K&S Ranch | 6 | ✅ | 2026-11-25 |
 | [MEDVi statement in response to external speculation](https://home.medvi.org/communication) | MEDVi · versión corporativa | 6 | ✅ | 2026-11-05 |
 | [Getting to Yes (3.ª ed., 2011)](https://openlibrary.org/isbn/9780143118756) | Penguin | 6 | ✅ | 2026-11-25 |
@@ -166,12 +168,13 @@ consolidada de la BCN y la doctrina del SII sostienen por sí solas la mayor par
 | [Concesiones y permisos de telecomunicaciones](https://www.subtel.gob.cl/) | Subsecretaría de Telecomunicaciones | 4 | ✅ | 2026-11-05 |
 | [The Little Book of Valuation](https://openlibrary.org/isbn/9781118004777) | Wiley | 4 | ✅ | 2026-11-25 |
 | [Obviously Awesome (2019)](https://openlibrary.org/isbn/9781999023003) | Ambient Press | 3 | ✅ | 2026-11-25 |
-| [Estadísticas macroeconómicas, tipo de cambio y UF](https://www.bcentral.cl/) | Banco Central de Chile | 3 | ✅ | 2026-11-05 |
 | [Ley 21.643 — Prevención, investigación y sanción del acoso laboral, sexual y la violencia en el trabajo](https://www.bcn.cl/leychile/navegar?idNorma=1200096) | Biblioteca del Congreso Nacional | 3 | ✅ | 2026-11-25 |
 | [Ley 21.663 — Ley Marco de Ciberseguridad](https://www.bcn.cl/leychile/navegar?idNorma=1202434) | Biblioteca del Congreso Nacional | 3 | ✅ | 2026-11-25 |
 | [Ley 21.855 — Modifica la Ley 21.719 (vigencia y consejo de la Agencia)](https://www.bcn.cl/leychile/navegar?idNorma=1230520) | Biblioteca del Congreso Nacional | 3 | ✅ | 2026-11-25 |
 | [Nvidia investigates CEO Jensen Huang's relationship with alleged Chinese spy (08-11-2026)](https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html) | CNBC | 3 | ✅ | 2026-11-12 |
+| [Financiamiento MiPymes](https://www.corfo.gob.cl/sites/cpp/financiamiento-mipymes/) | CORFO | 3 | ✅ | 2026-12-03 |
 | [Out of the Crisis](https://openlibrary.org/isbn/9780521305532) | Cambridge University Press | 3 | ✅ | 2026-11-25 |
+| [Agenda de publicación de la tasa máxima convencional](https://www.cmfchile.cl/portal/estadisticas/626/w4-propertyvalue-46544.html) | Comisión para el Mercado Financiero | 3 | ✅ | 2026-12-03 |
 | [Good Strategy Bad Strategy](https://openlibrary.org/isbn/9780307886231) | Crown Business | 3 | ✅ | 2026-11-25 |
 | [OneCoin: sentencia del cofundador Karl Sebastian Greenwood](https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison) | Departamento de Justicia de Estados Unidos | 3 | ✅ | 2026-11-05 |
 | [Competitive Strategy](https://openlibrary.org/isbn/9780029253601) | Free Press | 3 | ✅ | 2026-11-25 |
@@ -182,13 +185,16 @@ consolidada de la BCN y la doctrina del SII sostienen por sí solas la mayor par
 | [Accelerate](https://openlibrary.org/isbn/9781942788379) | IT Revolution | 3 | ✅ | 2026-11-25 |
 | [AC Inversions: reformalización y peritajes contables de la investigación](https://www.fiscaliadechile.cl/actualidad/noticias/regionales/caso-ac-inversions-fiscalia-de-alta-complejidad-reformalizo) | Ministerio Público de Chile | 3 | ✅ | 2026-11-05 |
 | [Predictable Revenue (2011)](https://openlibrary.org/isbn/9780984380213) | PebbleStorm | 3 | ✅ | 2026-11-25 |
+| [Fragilidad bancaria, riesgo de cola del crecimiento y spread soberano en economías emergentes (repositorio de tesis)](https://github.com/mauriciovalenzuela742/Financial-fragility-tail-risk-and-sovereign-spread-in-emerging-economies) | Repositorio académico en GitHub | 3 | ✅ | 2026-12-03 |
 | [Circular 53 de 2025: tasa transitoria de IDPC y de PPM del régimen Pro Pyme](https://www.sii.cl/normativa_legislacion/circulares/2025/circu53.pdf) | Servicio de Impuestos Internos | 3 | ✅ | 2026-11-05 |
 | [Zero to One](https://openlibrary.org/isbn/9780753555187) | Virgin Books | 3 | ✅ | 2026-11-25 |
+| [Vulnerable Growth](https://doi.org/10.1257/aer.20161923) | American Economic Review | 2 | ✅ | 2026-12-03 |
 | [Código del Trabajo — Artículos 154 ter y 160 (reserva y causales)](https://www.bcn.cl/leychile/navegar?idNorma=207436) | Biblioteca del Congreso Nacional | 2 | ✅ | 2026-11-12 |
 | [Ley 20.169 — Regula la competencia desleal](https://www.bcn.cl/leychile/navegar?idNorma=258377) | Biblioteca del Congreso Nacional | 2 | ✅ | 2026-11-12 |
 | [Ley 21.595 — Ley de Delitos Económicos](https://www.bcn.cl/leychile/navegar?idNorma=1195119) | Biblioteca del Congreso Nacional | 2 | ✅ | 2026-11-12 |
 | [Compras públicas y ventas al Estado](https://www.chilecompra.cl/) | ChileCompra | 2 | ✅ | 2026-11-05 |
 | [The Fifth Discipline](https://openlibrary.org/isbn/9780385517829) | Doubleday | 2 | ✅ | 2026-11-25 |
+| [Global Financial Stability Report, octubre 2017: Is Growth at Risk?](https://www.imf.org/en/publications/gfsr/issues/2019/10/11/global-financial-stability-report-october-2017-is-growth-at-risk-45056) | Fondo Monetario Internacional | 2 | ✅ | 2026-12-03 |
 | [Estadística oficial de población, empleo y actividad](https://www.ine.gob.cl/) | Instituto Nacional de Estadísticas | 2 | ✅ | 2026-11-05 |
 | [Nvidia hires former acting U.S. attorney to probe Jensen Huang affair (10-11-2026)](https://www.nbcnews.com/business/corporations/ex-prosecutor-probe-jensen-huang-chinese-spy-affair-nvidia-rcna608628) | NBC News | 2 | ✅ | 2026-11-12 |
 | [Nvidia spying allegations test Washington's defenses against tech espionage (11-11-2026)](https://www.nextgov.com/cybersecurity/2026/11/nvidia-spying-allegations-test-washingtons-defenses-against-tech-espionage/417170/) | Nextgov/FCW | 2 | ✅ | 2026-11-12 |
@@ -220,6 +226,7 @@ consolidada de la BCN y la doctrina del SII sostienen por sí solas la mayor par
 | [The DevOps Handbook](https://openlibrary.org/isbn/9781942788003) | IT Revolution | 1 | ✅ | 2026-11-25 |
 | [The Phoenix Project](https://openlibrary.org/isbn/9781950508921) | IT Revolution | 1 | ✅ | 2026-11-25 |
 | [SPIN Selling (1988)](https://openlibrary.org/isbn/9780070511132) | McGraw-Hill | 1 | ✅ | 2026-11-25 |
+| [Oficina de la Deuda Pública](https://www.hacienda.cl/areas-de-trabajo/finanzas-internacionales/oficina-de-la-deuda-publica) | Ministerio de Hacienda | 1 | ✅ | 2026-12-03 |
 | [Designing Data-Intensive Applications](https://openlibrary.org/isbn/9781449373320) | O'Reilly | 1 | ✅ | 2026-11-25 |
 | [Team of Teams](https://openlibrary.org/isbn/9781611763720) | Portfolio | 1 | ✅ | 2026-11-25 |
 
@@ -236,7 +243,7 @@ consolidada de la BCN y la doctrina del SII sostienen por sí solas la mayor par
 
 El registro guarda además **1 fuentes catalogadas que ninguna clase cita todavía** (Superintendencia de Insolvencia y Reemprendimiento). Se conservan con el motivo declarado en vez de eliminarlas.
 
-Última revalidación: **2026-11-05** · 122/126 fuentes citadas resolvieron ·
+Última revalidación: **2026-11-05** · 129/133 fuentes citadas resolvieron ·
 336/336 bloques de fuentes distintos, uno por clase.
 
 La comprobación en red la ejecuta [`scripts/refresh-sources`](scripts/refresh-sources) una vez al
@@ -431,7 +438,7 @@ de la Ley 21.719 al **15-10-2027**, y el programa se corrigió.
 |---|---|---|
 | Manual integral (PDF) | Las 336 clases, las 24 partes, el currículo y el glosario — 1.606 páginas | [descargar](https://vladimiracunadev-create.github.io/modern-business-creation-program/downloads/manual.pdf) |
 | PDF por parte | Cada parte como documento independiente, ~63 páginas | [ver los 24](https://vladimiracunadev-create.github.io/modern-business-creation-program/downloads/partes/) |
-| Sitio HTML | 431 páginas de contenido con buscador, diagramas y tema claro/oscuro | [abrir](https://vladimiracunadev-create.github.io/modern-business-creation-program/) |
+| Sitio HTML | 469 páginas de contenido con buscador, diagramas y tema claro/oscuro | [abrir](https://vladimiracunadev-create.github.io/modern-business-creation-program/) |
 
 Los PDF se compilan desde el mismo Markdown que publica el sitio, así que nunca divergen del
 contenido del repositorio. Se regeneran en cada publicación con
@@ -491,9 +498,9 @@ Detalle en [`docs/00_MASTER_FLOW.md`](docs/00_MASTER_FLOW.md).
 
 | Carpeta | Contenido |
 |---|---|
-| [`docs/`](docs/) | 23 manuales: flujo maestro, tipos societarios, ciclo SII, matriz legal, permisos, laboral, consumidor y datos, financiamiento, fintech, comercio exterior, compliance, crisis, glosario, watchlist 2026, guía de la Ley 21.850, guía de inteligencia económica y protección del conocimiento y guía de reputación, crisis y confianza |
-| [`case-studies/`](case-studies/) | 20 líneas de negocio 2026 + casos transversales MEDVi y NVIDIA con expediente de evidencia + siete simulaciones de reputación y crisis |
-| [`templates/`](templates/) | 33 artefactos operativos editables: canvas, flujo de caja de 13 semanas, cap table, checklist de constitución, matriz de permisos, registro de riesgos, mapa de datos, data room y el kit de reputación y crisis (política de comunicación, matriz de severidad, control de daños, vocería, registro de incidentes, plan de recuperación, guías por audiencia, indicadores de confianza y simulaciones) |
+| [`docs/`](docs/) | 24 manuales: flujo maestro, tipos societarios, ciclo SII, matriz legal, permisos, laboral, consumidor y datos, financiamiento, fintech, comercio exterior, compliance, crisis, glosario, watchlist 2026, guía de la Ley 21.850, guía de inteligencia económica y protección del conocimiento y guía de reputación, crisis y confianza, además de la [guía de riesgo macrofinanciero](docs/23_RIESGO_MACROFINANCIERO.md) |
+| [`case-studies/`](case-studies/) | 20 líneas de negocio 2026 + casos transversales MEDVi y NVIDIA con expediente de evidencia + siete simulaciones de reputación y crisis + [siete casos de riesgo macrofinanciero](case-studies/24-riesgo-macrofinanciero-siete-casos.md) |
+| [`templates/`](templates/) | 37 artefactos operativos editables: canvas, flujo de caja de 13 semanas, cap table, checklist de constitución, matriz de permisos, registro de riesgos, mapa de datos, data room y el kit de reputación y crisis (política de comunicación, matriz de severidad, control de daños, vocería, registro de incidentes, plan de recuperación, guías por audiencia, indicadores de confianza y simulaciones) y las herramientas de riesgo financiero (34 a 37) |
 | [`docs/19_GLOSSARY.md`](docs/19_GLOSSARY.md) | Glosario maestro: 1.250 términos con definición operacional y enlace a la clase donde se introduce |
 | [`manifests/`](manifests/) | Fuentes de verdad: currículo, contenido y pedagogía por clase, paquetes y narrativa por parte, fuentes oficiales, normativa y líneas de negocio |
 | [`scripts/`](scripts/) | Generadores y validadores del repositorio |
@@ -531,7 +538,7 @@ sitio **y el manual en PDF releído desde el archivo emitido**. Nada llega a `ma
 
 | ⚙️ Workflow | Qué cubre |
 |---|---|
-| 🧪 [ci.yml](.github/workflows/ci.yml) | sincronía manifiesto→README de las 336 clases y 24 partes, las 13 secciones obligatorias por clase y 9 por parte, presencia del diagrama, enlaces internos, `CURRICULUM.md` y glosario al día, codificación UTF-8 sin mojibake, `markdownlint`, 85 pruebas estructurales, build del sitio y compilación del manual |
+| 🧪 [ci.yml](.github/workflows/ci.yml) | sincronía manifiesto→README de las 336 clases y 24 partes, las 13 secciones obligatorias por clase y 9 por parte, presencia del diagrama, enlaces internos, `CURRICULUM.md` y glosario al día, codificación UTF-8 sin mojibake, `markdownlint`, 89 pruebas estructurales, build del sitio y compilación del manual |
 | 🔒 [security.yml](.github/workflows/security.yml) | secretos (`gitleaks`), análisis estático de los scripts (`bandit`), dependencias fijadas a versión exacta y auditadas con `pip-audit` |
 | 🚀 [deploy-pages.yml](.github/workflows/deploy-pages.yml) | compila el manual integral y los 24 PDF por parte, genera el sitio, verifica que las 25 descargas llegaron y despliega a GitHub Pages |
 
@@ -547,7 +554,7 @@ python scripts/validar_encoding.py          # todo UTF-8, sin BOM ni mojibake
 python scripts/generar_manual.py --partes   # manual integral + 24 PDF por parte
 python scripts/generar_manual.py --verificar  # relee el PDF: portada, versión y extensión
 python scripts/generar_sitio.py             # sitio HTML en site/ y copia de las descargas
-python -m unittest discover -s tests -v     # 85 pruebas estructurales
+python -m unittest discover -s tests -v     # 89 pruebas estructurales
 npx markdownlint-cli2 "**/*.md"             # estilo de todo el Markdown
 ```
 

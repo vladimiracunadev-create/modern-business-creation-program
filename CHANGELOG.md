@@ -7,6 +7,11 @@ Versionado según [SemVer](https://semver.org/lang/es/).
 
 ### Añadido
 
+- **Riesgo macrofinanciero, resiliencia y financiamiento**: guía `docs/23_RIESGO_MACROFINANCIERO.md`, bloque
+  «Entorno macrofinanciero» en 21 clases existentes (sin crear ni renumerar clases), siete casos sintéticos
+  (`case-studies/24`), plantillas 34 a 37, calculadoras `scripts/herramientas_financieras.py` con pruebas, y
+  siete fuentes nuevas consultadas el 2026-12-03.
+
 - **Anexos estratégicos 19 a 21** (más de 5.000 palabras cada uno, 15 figuras SVG, fuentes con enlace y 20 preguntas
   frecuentes): pactos de socios y gobierno entre fundadores (19), cambios de estructura: modificar, transformar,
   fusionar, dividir, vender y cerrar (20) e insolvencia, reorganización y liquidación según la Ley 20.720 (21). Se

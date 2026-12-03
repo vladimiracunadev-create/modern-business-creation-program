@@ -12,20 +12,20 @@ sección final; el CI vuelve a comprobarlas en cada push.
 | Partes | 24 |
 | Clases | 336 |
 | Clases por parte | 14 |
-| Palabras totales del currículo | 467.439 |
-| Palabras por clase | 1.144–3.064 (mediana 1.343) |
+| Palabras totales del currículo | 585.552 |
+| Palabras por clase | 1.343–3.322 (mediana 1.668) |
 | Diagramas mermaid | 360 (uno por clase + uno por parte) |
 | Conceptos con definición operacional | 1.344 |
-| Términos del glosario maestro | 1.250 |
+| Términos del glosario maestro | 1.284 |
 | Preguntas de comprobación | 1.008 (3 por clase) |
 | Decisiones habilitadas (una por clase) | 336 |
 | Entregables definidos | 336 |
 | Criterios de aceptación específicos | 336 conjuntos |
 | Narrativas de parte | 24 |
-| Manuales transversales (`docs/`) | 23 |
-| Casos empresariales y sectoriales (`case-studies/`) | 23 (20 líneas de negocio + MEDVi y NVIDIA transversales + un expediente de siete simulaciones de reputación y crisis) |
-| Plantillas operativas (`templates/`) | 33 |
-| Fuentes en el registro | 76 (74 citadas · 72 verificadas · 4 pendientes) |
+| Manuales transversales (`docs/`) | 24 |
+| Casos empresariales y sectoriales (`case-studies/`) | 24 (20 líneas de negocio + MEDVi y NVIDIA transversales + dos expedientes: reputación y crisis, y riesgo macrofinanciero) |
+| Plantillas operativas (`templates/`) | 37 |
+| Fuentes en el registro | 134 (133 citadas · 130 verificadas · 4 pendientes) |
 | Cuerpos normativos mapeados | 60 |
 | Revalidación de fuentes | por fuente (`accessed` en `sources/bibliography.json`); última pasada 2026-11-05 |
 
@@ -33,10 +33,10 @@ sección final; el CI vuelve a comprobarlas en cada push.
 
 | Superficie | Valor |
 |---|---:|
-| Páginas del sitio HTML | 439 |
+| Páginas del sitio HTML | 469 |
 | Enlaces internos verificados en el sitio | todos los enlaces relativos generados |
-| Manual integral en PDF | 1.633 páginas · ~4,3 MB |
-| PDF por parte | 24 · ~63 páginas cada uno |
+| Manual integral en PDF | 1.729 páginas · ~4,8 MB |
+| PDF por parte | 24 |
 | Workflows de CI | 4 |
 | Dependencias de terceros | 2, fijadas a versión exacta |
 
@@ -56,10 +56,10 @@ sección final; el CI vuelve a comprobarlas en cada push.
 | `scripts/generar_clases.py --check` | que ningún README de clase o parte, ni `CURRICULUM.md`, ni el glosario, ni el bloque de partes del README estén desincronizados respecto de su manifiesto, y que no queden carpetas huérfanas |
 | `scripts/validar_estructura.py` | coherencia de manifiestos, existencia de las 336 clases, las 13 secciones obligatorias por clase y las 9 de cada parte, presencia del diagrama, todos los enlaces relativos y que las fuentes sean https |
 | `scripts/validar_encoding.py` | UTF-8 sin BOM y sin mojibake, por round-trip cp1252 en vez de lista de secuencias |
-| `scripts/generar_sitio.py` | que las 431 páginas de contenido compilen y que ninguno de sus enlaces internos rompa |
+| `scripts/generar_sitio.py` | que las 469 páginas de contenido compilen y que ninguno de sus enlaces internos rompa |
 | `scripts/generar_manual.py` | que el manual compile y que la portada y el número de páginas sean los esperados |
 | `markdownlint-cli2` | Markdown estructuralmente válido en todo el repositorio |
-| `python -m unittest discover -s tests` | 85 pruebas de currículo, anexos, manifiestos, pedagogía, fuentes, etapas, sincronía, expediente de viabilidad, integración MEDVi, integración de inteligencia económica y protección del conocimiento e integración de reputación, crisis y confianza (incluida la vigencia de la Ley 21.719) |
+| `python -m unittest discover -s tests` | 89 pruebas de currículo, anexos, manifiestos, pedagogía, fuentes, etapas, sincronía, expediente de viabilidad, integración MEDVi, integración de inteligencia económica y protección del conocimiento e integración de reputación, crisis y confianza (incluida la vigencia de la Ley 21.719) y las cifras de los casos de riesgo macrofinanciero |
 | `gitleaks` | ausencia de secretos en el árbol de archivos |
 | `bandit` | análisis estático de los scripts de Python |
 | `pip-audit` | vulnerabilidades conocidas en las dependencias fijadas |

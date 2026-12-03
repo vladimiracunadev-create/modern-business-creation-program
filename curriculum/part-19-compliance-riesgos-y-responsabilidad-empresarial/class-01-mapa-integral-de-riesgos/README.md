@@ -116,6 +116,51 @@ Una empresa de transporte de pasajeros mapea sus riesgos. Descubre que su mayor 
 
 *Distingue lo que la ley exige de lo que conviene hacer. Las normas se leyeron en la Biblioteca del Congreso Nacional; verifica la versión vigente y consulta a un abogado antes de aplicarlas a un caso real.*
 
+## 🌐 Entorno macrofinanciero: matriz de riesgo financiero
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#1-el-camino-de-transmisión) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** Los riesgos financieros quedan fuera del mapa porque parecen externos e incontrolables.
+- **Por qué ocurre:** No se controla la variable, pero sí la exposición, y esta suele no tener dueño.
+- **Cómo afecta a la empresa:** Tasa, tipo de cambio, liquidez y concentración se descubren cuando ya produjeron pérdidas.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Nivel de riesgo | `probabilidad × impacto` | escalas ordinales de 1 a 5; priorizan, no miden dinero |
+| Exposición | `monto afectado en pesos` | por evento |
+
+**Ejemplo con cifras ficticias:** Banco que no renueva $70.000.000: probabilidad 2 e impacto 5, nivel 10; se prioriza aunque sea poco probable.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Evitar | Renunciar a ingresos |
+| Reducir | Costo del control |
+| Transferir | Exclusiones y riesgo de contraparte |
+| Aceptar | Requiere firma y reserva |
+
+- **Información que falta para decidir:** Relación entre riesgos y capacidad real de ejecutar cada respuesta.
+- **Cómo documentar la decisión:** Matriz con canal de transmisión, indicador, umbral, dueño y fecha.
+- **Cómo evaluar el resultado:** Revisar si los eventos ocurridos estaban en la matriz y si el control funcionó.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Lista los cinco hechos económicos que más te dañarían. |
+| **Intermedio** | Asigna dueño e indicador a cada uno. |
+| **Profesional** | Define el apetito de riesgo y reporta la exposición agregada. |
+
+**Actividad:** Completa cuatro filas de la matriz con una empresa ficticia, incluyendo dos riesgos que puedan ocurrir juntos.
+
+**Caso sintético:** [caso 5 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-5-dependencia-de-un-solo-banco).
+Ubica la dependencia bancaria en la matriz.
+
+**Plantilla:** [Matriz de riesgo financiero](../../../templates/35_matriz_riesgo_financiero.csv)
+
+- **Apetito de riesgo:** cuánto riesgo acepta la empresa para lograr sus objetivos.
+- **Canal de transmisión:** vía por la que un cambio externo llega a la empresa.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -214,6 +259,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Analiza el apoyo de contrainteligencia del Estado a las empresas tecnológicas, recoge las posiciones de legisladores, funcionarios y ejecutivos, y subraya el rol de la cultura de reporte y de los equipos de seguridad para detectar aproximaciones antes del acceso.
 - *Cómo leerla:* Úsala para el enfoque defensivo y para ver qué apoyo estatal existe en Estados Unidos. Sus hechos sobre el caso son atribuciones y posiciones de parte; lo que no se informa figura como desconocido y no debe completarse con suposiciones.
 - *Uso en esta clase:* aporta el marco de «Nvidia spying allegations test Washington's defenses against tech espionage (11-11-2026)» para identificar y priorizar riesgos de producto, liquidez, concentración y confianza con dueño y control.
+
+**Fondo Monetario Internacional — Global Financial Stability Report**  
+<https://www.imf.org/en/publications/gfsr> · verificado 2026-12-03
+
+- *Qué contiene:* Informe periódico sobre riesgos del sistema financiero mundial y sobre las condiciones de financiamiento de las economías.
+- *Cómo leerla:* Lee el resumen de la edición más reciente y distingue un riesgo descrito de un pronóstico antes de usarlo en una decisión.
+- *Uso en esta clase:* aporta el marco de «Global Financial Stability Report» para identificar y priorizar riesgos de producto, liquidez, concentración y confianza con dueño y control.
 
 **Random House — The Black Swan**  
 <https://openlibrary.org/isbn/9780812979183> · verificado 2026-11-25

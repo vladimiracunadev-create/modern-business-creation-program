@@ -146,7 +146,7 @@ flowchart TB
 
 ## 🔗 Cómo se conecta
 
-Amplía el mercado de la parte 14 con la operación de la parte 13. Su tratamiento tributario se conecta con la parte 07, sus contratos con la parte 10 y su gestión de riesgo cambiario con la parte 09.
+Amplía el mercado de la parte 14 con la operación de la parte 13. Su tratamiento tributario se conecta con la parte 07, sus contratos con la parte 10 y su gestión de riesgo cambiario con la parte 09. La simulación cambiaria se profundiza en la [guía de riesgo macrofinanciero](../../docs/23_RIESGO_MACROFINANCIERO.md).
 
 ## 📖 Pauta bibliográfica
 

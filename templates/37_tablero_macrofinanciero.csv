@@ -1,0 +1,8 @@
+area,kpi,formula,unidad,meta,actual,umbral_alerta,fuente_del_dato,owner,frecuencia,accion_si_cruza
+liquidez,meses de caja,caja / quema neta mensual,meses,6,,4,cartola y flujo,finanzas,semanal,activar plan de continuidad
+deuda,cobertura servicio deuda,flujo disponible / (interes + capital),veces,1.5,,1.2,flujo y tabla de amortizacion,finanzas,mensual,renegociar o postergar inversion
+deuda,vencimientos 12 meses,deuda que vence en 12 meses / deuda total,porcentaje,40,,60,tabla de deuda,finanzas,mensual,escalonar vencimientos
+concentracion,hhi financiamiento,suma de participaciones al cuadrado,indice,0.4,,0.6,registro de deuda,gerencia,trimestral,diversificar
+cambiario,exposicion neta en moneda extranjera,pagos en divisa - cobros en divisa - cobertura,USD,0,,20000,ordenes de compra,finanzas,semanal,cubrir o ajustar precio
+clientes,concentracion del mayor cliente,ventas mayor cliente / ventas totales,porcentaje,20,,35,facturacion,ventas,mensual,diversificar y reducir plazo
+entorno,tasa y tipo de cambio observados,serie oficial del Banco Central,dato fechado,no aplica,,definir,bcentral.cl,finanzas,mensual,recalcular escenarios

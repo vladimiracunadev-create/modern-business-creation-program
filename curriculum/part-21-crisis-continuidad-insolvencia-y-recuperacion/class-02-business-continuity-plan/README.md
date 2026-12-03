@@ -70,6 +70,50 @@ Decide con tres preguntas. Uno: ¿qué procesos, si se detienen, causan el mayor
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: continuidad financiera dentro del plan de continuidad
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#6-decisiones-de-dirección) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** Un plan operativo puede recuperar sistemas y no tener cómo pagar la recuperación.
+- **Por qué ocurre:** El dinero se supone disponible, sobre todo si hay una línea que nunca se ha probado.
+- **Cómo afecta a la empresa:** Los procesos críticos se detienen por falta de caja y no por falta de tecnología.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Costo mínimo de operar | `egresos de procesos críticos por mes` | solo lo indispensable |
+| Autonomía | `caja disponible / costo mínimo` | resultado en meses |
+
+**Ejemplo con cifras ficticias:** Caja de $12.000.000 y mínimo mensual de $24.000.000 dan medio mes de autonomía.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Reserva dedicada | Capital inmovilizado |
+| Acuerdos anticipados de plazo | La contraparte puede negarse |
+| Priorizar procesos | Afecta a quienes quedan fuera |
+
+- **Información que falta para decidir:** Obligaciones legales de pago y plazos máximos de interrupción tolerable.
+- **Cómo documentar la decisión:** Plan de continuidad financiera con gatillos, prioridad de pagos y comunicación.
+- **Cómo evaluar el resultado:** Ensayar el plan y comprobar que accesos, poderes y líneas funcionen.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Anota qué pagos no puedes dejar de hacer. |
+| **Intermedio** | Vincula cada proceso crítico con su costo y su fuente de fondos. |
+| **Profesional** | Integra la continuidad financiera a la gestión de riesgo y a la auditoría. |
+
+**Actividad:** Completa la plantilla 36 para un proceso crítico ficticio.
+
+**Caso sintético:** [caso 7 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-7-continuidad-comprometida-durante-una-crisis-financiera).
+Convierte las medidas del caso en un plan con gatillos.
+
+**Plantilla:** [Plan de continuidad financiera](../../../templates/36_plan_continuidad_financiera.md)
+
+- **Autonomía financiera:** tiempo de operación con recursos disponibles.
+- **Gatillo:** condición medible que activa una medida.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -161,6 +205,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Concentra el Código del Trabajo aplicado: dictámenes que interpretan la norma en casos concretos, la plataforma Mi DT para registrar contratos y finiquitos, y las guías de fiscalización.
 - *Cómo leerla:* Los dictámenes valen más que las guías divulgativas: describen cómo la autoridad resolvió un caso real. Busca por materia y contrasta la fecha, porque un dictamen posterior puede cambiar el criterio anterior.
 - *Uso en esta clase:* aporta el marco de «Relaciones laborales y obligaciones del empleador» para definir qué procesos se restablecen primero y con qué recursos.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para definir qué procesos se restablecen primero y con qué recursos.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·

@@ -70,6 +70,50 @@ El servicio de mantención de bicicletas eléctricas cobra $35.000 por servicio 
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: presupuesto y caja bajo escenarios
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#3-fórmulas) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** El presupuesto del proyecto integrador supone un entorno que puede cambiar.
+- **Por qué ocurre:** Tasa, demanda, costos y tipo de cambio son supuestos, no datos garantizados.
+- **Cómo afecta a la empresa:** Un plan viable en el escenario base puede no serlo con un golpe moderado.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Flujo estresado | `fórmula de estrés de la herramienta` | base más dos adversos |
+| Meses de caja | `caja / quema` | por escenario |
+
+**Ejemplo con cifras ficticias:** Una cuota que sube de $1.992.859 a $2.205.433 debe aparecer en el flujo estresado del proyecto.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Más capital inicial | Dilución o riesgo personal |
+| Lanzar más pequeño | Ingresos menores |
+| No lanzar todavía | Pérdida de oportunidad |
+
+- **Información que falta para decidir:** Qué supuestos tienen evidencia y cuáles son apuestas.
+- **Cómo documentar la decisión:** Expediente con supuestos fechados, escenarios y umbral de viabilidad.
+- **Cómo evaluar el resultado:** Comparar el avance simulado con los umbrales y revisar la decisión.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Muestra cuántos meses aguanta tu proyecto. |
+| **Intermedio** | Presenta escenarios base, de estrés y de supervivencia. |
+| **Profesional** | Añade sensibilidad a tasa y moneda y defiende la estructura de capital. |
+
+**Actividad:** Agrega al proyecto un escenario con ventas menores, tasa mayor y cobro atrasado a la vez.
+
+**Caso sintético:** [caso 6 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-6-expansión-endeudamiento-o-conservación-de-liquidez).
+Usa el caso para decidir el tamaño de tu lanzamiento.
+
+**Plantilla:** [Escenarios de financiamiento](../../../templates/34_escenarios_financiamiento.csv)
+
+- **Sensibilidad:** cambio del resultado al mover un supuesto.
+- **Viabilidad bajo estrés:** capacidad de seguir operando en el escenario adverso.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -169,6 +213,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Compara los regímenes vigentes: requisitos de ingreso y permanencia, tipo de propietarios admitidos, forma de determinar la base imponible y cómo se imputa el crédito contra los impuestos finales de los dueños.
 - *Cómo leerla:* Lee primero la columna de requisitos de propietarios: descarta regímenes antes de comparar tasas. Las tasas cambian por ley y por período transitorio, así que anota la fecha de consulta junto a cada cifra que uses.
 - *Uso en esta clase:* aporta el marco de «Regímenes tributarios · Operación Renta 2026» para construir el modelo financiero completo y coherente del caso.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para construir el modelo financiero completo y coherente del caso.
 
 **Harvard Business Review Press — Financial Intelligence**  
 <https://openlibrary.org/isbn/9781591397649> · verificado 2026-11-25

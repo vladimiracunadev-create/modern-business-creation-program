@@ -70,6 +70,52 @@ Decide con tres pasos. Uno: ¿lo que vas a financiar rendirá por varios años? 
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: costo del financiamiento, capacidad de pago y estructura de capital
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#3-fórmulas) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** El crédito puede subir de precio entre una renovación y la siguiente, y la misma deuda pasa a exigir más caja.
+- **Por qué ocurre:** La tasa refleja el costo del dinero, el riesgo que el prestamista ve en la empresa y las condiciones del sistema financiero.
+- **Cómo afecta a la empresa:** Sube la cuota, baja la cobertura y cambia la mezcla conveniente entre deuda y patrimonio.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Cuota fija | `C = M·i / (1 − (1+i)^−n)` | monto, tasa mensual y plazo en meses |
+| Cobertura de deuda | `DSCR = F / S` | flujo disponible sobre interés más capital |
+| Costo promedio de capital | `WACC = D/V·kd·(1−t) + P/V·ke` | V = D + P; t impuesto; ke estimado |
+
+**Ejemplo con cifras ficticias:** $60.000.000 a 36 meses: con 1,0 % mensual la cuota es $1.992.859; con 1,6 % es $2.205.433. Con $2.600.000 disponibles la cobertura cae de 1,30 a 1,18.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Alargar plazo | Más intereses totales |
+| Amortizar con caja | Menos reserva |
+| Aportar patrimonio | Dilución o mayor riesgo personal |
+| Otra entidad o garantía | Tiempo, requisitos y comisiones |
+
+- **Información que falta para decidir:** Costo total con comisiones y seguros, covenants, garantías y vencimientos.
+- **Cómo documentar la decisión:** Comparación de ofertas por costo total y cobertura bajo tasa actual y estresada.
+- **Cómo evaluar el resultado:** Revisar cobertura cada mes y volver a cotizar antes de cada vencimiento.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Pregunta cuánto pagarás en total y qué pasa si te atrasas. |
+| **Intermedio** | Calcula la cobertura con tu flujo real y con una tasa 0,5 puntos mensuales mayor. |
+| **Profesional** | Define estructura objetivo, límites de endeudamiento y política de refinanciamiento. |
+
+**Actividad:** Ejecuta la herramienta de tasas con tres tasas ficticias y decide cuál es la máxima que tu flujo soporta.
+
+**Caso sintético:** [caso 1 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-1-alza-del-costo-del-crédito).
+Comprueba si la cuota nueva cabe en el flujo.
+
+**Plantilla:** [Escenarios de financiamiento](../../../templates/34_escenarios_financiamiento.csv)
+
+- **Capacidad de pago:** flujo disponible para cumplir el servicio de la deuda.
+- **Estructura de capital:** mezcla de deuda y patrimonio que financia la empresa.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -161,6 +207,20 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.
 - *Cómo leerla:* Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.
 - *Uso en esta clase:* aporta el marco de «Normativa oficial consolidada» para determinar qué se financia con deuda, en qué plazo y a qué costo máximo aceptable.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para determinar qué se financia con deuda, en qué plazo y a qué costo máximo aceptable.
+
+**Comisión para el Mercado Financiero — Agenda de publicación de la tasa máxima convencional**  
+<https://www.cmfchile.cl/portal/estadisticas/626/w4-propertyvalue-46544.html> · verificado 2026-12-03
+
+- *Qué contiene:* Calendario de publicación en el Diario Oficial de la tasa máxima convencional; la página no muestra los valores.
+- *Cómo leerla:* Usa el calendario para saber cuándo cambia y lee el valor vigente en la publicación oficial.
+- *Uso en esta clase:* aporta el marco de «Agenda de publicación de la tasa máxima convencional» para determinar qué se financia con deuda, en qué plazo y a qué costo máximo aceptable.
 
 **McGraw-Hill — Principles of Corporate Finance**  
 <https://openlibrary.org/isbn/9780071140539> · verificado 2026-11-25

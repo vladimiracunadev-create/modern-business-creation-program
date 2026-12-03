@@ -70,6 +70,50 @@ Elige tu empresa y completa el análisis en una tabla de seis filas. Para el fac
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: riesgo país, ciclo, inflación y tipo de cambio
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#2-conceptos-de-inicial-a-profesional) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** La economía cambia de fase y con ella cambian las ventas, los precios, el valor de la moneda y la percepción de riesgo sobre el país.
+- **Por qué ocurre:** Pesan la actividad interna y externa, la política monetaria, las cuentas fiscales y la confianza de quienes prestan e invierten.
+- **Cómo afecta a la empresa:** Mueve la demanda, el costo de los insumos, la tasa que se paga y la disposición de bancos e inversionistas a financiar.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Tasa real | `r = (1+n)/(1+π) − 1` | n tasa nominal y π inflación del mismo período |
+| Exposición a moneda extranjera | `E = pagos en divisa − cobros en divisa` | montos del período en la misma moneda |
+
+**Ejemplo con cifras ficticias:** Con tasa nominal anual de 12 % e inflación de 5 % (supuestos), la tasa real es 1,12 / 1,05 − 1 = 6,7 %, no 7 %.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Vigilar pocas variables con umbral | Da falsa calma si se eligen mal |
+| Ajustar precios y contratos con reajuste | Puede perder clientes |
+| No hacer nada | La señal se descubre cuando ya golpeó la caja |
+
+- **Información que falta para decidir:** Qué parte de ventas y costos depende realmente de cada variable y con qué rezago.
+- **Cómo documentar la decisión:** Un PESTEL con variable, serie oficial, valor fechado, canal de transmisión y responsable.
+- **Cómo evaluar el resultado:** Contrastar cada trimestre lo supuesto con la serie publicada y retirar las variables que no cambiaron ninguna decisión.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Anota las tres variables externas que más mueven tus ventas y costos y mira su valor una vez al mes. |
+| **Intermedio** | Asigna umbral y acción a cada variable y revísalas junto al flujo de 13 semanas. |
+| **Profesional** | Integra las variables a un comité de riesgo con escenarios por país, moneda y unidad de negocio. |
+
+**Actividad:** Completa el factor económico de tu PESTEL con una serie del Banco Central, su fecha de consulta y el canal por el que llega a tu caja.
+
+**Caso sintético:** [caso 3 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-3-importadora-y-condiciones-cambiarias).
+Sigue cómo una sola variable externa cambia el margen.
+
+**Plantilla:** [Tablero macrofinanciero](../../../templates/37_tablero_macrofinanciero.csv)
+
+- **Riesgo país:** conjunto de riesgos de operar en un país.
+- **Riesgo soberano:** riesgo de que el Estado no pague su deuda.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -168,6 +212,20 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
 - *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
 - *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para identificar qué factores del entorno exigen preparación y en qué plazo.
+
+**Ministerio de Hacienda — Oficina de la Deuda Pública**  
+<https://www.hacienda.cl/areas-de-trabajo/finanzas-internacionales/oficina-de-la-deuda-publica> · verificado 2026-12-03
+
+- *Qué contiene:* Describe la estrategia de deuda del Estado y publica cifras de deuda pública y clasificaciones soberanas.
+- *Cómo leerla:* Anota la fecha de cada cifra; la clasificación soberana no es la tasa de tu crédito.
+- *Uso en esta clase:* aporta el marco de «Oficina de la Deuda Pública» para identificar qué factores del entorno exigen preparación y en qué plazo.
+
+**American Economic Review — Vulnerable Growth**  
+<https://doi.org/10.1257/aer.20161923> · verificado 2026-12-03
+
+- *Qué contiene:* Artículo de 2019 sobre la relación entre condiciones financieras y riesgo a la baja del crecimiento.
+- *Cómo leerla:* Lectura técnica opcional; este programa usa solo su idea de riesgo a la baja y no replica sus modelos.
+- *Uso en esta clase:* aporta el marco de «Vulnerable Growth» para identificar qué factores del entorno exigen preparación y en qué plazo.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·

@@ -70,6 +70,50 @@ Construye cuatro escenarios para tu empresa. Para el estrés, supón que tus ven
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: pruebas de estrés de liquidez con varios golpes a la vez
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#8-qué-enseña-la-investigación-de-referencia-y-qué-no) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** Los problemas rara vez llegan solos: cae la venta, sube el costo y el crédito se cierra en el mismo período.
+- **Por qué ocurre:** Comparten causas, como una desaceleración que afecta a la vez a clientes, proveedores y prestamistas.
+- **Cómo afecta a la empresa:** Un plan que resiste cada golpe por separado puede fallar cuando se combinan.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Flujo estresado | `F = V(1−c)·(1 − v·(1+a)) − fijos − deuda` | c caída, a alza de costo, v costo variable |
+| Meses de caja | `m = caja / (−F)` | solo si F es negativo |
+
+**Ejemplo con cifras ficticias:** Ventas de $40.000.000, costo variable 55 %, fijos $15.000.000 y deuda $2.500.000: el flujo base es $500.000; con ventas 25 % menores es −$4.000.000 y $18.000.000 duran 4,5 meses.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Reserva de liquidez | Rinde poco |
+| Costos variables en vez de fijos | Puede subir el costo unitario |
+| Plan de recorte por etapas | Aplicarlo tarde |
+
+- **Información que falta para decidir:** Cuánto dura el golpe, qué costos son realmente reducibles y en cuántas semanas.
+- **Cómo documentar la decisión:** Supuestos de cada escenario, resultado, medidas y gatillos.
+- **Cómo evaluar el resultado:** Comparar el resultado real con el escenario que más se le parezca y corregir supuestos.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Calcula cuántos meses vives sin vender. |
+| **Intermedio** | Combina caída de ventas, alza de costo y cuota mayor. |
+| **Profesional** | Añade estrés inverso: qué combinación agota la caja antes del plazo tolerable. |
+
+**Actividad:** Usa la herramienta de estrés y encuentra la caída de ventas que deja tu caja en menos de seis meses.
+
+**Caso sintético:** [caso 4 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-4-pyme-con-caída-de-ingresos-y-presión-de-caja).
+Rehaz el estrés combinando dos golpes.
+
+**Plantilla:** [Plan de continuidad financiera](../../../templates/36_plan_continuidad_financiera.md)
+
+- **Prueba de estrés:** cálculo de resultados bajo supuestos adversos declarados.
+- **Estrés inverso:** búsqueda del golpe que rompe la empresa.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -162,6 +206,20 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Registra la declaración de culpabilidad de agosto de 2025 y la sentencia de diciembre de 2025, y describe hechos sobre el funcionamiento comunicado de UST, intervenciones no reveladas y respuesta posterior a la pérdida de estabilidad.
 - *Cómo leerla:* Úsala para someter a estrés el mecanismo del producto, sus dependencias, incentivos, liquidez y comunicación. La sentencia estadounidense acredita conducta en ese proceso; no crea por sí sola una regla jurídica aplicable en Chile.
 - *Uso en esta clase:* aporta el marco de «Terraform, UST y LUNA: declaración de culpabilidad y sentencia de Do Kwon» para definir escenarios, gatillos y palancas después de probar la sostenibilidad económica y de liquidez.
+
+**Fondo Monetario Internacional — Global Financial Stability Report, octubre 2017: Is Growth at Risk?**  
+<https://www.imf.org/en/publications/gfsr/issues/2019/10/11/global-financial-stability-report-october-2017-is-growth-at-risk-45056> · verificado 2026-12-03
+
+- *Qué contiene:* Relaciona las condiciones financieras con la distribución del crecimiento futuro del producto, incluidos sus resultados adversos.
+- *Cómo leerla:* Quédate con la idea de mirar escenarios adversos y no solo el promedio; su alcance es de países y no de una empresa en particular.
+- *Uso en esta clase:* aporta el marco de «Global Financial Stability Report, octubre 2017: Is Growth at Risk?» para definir escenarios, gatillos y palancas después de probar la sostenibilidad económica y de liquidez.
+
+**Repositorio académico en GitHub — Fragilidad bancaria, riesgo de cola del crecimiento y spread soberano en economías emergentes (repositorio de tesis)**  
+<https://github.com/mauriciovalenzuela742/Financial-fragility-tail-risk-and-sovereign-spread-in-emerging-economies> · verificado 2026-12-03
+
+- *Qué contiene:* README de una tesis de magíster con datos de 13 economías emergentes; reporta asociaciones entre fragilidad bancaria, riesgo de cola y spread.
+- *Cómo leerla:* Es investigación sobre países y no causal; lee sus limitaciones antes de citar una cifra.
+- *Uso en esta clase:* aporta el marco de «Fragilidad bancaria, riesgo de cola del crecimiento y spread soberano en economías emergentes (repositorio de tesis)» para definir escenarios, gatillos y palancas después de probar la sostenibilidad económica y de liquidez.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·

@@ -638,3 +638,9 @@ información y no por urgencia.
 Este manual no es asesoría financiera ni legal; no recomienda productos ni instituciones; las cifras de los ejemplos son
 ilustrativas; los programas públicos, sus montos y plazos cambian y deben verificarse en las fuentes oficiales. Para
 revisar tus fuentes, consulta el [catálogo de fuentes oficiales](16_OFFICIAL_SOURCE_CATALOG.md).
+
+## Riesgo macrofinanciero
+
+El costo y la disponibilidad del crédito, el tipo de cambio y el ciclo cambian lo que aquí se decide. La
+[guía de riesgo macrofinanciero](23_RIESGO_MACROFINANCIERO.md) da las fórmulas y los
+[siete casos](../case-studies/24-riesgo-macrofinanciero-siete-casos.md) permiten practicarlas.

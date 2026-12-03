@@ -70,6 +70,50 @@ El error: una plataforma que retiene dinero de clientes por servicios todavía n
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: reservas operacionales y cobertura de obligaciones
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#6-decisiones-de-dirección) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** Cuando el crédito se restringe, la reserva propia es la fuente que no depende de la voluntad de un tercero.
+- **Por qué ocurre:** Los prestamistas reducen exposición justo en los períodos en que muchas empresas piden a la vez.
+- **Cómo afecta a la empresa:** Sin reserva, una demora de cobro obliga a atrasar sueldos, impuestos o proveedores.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Reserva objetivo | `R = egresos fijos mensuales × meses a cubrir` | meses según volatilidad y tiempo de reacción |
+| Meses de caja | `m = caja / quema neta mensual` | quema en efectivo |
+
+**Ejemplo con cifras ficticias:** Con egresos fijos de $17.500.000 y objetivo de tres meses, la reserva es $52.500.000.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Acumular desde el margen | Crecimiento más lento |
+| Línea de respaldo | Costo y posibilidad de cierre |
+| Retirar utilidades | Empresa sin colchón |
+
+- **Información que falta para decidir:** Volatilidad histórica de la caja y tiempo que toma reducir costos o conseguir fondos.
+- **Cómo documentar la decisión:** Regla escrita: monto objetivo, cuándo se usa, quién autoriza y cómo se repone.
+- **Cómo evaluar el resultado:** Revisar cada trimestre el saldo contra el objetivo y los usos realizados.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Separa una cuenta y aporta un porcentaje fijo de cada cobro. |
+| **Intermedio** | Calcula el objetivo en meses de egresos y define cómo se repone. |
+| **Profesional** | Gestiona liquidez por sociedad, moneda y escenario con colocaciones de bajo riesgo. |
+
+**Actividad:** Redacta tu regla de reserva con monto, condiciones de uso y plazo de reposición.
+
+**Caso sintético:** [caso 6 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-6-expansión-endeudamiento-o-conservación-de-liquidez).
+Compara cuánto resiste cada opción con su caja.
+
+**Plantilla:** [Plan de continuidad financiera](../../../templates/36_plan_continuidad_financiera.md)
+
+- **Reserva de liquidez:** recursos disponibles para absorber un golpe.
+- **Quema neta:** egresos menos ingresos en efectivo por período.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -161,6 +205,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Resume la condena dictada tras juicio y la sentencia de marzo de 2024, incluidos hechos acreditados sobre fondos de clientes, privilegios de Alameda, información financiera y ocultamiento a clientes, inversionistas y prestamistas.
 - *Cómo leerla:* Úsala para estudiar segregación de fondos, partes relacionadas, autorización, tesorería y evidencia de gobierno. No copies tipos penales ni reglas estadounidenses a Chile: contrasta cada obligación local con contrato, actividad y norma chilena aplicable.
 - *Uso en esta clase:* aporta el marco de «FTX y Alameda: condena y sentencia de Samuel Bankman-Fried» para fijar reglas de segregación, caja mínima, reservas y disposición por categoría de fondos.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para fijar reglas de segregación, caja mínima, reservas y disposición por categoría de fondos.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·

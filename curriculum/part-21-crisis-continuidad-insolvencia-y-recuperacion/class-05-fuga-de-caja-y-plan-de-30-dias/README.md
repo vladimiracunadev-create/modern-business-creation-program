@@ -105,6 +105,51 @@ dependa de circulares, resoluciones o decretos aún no verificados queda marcado
 
 *Distingue lo que la ley exige de lo que conviene hacer. Las normas se leyeron en la Biblioteca del Congreso Nacional; verifica la versión vigente y consulta a un abogado antes de aplicarlas a un caso real.*
 
+## 🌐 Entorno macrofinanciero: caja bajo crédito restringido
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#6-decisiones-de-dirección) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** La fuga de caja se agrava cuando no hay a quién pedir.
+- **Por qué ocurre:** Los prestamistas evitan financiar una urgencia cuyo origen no entienden.
+- **Cómo afecta a la empresa:** Cada semana perdida elimina alternativas y empeora las condiciones.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Saldo semanal | `S_t = S_(t−1) + cobros − pagos` | trece semanas |
+| Brecha máxima | `valor absoluto del saldo mínimo negativo` | lo que falta cubrir |
+
+**Ejemplo con cifras ficticias:** En el caso 7 el saldo llega a −$12.000.000 sin plan; con acuerdos y aporte supuestos el mínimo es $7.000.000.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Acelerar cobros | Descuentos |
+| Diferir pagos con acuerdo | Puede cortar el suministro |
+| Vender activos | Precio bajo |
+| Aporte de socios | Financiar una pérdida estructural |
+
+- **Información que falta para decidir:** Qué cobros son probables y cuáles solo esperados; qué acreedores aceptarían.
+- **Cómo documentar la decisión:** Flujo de 13 semanas en versión sin medidas y con medidas.
+- **Cómo evaluar el resultado:** Comparar cada semana lo real contra lo proyectado y explicar la diferencia.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Proyecta semana a semana lo que entra y sale. |
+| **Intermedio** | Separa las medidas aseguradas de las pendientes de aceptación. |
+| **Profesional** | Instala un comité de caja con autorización de pagos y asesoría legal. |
+
+**Actividad:** Usa la herramienta de flujo y encuentra la primera semana negativa de una serie ficticia.
+
+**Caso sintético:** [caso 7 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-7-continuidad-comprometida-durante-una-crisis-financiera).
+Reproduce el flujo y quita el aporte supuesto.
+
+**Plantilla:** [Flujo de caja de 13 semanas](../../../templates/07_cashflow_13_weeks.csv)
+
+- **Brecha de caja:** monto que falta para no quedar en saldo negativo.
+- **Proyección de tesorería:** estimación fechada de cobros, pagos y saldo.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -231,6 +276,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Obliga a las entidades inscritas en el Registro de Valores a divulgar información esencial veraz, suficiente y oportuna (arts. 9 y 10).
 - *Cómo leerla:* Úsala solo si la empresa tiene valores inscritos; una empresa privada no está sujeta a este deber de divulgación por esta ley.
 - *Uso en esta clase:* aporta el marco de «Ley 18.045 — Ley de Mercado de Valores» para ejecutar el plan de estabilización de caja con prioridades definidas.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para ejecutar el plan de estabilización de caja con prioridades definidas.
 
 **HarperBusiness — The Hard Thing About Hard Things**  
 <https://openlibrary.org/isbn/9780062273215> · verificado 2026-11-25

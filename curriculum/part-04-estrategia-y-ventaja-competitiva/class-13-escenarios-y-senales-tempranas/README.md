@@ -70,6 +70,50 @@ Antes: una empresa de educación en línea planifica solo para un futuro, de cre
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: señales tempranas de desaceleración y restricción de crédito
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#8-qué-enseña-la-investigación-de-referencia-y-qué-no) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** Antes de una crisis suelen aparecer atrasos de clientes, créditos más exigentes y proyecciones de crecimiento a la baja.
+- **Por qué ocurre:** Los prestamistas se cuidan cuando temen pérdidas, y esa cautela reduce el gasto de empresas y hogares.
+- **Cómo afecta a la empresa:** La caída de ventas y el cierre del crédito pueden llegar juntos, justo cuando la empresa necesita financiar el golpe.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Variación de días de cobro | `Δ = días actuales − días base` | promedios ponderados por monto |
+| Líneas rechazadas o reducidas | `solicitudes afectadas / solicitudes` | período definido |
+
+**Ejemplo con cifras ficticias:** Si los días de cobro pasan de 45 a 60 con ventas de $40.000.000 mensuales, la cartera crece cerca de $20.000.000 que hay que financiar.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Preparar escenarios con gatillos | Exige disciplina para ejecutarlos |
+| Asegurar líneas antes de necesitarlas | Tienen costo y condiciones |
+| Esperar confirmación | Las opciones se encarecen o desaparecen |
+
+- **Información que falta para decidir:** Qué señales anticiparon problemas en tu propia historia y cuáles fueron falsas alarmas.
+- **Cómo documentar la decisión:** Tabla de señales con fuente, umbral, escenario que activa y dueño.
+- **Cómo evaluar el resultado:** Medir cuántos gatillos se activaron, cuáles se ejecutaron y si el aviso llegó a tiempo.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Registra cada atraso importante y pregunta por qué ocurrió. |
+| **Intermedio** | Combina señales internas con informes públicos y define un escenario de golpe conjunto. |
+| **Profesional** | Evalúa resultados muy adversos además del esperado, sin presentarlos como pronóstico. |
+
+**Actividad:** Define tres señales tempranas con umbral y escribe qué harás cuando dos se activen a la vez.
+
+**Caso sintético:** [caso 4 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-4-pyme-con-caída-de-ingresos-y-presión-de-caja).
+Identifica qué señal habría avisado antes.
+
+**Plantilla:** [Matriz de riesgo financiero](../../../templates/35_matriz_riesgo_financiero.csv)
+
+- **Riesgo extremo de crecimiento:** cuán malo puede ser el crecimiento en un escenario adverso.
+- **Restricción crediticia:** menor oferta o mayores exigencias de crédito.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -161,6 +205,34 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Reúne los instrumentos de fomento a la innovación y la inversión, incluidos programas de capital semilla, escalamiento, garantías y cobertura de riesgo para el sistema financiero.
 - *Cómo leerla:* Filtra por etapa de la empresa antes que por monto. Y verifica el componente de innovación que exige cada instrumento: presentar una expansión comercial como innovación es la causa más común de rechazo.
 - *Uso en esta clase:* aporta el marco de «Innovación, inversión y garantías» para definir escenarios relevantes, sus señales y la respuesta preparada.
+
+**Fondo Monetario Internacional — Global Financial Stability Report, octubre 2017: Is Growth at Risk?**  
+<https://www.imf.org/en/publications/gfsr/issues/2019/10/11/global-financial-stability-report-october-2017-is-growth-at-risk-45056> · verificado 2026-12-03
+
+- *Qué contiene:* Relaciona las condiciones financieras con la distribución del crecimiento futuro del producto, incluidos sus resultados adversos.
+- *Cómo leerla:* Quédate con la idea de mirar escenarios adversos y no solo el promedio; su alcance es de países y no de una empresa en particular.
+- *Uso en esta clase:* aporta el marco de «Global Financial Stability Report, octubre 2017: Is Growth at Risk?» para definir escenarios relevantes, sus señales y la respuesta preparada.
+
+**American Economic Review — Vulnerable Growth**  
+<https://doi.org/10.1257/aer.20161923> · verificado 2026-12-03
+
+- *Qué contiene:* Artículo de 2019 sobre la relación entre condiciones financieras y riesgo a la baja del crecimiento.
+- *Cómo leerla:* Lectura técnica opcional; este programa usa solo su idea de riesgo a la baja y no replica sus modelos.
+- *Uso en esta clase:* aporta el marco de «Vulnerable Growth» para definir escenarios relevantes, sus señales y la respuesta preparada.
+
+**Fondo Monetario Internacional — Global Financial Stability Report**  
+<https://www.imf.org/en/publications/gfsr> · verificado 2026-12-03
+
+- *Qué contiene:* Informe periódico sobre riesgos del sistema financiero mundial y sobre las condiciones de financiamiento de las economías.
+- *Cómo leerla:* Lee el resumen de la edición más reciente y distingue un riesgo descrito de un pronóstico antes de usarlo en una decisión.
+- *Uso en esta clase:* aporta el marco de «Global Financial Stability Report» para definir escenarios relevantes, sus señales y la respuesta preparada.
+
+**Repositorio académico en GitHub — Fragilidad bancaria, riesgo de cola del crecimiento y spread soberano en economías emergentes (repositorio de tesis)**  
+<https://github.com/mauriciovalenzuela742/Financial-fragility-tail-risk-and-sovereign-spread-in-emerging-economies> · verificado 2026-12-03
+
+- *Qué contiene:* README de una tesis de magíster con datos de 13 economías emergentes; reporta asociaciones entre fragilidad bancaria, riesgo de cola y spread.
+- *Cómo leerla:* Es investigación sobre países y no causal; lee sus limitaciones antes de citar una cifra.
+- *Uso en esta clase:* aporta el marco de «Fragilidad bancaria, riesgo de cola del crecimiento y spread soberano en economías emergentes (repositorio de tesis)» para definir escenarios relevantes, sus señales y la respuesta preparada.
 
 **Doubleday — The Fifth Discipline**  
 <https://openlibrary.org/isbn/9780385517829> · verificado 2026-11-25

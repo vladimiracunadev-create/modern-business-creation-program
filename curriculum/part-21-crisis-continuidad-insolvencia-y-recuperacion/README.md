@@ -143,7 +143,7 @@ flowchart TB
 
 ## 🔗 Cómo se conecta
 
-Convierte los escenarios de la parte 04 en planes ejecutables y protege las obligaciones laborales de la parte 12 y tributarias de la parte 07. Si la crisis termina en cierre, entrega el caso a la parte 22.
+Convierte los escenarios de la parte 04 en planes ejecutables y protege las obligaciones laborales de la parte 12 y tributarias de la parte 07. Si la crisis termina en cierre, entrega el caso a la parte 22. Las crisis de liquidez y crédito se profundizan en la [guía de riesgo macrofinanciero](../../docs/23_RIESGO_MACROFINANCIERO.md).
 
 ## 📖 Pauta bibliográfica
 

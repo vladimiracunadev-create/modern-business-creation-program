@@ -96,6 +96,50 @@ Antes: una empresa vende 40 millones al mes a un cliente que empieza a pagar con
 
 *Distingue lo que la ley exige de lo que conviene hacer. Las normas se leyeron en la Biblioteca del Congreso Nacional; verifica la versión vigente y consulta a un abogado antes de aplicarlas a un caso real.*
 
+## 🌐 Entorno macrofinanciero: clientes y proveedores en una desaceleración
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#1-el-camino-de-transmisión) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** Clientes y proveedores sufren el mismo entorno y pueden fallar en cadena.
+- **Por qué ocurre:** Menos ventas y menos crédito reducen la holgura de todos.
+- **Cómo afecta a la empresa:** Un incobrable grande o un proveedor que cierra detiene ingresos o producción.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Concentración de clientes | `venta del mayor cliente / venta total` | período anual |
+| Pérdida esperada | `PE = probabilidad × fracción perdida × exposición` | probabilidad estimada, no observada |
+
+**Ejemplo con cifras ficticias:** Exposición de $30.000.000, probabilidad supuesta 10 % y pérdida de 60 %: pérdida esperada $1.800.000; si ocurre, la pérdida es $18.000.000.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Reducir plazo o pedir anticipo | Pérdida de ventas |
+| Proveedor alternativo | Costo y calidad |
+| Seguro de crédito | Exclusiones |
+
+- **Información que falta para decidir:** Salud financiera de la contraparte y sus propias dependencias.
+- **Cómo documentar la decisión:** Exposición por contraparte, señales y límite aprobado.
+- **Cómo evaluar el resultado:** Revisar límites tras cada atraso y medir cuánto de lo incobrable estaba advertido.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | No concentres todo en un cliente sin plan. |
+| **Intermedio** | Fija un límite de crédito por cliente. |
+| **Profesional** | Vigila la cadena y estresa fallas simultáneas. |
+
+**Actividad:** Calcula tu concentración y la pérdida si el mayor cliente paga 60 días tarde o no paga.
+
+**Caso sintético:** [caso 4 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-4-pyme-con-caída-de-ingresos-y-presión-de-caja).
+Identifica la contraparte que agravaría la caída.
+
+**Plantilla:** [Matriz de riesgo financiero](../../../templates/35_matriz_riesgo_financiero.csv)
+
+- **Exposición:** monto en riesgo frente a una contraparte.
+- **Pérdida esperada:** promedio ponderado por probabilidad, no el peor caso.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -187,6 +231,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Sustituye el artículo 2 de la Ley 19.983: el saldo de la factura se paga en treinta días corridos desde su recepción y un plazo mayor exige acuerdo escrito inscrito en el registro del Ministerio de Economía.
 - *Cómo leerla:* Úsala para conocer qué plazo se puede prometer a un proveedor y qué debe constar por escrito al renegociar pagos.
 - *Uso en esta clase:* aporta el marco de «Ley 21.131 — Establece pago a treinta días» para definir cómo se monitorea el riesgo de contraparte y cómo se reduce la exposición.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para definir cómo se monitorea el riesgo de contraparte y cómo se reduce la exposición.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·

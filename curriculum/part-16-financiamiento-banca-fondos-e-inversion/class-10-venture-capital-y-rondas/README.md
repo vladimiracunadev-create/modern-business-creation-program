@@ -70,6 +70,51 @@ Un fondo invierte 1 millón en 10 empresas. Seis se pierden, tres devuelven 2 ve
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: financiamiento de crecimiento más restrictivo
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#6-decisiones-de-dirección) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** Las rondas pueden tomar más tiempo, exigir más evidencia y cerrar a menor valoración.
+- **Por qué ocurre:** Con tasas altas y más incertidumbre, los inversionistas tienen alternativas y toleran menos riesgo.
+- **Cómo afecta a la empresa:** Un plan basado en la próxima ronda puede quedarse sin caja antes de cerrarla.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Meses de caja | `m = caja / quema neta` | quema mensual |
+| Dilución | `d = inversión / valoración posterior` | posterior = previa + inversión |
+
+**Ejemplo con cifras ficticias:** $240.000.000 con quema de $30.000.000 duran 8,0 meses; con $18.000.000, 13,3.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Reducir quema | Menos crecimiento |
+| Ronda a menor valoración | Más dilución |
+| Deuda de riesgo | Obligación de pago |
+| Cobro anticipado | Compromiso de servicio |
+
+- **Información que falta para decidir:** Probabilidad real y plazo de cierre; ingresos que dependen del gasto a recortar.
+- **Cómo documentar la decisión:** Plan con fecha límite, escenario sin ronda y registro de conversaciones.
+- **Cómo evaluar el resultado:** Comparar cada mes los meses de caja con el plazo estimado de cierre.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | No gastes dinero que aún no entra. |
+| **Intermedio** | Define la fecha en que se activa el ajuste. |
+| **Profesional** | Mantén varias fuentes y modela preferencias y dilución por escenario. |
+
+**Actividad:** Calcula la quema máxima que te daría dieciocho meses de caja.
+
+**Caso sintético:** [caso 2 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-2-tecnológica-con-financiamiento-de-crecimiento-restringido).
+Fija la fecha en que dejas de esperar la ronda.
+
+**Plantilla:** [Escenarios de financiamiento](../../../templates/34_escenarios_financiamiento.csv)
+
+- **Dilución:** reducción del porcentaje de propiedad.
+- **Deuda de riesgo:** préstamo a empresas con inversión que aún no son rentables.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -161,6 +206,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Establece qué servicios financieros tecnológicos requieren inscripción o autorización ante la CMF, con qué requisitos de capital, gobierno corporativo y gestión de riesgos.
 - *Cómo leerla:* Califica primero tu servicio contra la lista de actividades reguladas; el nombre comercial no decide. Si califica, los requisitos de capital y gobierno son la variable que define si el modelo es viable, antes que el producto.
 - *Uso en esta clase:* aporta el marco de «Registro de Prestadores de Servicios Financieros · Ley 21.521» para determinar si el perfil del negocio es compatible con capital de riesgo.
+
+**Fondo Monetario Internacional — Global Financial Stability Report**  
+<https://www.imf.org/en/publications/gfsr> · verificado 2026-12-03
+
+- *Qué contiene:* Informe periódico sobre riesgos del sistema financiero mundial y sobre las condiciones de financiamiento de las economías.
+- *Cómo leerla:* Lee el resumen de la edición más reciente y distingue un riesgo descrito de un pronóstico antes de usarlo en una decisión.
+- *Uso en esta clase:* aporta el marco de «Global Financial Stability Report» para determinar si el perfil del negocio es compatible con capital de riesgo.
 
 **Portfolio — Secrets of Sand Hill Road**  
 <https://openlibrary.org/isbn/9780593083581> · verificado 2026-11-25

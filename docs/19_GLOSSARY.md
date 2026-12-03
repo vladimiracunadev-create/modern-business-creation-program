@@ -1,6 +1,6 @@
 # Glosario maestro
 
-1250 conceptos con definición operacional, extraídos de las 336 clases del
+1284 conceptos con definición operacional, extraídos de las 336 clases del
 programa. Este archivo **se genera**: cada término proviene de la tabla «Conceptos centrales» de
 la clase donde se introduce, de modo que la definición del glosario y la de la clase nunca
 divergen.
@@ -29,6 +29,7 @@ clases adicionales vuelve a aparecer.
 | **Acreditación** | Documento que prueba el derecho a usar el domicilio declarado. | [074](../curriculum/part-06-constitucion-formal-de-la-empresa-en-chile/class-04-domicilio-social-comercial-y-tributario/README.md) |
 | **Acreditación de domicilio** | Prueba del derecho a usar el lugar declarado. | [088](../curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-04-acreditacion-de-domicilio-ante-sii/README.md) +1 |
 | **Acta** | Documento que registra los acuerdos adoptados. | [069](../curriculum/part-05-diseno-societario-y-gobierno-inicial/class-13-juntas-actas-libros-y-trazabilidad-de-decisiones/README.md) |
+| **Acta de decisión** | Registro de supuestos, alternativas, responsable y revisión. | [335](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-13-simular-crisis-continuidad-y-cierre/README.md) |
 | **Actividad calificada** | Clasificación por riesgo que determina exigencias. | [227](../curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-03-autorizacion-sanitaria-general/README.md) |
 | **Actividad clave** | Proceso sin el cual la propuesta de valor no se puede entregar. | [029](../curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-01-business-model-canvas/README.md) |
 | **Actividad de apoyo** | La que habilita a las primarias: personas, tecnología, compras, infraestructura. | [046](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-04-cadena-de-valor/README.md) |
@@ -77,6 +78,7 @@ clases adicionales vuelve a aparecer.
 | **Anticorrupción** | Conjunto de controles frente a soborno y cohecho. | [261](../curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-09-anticorrupcion-regalos-y-conflictos/README.md) |
 | **Antigüedad de saldos** | Clasificación de la deuda por tramos de vencimiento. | [108](../curriculum/part-08-contabilidad-y-estados-financieros/class-10-cuentas-por-cobrar-y-provisiones/README.md) |
 | **Apalancamiento** | Proporción de trabajo ejecutado por perfiles menos caros que el senior. | [031](../curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-03-modelo-de-servicios-profesionales/README.md) |
+| **Apetito de riesgo** | Cuánto riesgo acepta la empresa para lograr sus objetivos. | [253](../curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-01-mapa-integral-de-riesgos/README.md) |
 | **Aporte** | Bien, dinero o derecho entregado a cambio de participación. | [065](../curriculum/part-05-diseno-societario-y-gobierno-inicial/class-09-capital-aportes-valorizacion-y-vesting/README.md) |
 | **Aporte de cada parte** | Lo que cada uno pone y lo que espera obtener. | [275](../curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-09-alianzas-estrategicas-y-joint-ventures/README.md) |
 | **Aporte no dinerario** | Bien o derecho aportado en lugar de dinero. | [075](../curriculum/part-06-constitucion-formal-de-la-empresa-en-chile/class-05-capital-social-y-forma-de-enterarlo/README.md) |
@@ -100,6 +102,7 @@ clases adicionales vuelve a aparecer.
 | **Autoempleo** | Actividad cuyo ingreso se detiene cuando la persona deja de trabajar. | [002](../curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-02-emprender-autoemplearse-y-construir-una-organizacion/README.md) |
 | **Automatización** | Ejecución de una tarea sin intervención humana. | [182](../curriculum/part-13-operaciones-compras-inventario-y-calidad/class-14-mejora-continua-y-automatizacion/README.md) |
 | **Automatización de procesos** | Ejecución sin intervención humana de tareas definidas. | [206](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-10-automatizacion-de-procesos/README.md) |
+| **Autonomía financiera** | Tiempo de operación con recursos disponibles. | [282](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-02-business-continuity-plan/README.md) |
 | **Autoridad competente** | Organismo que fiscaliza cada obligación. | [238](../curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-14-matriz-regulatoria-por-actividad-economica/README.md) |
 | **Autorización sanitaria** | Permiso de la seremi de salud para actividades con riesgo sanitario. | [227](../curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-03-autorizacion-sanitaria-general/README.md) |
 | **Autoservicio** | Capacidad de los usuarios de obtener información sin intermediarios. | [205](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-09-analitica-y-bi-empresarial/README.md) |
@@ -127,6 +130,8 @@ clases adicionales vuelve a aparecer.
 | **Bloqueo de proveedor** | Dificultad de migrar por dependencia técnica. | [200](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-04-cloud-hosting-y-continuidad/README.md) |
 | **Bootstrapping** | Financiamiento con recursos propios y con la caja del negocio. | [211](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-01-bootstrapping-y-reinversion/README.md) |
 | **Brecha** | Función crítica que el fundador no domina ni tiene cubierta. | [014](../curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-14-mapa-personal-de-competencias-del-fundador/README.md) +1 |
+| **Brecha de caja** | Monto que falta para no quedar en saldo negativo. | [285](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-05-fuga-de-caja-y-plan-de-30-dias/README.md) |
+| **Brecha de financiamiento** | Monto necesario aún sin fuente comprometida. | [224](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-14-costo-de-dilucion-y-estrategia-de-financiamiento/README.md) |
 | **Buenas prácticas de manufactura** | Condiciones de higiene y proceso exigidas. | [228](../curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-04-alimentos-y-reglamento-sanitario-ds-977/README.md) |
 | **Business Model Canvas** | Representación de nueve bloques de cómo la empresa crea, entrega y captura valor. | [029](../curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-01-business-model-canvas/README.md) |
 | **Búsqueda de anterioridad** | Revisión previa de marcas registradas similares en inapi. | [073](../curriculum/part-06-constitucion-formal-de-la-empresa-en-chile/class-03-definir-razon-social-nombre-de-fantasia-y-objeto/README.md) +1 |
@@ -138,6 +143,7 @@ clases adicionales vuelve a aparecer.
 | **CAC** | Costo de adquirir un cliente, incluidos marketing y ventas. | [119](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-07-cac-ltv-y-payback/README.md) |
 | **CAC por canal** | Costo de adquisición desagregado. | [187](../curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-05-publicidad-digital-y-atribucion/README.md) |
 | **Cadena de custodia** | Registro que preserva el valor probatorio de la evidencia. | [154](../curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-14-respuesta-a-incidentes-y-evidencia/README.md) +1 |
+| **Cadena de pagos** | Dependencia entre cobros y pagos de empresas. | [281](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-01-mapa-de-amenazas-y-escenarios-de-crisis/README.md) |
 | **Cadena de valor** | Secuencia de actividades que transforman insumos en valor entregado. | [046](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-04-cadena-de-valor/README.md) |
 | **Cadencia** | Frecuencia comprometida de actualización. | [292](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-12-comunicaciones-con-trabajadores-y-clientes/README.md) |
 | **Caja mínima** | Saldo propio bajo el cual se activan medidas de contingencia. | [126](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-14-reglas-de-caja-y-reservas/README.md) |
@@ -155,12 +161,14 @@ clases adicionales vuelve a aparecer.
 | **Canal de denuncia** | Medio confidencial para reportar. | [164](../curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-10-ley-karin-prevencion-denuncia-e-investigacion/README.md) |
 | **Canal de denuncias** | Medio confidencial para reportar irregularidades. | [258](../curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-06-canal-de-denuncias-e-investigaciones/README.md) |
 | **Canal de ejercicio** | Medio publicado para que el titular ejerza sus derechos. | [149](../curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-09-derechos-de-titulares-y-gobierno-de-datos/README.md) |
+| **Canal de transmisión** | Vía por la que un cambio externo llega a la empresa. | [253](../curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-01-mapa-integral-de-riesgos/README.md) |
 | **Canal indirecto** | Venta a través de un tercero. | [195](../curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-13-referidos-partners-y-canales/README.md) |
 | **Canal saturado** | Aquel cuyo costo sube sin aumentar resultados. | [187](../curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-05-publicidad-digital-y-atribucion/README.md) |
 | **Cancelación de patente** | Aviso al municipio del cese de actividad. | [307](../curriculum/part-22-venta-sucesion-transformacion-y-cierre/class-13-cierre-de-permisos-contratos-datos-y-cuentas/README.md) |
 | **Canon de entrada y regalía** | Pago inicial y pago recurrente del franquiciado. | [039](../curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-11-franquicia-y-licenciamiento-de-formato/README.md) |
 | **Capacidad** | Volumen máximo que el sistema puede producir en un período. | [177](../curriculum/part-13-operaciones-compras-inventario-y-calidad/class-09-capacidad-y-cuellos-de-botella/README.md) |
 | **Capacidad comprometida** | Recursos ya asignados que limitan lo que se puede agregar. | [054](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-12-roadmap-estrategico-de-12-36-y-60-meses/README.md) |
+| **Capacidad de pago** | Flujo disponible para cumplir el servicio de la deuda. | [123](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-11-deuda-buena-deuda-mala-y-costo-de-capital/README.md) |
 | **Capacidad de recuperación** | Posibilidad de volver a crecer después del ajuste. | [291](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-11-plan-de-reduccion-de-costos-sin-destruir-capacidad/README.md) |
 | **Capacidad productiva** | Volumen sostenible para atender demanda externa. | [239](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-01-preparacion-exportadora/README.md) |
 | **Capital de trabajo** | Activo corriente menos pasivo corriente; la caja que la operación inmoviliza. | [007](../curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-07-activos-pasivos-patrimonio-y-capital-de-trabajo/README.md) +1 |
@@ -197,6 +205,7 @@ clases adicionales vuelve a aparecer.
 | **Checklist de cierre** | Lista de verificaciones que debe completarse cada mes. | [109](../curriculum/part-08-contabilidad-y-estados-financieros/class-11-cuentas-por-pagar-y-cierre-mensual/README.md) |
 | **Churn** | Porcentaje de clientes o ingreso que se pierde por período. | [032](../curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-04-suscripcion-y-saas/README.md) +1 |
 | **Ciberhigiene** | Conjunto de prácticas básicas que reducen la mayoría del riesgo. | [153](../curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-13-ley-marco-de-ciberseguridad-y-ciberhigiene-empresarial/README.md) |
+| **Ciclo de caja** | Días entre pagar a proveedores y cobrar a clientes. | [115](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-03-capital-de-trabajo/README.md) |
 | **Ciclo de conversión de efectivo** | Días de inventario más días de cobro menos días de pago. | [122](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-10-ciclo-de-conversion-de-efectivo/README.md) |
 | **Ciclo de vida del acceso** | Alta, modificación y baja de permisos. | [199](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-03-dominio-correo-identidad-y-accesos/README.md) |
 | **Ciclo negativo** | Situación donde se cobra antes de pagar, que financia el crecimiento. | [122](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-10-ciclo-de-conversion-de-efectivo/README.md) |
@@ -219,6 +228,7 @@ clases adicionales vuelve a aparecer.
 | **Cliff** | Período inicial durante el cual no se consolida nada. | [065](../curriculum/part-05-diseno-societario-y-gobierno-inicial/class-09-capital-aportes-valorizacion-y-vesting/README.md) |
 | **Cloud** | Infraestructura contratada como servicio. | [200](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-04-cloud-hosting-y-continuidad/README.md) |
 | **Cobertura** | Instrumento que fija el tipo de cambio futuro. | [248](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-10-fx-y-riesgo-cambiario/README.md) +1 |
+| **Cobertura cambiaria** | Contrato o práctica que reduce esa sensibilidad. | [248](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-10-fx-y-riesgo-cambiario/README.md) |
 | **Cobranza** | Gestión de recuperación de deuda vencida. | [288](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-08-cobranza-y-gestion-de-incobrables/README.md) |
 | **Cobranza documentaria** | Gestión bancaria de cobro sin garantía de pago. | [247](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-09-medios-de-pago-internacionales/README.md) |
 | **Cofinanciamiento** | Aporte propio exigido junto al subsidio. | [216](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-06-sercotec-y-programas-de-fomento/README.md) |
@@ -243,6 +253,7 @@ clases adicionales vuelve a aparecer.
 | **Comunicación de crisis interna** | Información al equipo sobre la situación y las medidas. | [292](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-12-comunicaciones-con-trabajadores-y-clientes/README.md) |
 | **Concentración** | Proporción de ingresos dependiente de un cliente, canal o producto. | [042](../curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-14-portafolio-de-lineas-de-negocio-y-concentracion-de-riesgo/README.md) |
 | **Concentración de clientes** | Porcentaje de ingresos que depende de pocos clientes. | [037](../curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-09-agencia-y-servicios-administrados/README.md) |
+| **Concentración de financiamiento** | Peso excesivo de pocas fuentes. | [213](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-03-credito-comercial-y-capital-de-trabajo/README.md) |
 | **Concesión** | Cesión otorgada en la negociación. | [190](../curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-08-propuesta-negociacion-y-cierre/README.md) |
 | **Concesión o permiso** | Autorización según el tipo de servicio de telecomunicaciones. | [233](../curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-09-telecomunicaciones-y-subtel/README.md) |
 | **Concientización** | Formación de las personas frente a ingeniería social. | [202](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-06-ciberseguridad-por-capas-para-pyme/README.md) |
@@ -268,6 +279,7 @@ clases adicionales vuelve a aparecer.
 | **Consultoría tecnológica** | Servicio de diagnóstico y modernización. | [312](../curriculum/part-23-estudios-de-lineas-de-negocio-reales-2026/class-04-consultoria-tecnologica-y-modernizacion/README.md) |
 | **Consumidor** | Persona natural que adquiere bienes o servicios como destinatario final. | [141](../curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-01-ley-del-consumidor-aplicada-al-negocio/README.md) |
 | **Consumo de caja del crecimiento** | Capital de trabajo adicional que exige cada peso de venta. | [280](../curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-14-evitar-que-el-crecimiento-destruya-la-caja/README.md) |
+| **Contagio** | Propagación de problemas de una entidad o empresa a otras. | [281](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-01-mapa-de-amenazas-y-escenarios-de-crisis/README.md) |
 | **Contenido** | Material que resuelve un problema del cliente antes de vender. | [186](../curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-04-marketing-de-contenidos/README.md) |
 | **Conteo cíclico** | Recuento parcial y periódico por categoría. | [173](../curriculum/part-13-operaciones-compras-inventario-y-calidad/class-05-inventario-conteos-y-trazabilidad/README.md) |
 | **Contingencia** | Obligación probable que aún no se ha materializado en el balance. | [010](../curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-10-formalidad-informalidad-y-costo-del-incumplimiento/README.md) +1 |
@@ -326,14 +338,14 @@ clases adicionales vuelve a aparecer.
 | **Costo hundido** | Inversión pasada irrecuperable que no debe influir en la decisión. | [056](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-14-revision-estrategica-y-kill-criteria/README.md) |
 | **Costo logístico inverso** | Costo de recibir y reponer un producto devuelto. | [033](../curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-05-comercio-electronico-d2c/README.md) |
 | **Costo por entrega** | Costo total dividido por entregas efectivas. | [320](../curriculum/part-23-estudios-de-lineas-de-negocio-reales-2026/class-12-logistica-de-ultima-milla/README.md) |
-| **Costo total** | Licencias, implementación, soporte y salida. | [197](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-01-arquitectura-tecnologica-minima-viable/README.md) |
+| **Costo total** | Licencias, implementación, soporte y salida. | [197](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-01-arquitectura-tecnologica-minima-viable/README.md) +1 |
 | **Costo total de propiedad** | Costo completo incluyendo gestión, riesgo y capacidad ociosa. | [178](../curriculum/part-13-operaciones-compras-inventario-y-calidad/class-10-make-or-buy/README.md) |
 | **Costo total del cargo** | Remuneración, cotizaciones, equipamiento y tiempo de rampa. | [271](../curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-05-hiring-plan-y-workforce-planning/README.md) |
 | **Costo variable** | Costo que varía proporcionalmente al volumen. | [116](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-04-punto-de-equilibrio/README.md) |
 | **Cotización** | Oferta con condiciones y plazo de vigencia. | [128](../curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-02-cotizacion-orden-de-compra-y-aceptacion/README.md) |
 | **Cotización adicional** | Tasa variable según siniestralidad de la empresa. | [166](../curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-12-ley-16-744-y-seguro-de-accidentes/README.md) |
 | **Cotización previsional** | Aporte obligatorio a pensiones, salud y seguro de cesantía. | [161](../curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-07-cotizaciones-previsionales-y-seguridad-social/README.md) |
-| **Covenant** | Condición que el deudor se obliga a mantener. | [213](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-03-credito-comercial-y-capital-de-trabajo/README.md) |
+| **Covenant** | Condición que el deudor se obliga a mantener. | [213](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-03-credito-comercial-y-capital-de-trabajo/README.md) +1 |
 | **Código de actividad económica** | Clasificador que identifica el giro ante el sii. | [087](../curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-03-actividades-economicas-giros-y-codigos/README.md) |
 | **Crecimiento rentable** | Aumento de ventas que no destruye caja ni margen. | [280](../curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-14-evitar-que-el-crecimiento-destruya-la-caja/README.md) |
 | **Crédito de servicio** | Compensación por incumplimiento del sla. | [133](../curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-07-sla-soporte-y-niveles-de-servicio/README.md) |
@@ -420,6 +432,7 @@ clases adicionales vuelve a aparecer.
 | **Deuda buena** | Financiamiento cuyo retorno supera su costo y calza en plazo. | [123](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-11-deuda-buena-deuda-mala-y-costo-de-capital/README.md) |
 | **Deuda de aprendizaje** | Conocimiento no adquirido por saltarse la etapa manual. | [026](../curriculum/part-02-descubrimiento-validacion-y-mercado/class-12-mvp-prototipo-y-concierge-test/README.md) |
 | **Deuda de automatización** | Fragilidad acumulada por automatizar sin estandarizar. | [182](../curriculum/part-13-operaciones-compras-inventario-y-calidad/class-14-mejora-continua-y-automatizacion/README.md) |
+| **Deuda de riesgo** | Préstamo a empresas con inversión que aún no son rentables. | [220](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-10-venture-capital-y-rondas/README.md) |
 | **Deuda mala** | Financiamiento que cubre pérdidas operacionales recurrentes. | [123](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-11-deuda-buena-deuda-mala-y-costo-de-capital/README.md) |
 | **Deuda organizacional** | Procesos y decisiones postergados que se cobran en la etapa siguiente. | [011](../curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-11-ciclo-de-vida-completo-de-una-empresa/README.md) |
 | **Devengo** | Reconocimiento del ingreso o gasto cuando ocurre el hecho económico. | [103](../curriculum/part-08-contabilidad-y-estados-financieros/class-05-devengo-versus-caja/README.md) |
@@ -431,7 +444,7 @@ clases adicionales vuelve a aparecer.
 | **Diferenciación** | Atributo que el cliente valora y que la competencia no ofrece igual. | [023](../curriculum/part-02-descubrimiento-validacion-y-mercado/class-09-propuesta-de-valor-y-diferenciacion/README.md) +1 |
 | **Diferimiento** | Ingreso cobrado que aún no se ha devengado. | [103](../curriculum/part-08-contabilidad-y-estados-financieros/class-05-devengo-versus-caja/README.md) |
 | **Difusión** | Obligación de entregar y dejar constancia de conocimiento. | [163](../curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-09-reglamento-interno-y-politicas/README.md) |
-| **Dilución** | Reducción del porcentaje de los accionistas existentes. | [220](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-10-venture-capital-y-rondas/README.md) +1 |
+| **Dilución** | Reducción del porcentaje de los accionistas existentes. | [220](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-10-venture-capital-y-rondas/README.md) +2 |
 | **Directorio** | Órgano colegiado de administración obligatorio en la sa. | [061](../curriculum/part-05-diseno-societario-y-gobierno-inicial/class-05-sociedad-anonima-cerrada-y-abierta/README.md) +1 |
 | **Discovery comercial** | Conversación que diagnostica antes de proponer. | [189](../curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-07-discovery-comercial-y-calificacion/README.md) |
 | **Diseño industrial** | Protección de la apariencia de un producto. | [151](../curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-11-patentes-disenos-y-secretos-empresariales/README.md) |
@@ -525,7 +538,8 @@ clases adicionales vuelve a aparecer.
 | **Estimación bottom-up** | Cálculo desde número de clientes posibles por ticket promedio. | [020](../curriculum/part-02-descubrimiento-validacion-y-mercado/class-06-tamano-de-mercado-tam-sam-som/README.md) |
 | **Estrategia** | Elección de dónde competir y cómo defenderse. | [325](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-03-disenar-modelo-de-negocio-y-estrategia/README.md) |
 | **Estrategia de financiamiento** | Secuencia planificada de instrumentos y montos. | [224](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-14-costo-de-dilucion-y-estrategia-de-financiamiento/README.md) |
-| **Estructura de capital** | Reparto entre fundadores y espacio para inversionistas. | [326](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-04-elegir-sociedad-y-disenar-pacto-de-fundadores/README.md) |
+| **Estrés inverso** | Búsqueda del golpe que rompe la empresa. | [124](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-12-escenarios-base-estres-y-supervivencia/README.md) |
+| **Estructura de capital** | Mezcla de deuda y patrimonio que financia la empresa. | [123](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-11-deuda-buena-deuda-mala-y-costo-de-capital/README.md) +1 |
 | **Estructura de cargos** | Roles necesarios para operar el caso. | [332](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-10-disenar-estructura-de-cargos-y-responsabilidades/README.md) |
 | **Estudio de mercado** | Análisis del país destino y su demanda. | [251](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-13-prochile-y-entrada-a-mercados/README.md) |
 | **Etapa** | Fase del ciclo con problema dominante propio: validación, tracción, escala, madurez, salida. | [011](../curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-11-ciclo-de-vida-completo-de-una-empresa/README.md) |
@@ -557,7 +571,8 @@ clases adicionales vuelve a aparecer.
 | **Exportación** | Salida legal de mercancía del territorio nacional. | [243](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-05-exportacion-de-bienes/README.md) |
 | **Exportación de servicios** | Prestación a un residente en el extranjero. | [244](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-06-exportacion-de-servicios/README.md) |
 | **Exportación de servicios de software** | Prestación a clientes en el extranjero. | [316](../curriculum/part-23-estudios-de-lineas-de-negocio-reales-2026/class-08-exportacion-de-servicios-de-software/README.md) |
-| **Exposición** | Monto en riesgo frente a esa contraparte. | [286](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-06-cliente-o-proveedor-critico-en-insolvencia/README.md) |
+| **Exposición** | Monto en riesgo frente a esa contraparte. | [286](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-06-cliente-o-proveedor-critico-en-insolvencia/README.md) +1 |
+| **Exposición cambiaria** | Monto cuyo valor en pesos depende del tipo de cambio. | [248](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-10-fx-y-riesgo-cambiario/README.md) |
 | **Exposición neta** | Diferencia entre activos y pasivos en moneda extranjera. | [248](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-10-fx-y-riesgo-cambiario/README.md) |
 | **EXW y DDP** | Extremos de mínima y máxima obligación del vendedor. | [240](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-02-incoterms-y-responsabilidades/README.md) |
 | **Ética empresarial** | Criterio de decisión que se sostiene cuando nadie está mirando. | [009](../curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-09-etica-empresarial-y-licencia-social-para-operar/README.md) |
@@ -625,13 +640,14 @@ clases adicionales vuelve a aparecer.
 | **Garantía** | Compromiso sobre características o funcionamiento. | [134](../curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-08-limitacion-de-responsabilidad-y-garantias/README.md) +1 |
 | **Garantía de desempeño** | Compromiso sobre el rendimiento del sistema. | [319](../curriculum/part-23-estudios-de-lineas-de-negocio-reales-2026/class-11-energia-solar-y-servicios-de-eficiencia/README.md) |
 | **Garantía en productos usados** | Obligaciones aplicables según el estado informado. | [322](../curriculum/part-23-estudios-de-lineas-de-negocio-reales-2026/class-14-economia-circular-reparacion-y-reventa/README.md) |
-| **Garantía estatal** | Respaldo que reduce el riesgo del banco. | [215](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-05-fogape-garantias-y-evaluacion-bancaria/README.md) |
+| **Garantía estatal** | Respaldo que reduce el riesgo del banco. | [215](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-05-fogape-garantias-y-evaluacion-bancaria/README.md) +1 |
 | **Garantía legal** | Derecho del consumidor a reparación, reposición o devolución. | [144](../curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-04-garantia-legal-y-postventa/README.md) |
 | **Garantía voluntaria** | Compromiso adicional ofrecido por el proveedor. | [144](../curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-04-garantia-legal-y-postventa/README.md) |
 | **Gasto** | Recurso consumido para operar la empresa con independencia de las ventas. | [006](../curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-06-ingresos-costos-gastos-inversion-y-utilidad/README.md) |
 | **Gasto no operacional** | Resultado ajeno al giro principal. | [105](../curriculum/part-08-contabilidad-y-estados-financieros/class-07-estado-de-resultados/README.md) |
 | **Gasto preoperativo** | Desembolso previo a la primera venta. | [113](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-01-presupuesto-de-arranque/README.md) |
 | **Gate** | Condición que debe cumplirse para pasar a la etapa siguiente. | [011](../curriculum/part-01-fundamentos-de-empresa-y-mentalidad-empresarial/class-11-ciclo-de-vida-completo-de-una-empresa/README.md) |
+| **Gatillo** | Condición medible que activa una medida. | [282](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-02-business-continuity-plan/README.md) |
 | **Gatillo de cambio** | Evento que hace insostenible seguir con la alternativa actual. | [022](../curriculum/part-02-descubrimiento-validacion-y-mercado/class-08-mapa-de-alternativas-actuales-del-cliente/README.md) |
 | **Gatillo de contratación** | Condición que habilita abrir el cargo. | [271](../curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-05-hiring-plan-y-workforce-planning/README.md) |
 | **Gestor de secretos** | Herramienta que almacena y controla el acceso a credenciales. | [203](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-07-gestion-de-secretos-y-privilegios/README.md) |
@@ -660,6 +676,7 @@ clases adicionales vuelve a aparecer.
 | **Hipótesis crítica** | Supuesto cuyo error invalida todo el negocio. | [024](../curriculum/part-02-descubrimiento-validacion-y-mercado/class-10-hipotesis-criticas-del-negocio/README.md) |
 | **Hipótesis falsable** | Enunciado que puede resultar falso con una observación concreta. | [015](../curriculum/part-02-descubrimiento-validacion-y-mercado/class-01-formulacion-del-problema-empresarial/README.md) |
 | **Hiring plan** | Plan de contrataciones asociado al crecimiento. | [271](../curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-05-hiring-plan-y-workforce-planning/README.md) |
+| **Hito** | Resultado medible con fecha. | [294](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-14-plan-de-recuperacion-y-vuelta-a-crecimiento/README.md) |
 | **Hito de activación** | Evento que indica que el cliente está usando efectivamente. | [192](../curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-10-onboarding-de-clientes/README.md) |
 | **Hito de estabilización** | Condición que indica que la crisis está contenida. | [294](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-14-plan-de-recuperacion-y-vuelta-a-crecimiento/README.md) |
 | **Homologación** | Proceso de aprobación previa de un proveedor. | [171](../curriculum/part-13-operaciones-compras-inventario-y-calidad/class-03-compras-y-homologacion-de-proveedores/README.md) |
@@ -692,6 +709,7 @@ clases adicionales vuelve a aparecer.
 | **Independencia** | Condición del miembro sin vínculo económico relevante. | [277](../curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-11-consejo-asesor-y-directorio/README.md) |
 | **Independencia del auditor** | Ausencia de relaciones que comprometan juicio, alcance o reporte. | [278](../curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-12-auditoria-externa-y-control-de-gestion/README.md) |
 | **Indicador** | Medida asociada a un objetivo. | [205](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-09-analitica-y-bi-empresarial/README.md) |
+| **Inflación** | Alza sostenida del nivel general de precios. | [115](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-03-capital-de-trabajo/README.md) |
 | **Información confidencial** | Definición del alcance protegido. | [131](../curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-05-nda-y-confidencialidad/README.md) |
 | **Información precontractual** | Datos que deben estar disponibles antes de contratar. | [142](../curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-02-reglamento-de-comercio-electronico/README.md) |
 | **Información sensible** | Datos que se liberan por etapas del proceso. | [298](../curriculum/part-22-venta-sucesion-transformacion-y-cierre/class-04-preparar-un-data-room-de-m-a/README.md) |
@@ -786,6 +804,7 @@ clases adicionales vuelve a aparecer.
 | **Límite de decisión** | Monto o materia hasta donde el rol decide sin consultar. | [269](../curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-03-delegacion-y-accountability/README.md) |
 | **Límite de ingresos** | Tope promedio de ingresos que condiciona la permanencia. | [090](../curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-06-pro-pyme-general/README.md) |
 | **Límite reconocido** | Supuesto que el caso declara como no verificado. | [336](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-14-defensa-final-ante-comite-empresarial/README.md) |
+| **Línea comprometida** | Crédito que el prestamista no puede retirar libremente. | [125](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-13-dashboard-financiero-del-fundador/README.md) |
 | **Línea de crédito** | Cupo disponible para capital de trabajo. | [213](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-03-credito-comercial-y-capital-de-trabajo/README.md) |
 | **Logística directa** | Flujo desde la empresa al cliente. | [175](../curriculum/part-13-operaciones-compras-inventario-y-calidad/class-07-logistica-directa-e-inversa/README.md) |
 | **Logística inversa** | Flujo de devoluciones, cambios y reparaciones. | [175](../curriculum/part-13-operaciones-compras-inventario-y-calidad/class-07-logistica-directa-e-inversa/README.md) |
@@ -936,12 +955,14 @@ clases adicionales vuelve a aparecer.
 | **Penalidad** | Suma pactada por incumplimiento o salida anticipada. | [135](../curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-09-terminacion-renovacion-y-penalidades/README.md) |
 | **PEP** | Persona expuesta políticamente, con debida diligencia reforzada. | [260](../curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-08-kyc-pep-beneficiario-final-y-debida-diligencia/README.md) |
 | **Perfil transaccional** | Volumen y tipo de movimientos declarados al banco. | [083](../curriculum/part-06-constitucion-formal-de-la-empresa-en-chile/class-13-cuenta-bancaria-empresarial-y-debida-diligencia-bancaria/README.md) |
+| **Período de gracia** | Lapso sin amortizar o sin pagar. | [287](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-07-renegociacion-de-deuda/README.md) |
 | **Permiso de edificación** | Autorización previa a construir. | [231](../curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-07-construccion-lguc-y-oguc/README.md) |
 | **Permiso legal** | Ausencia autorizada por ley para situaciones específicas. | [162](../curriculum/part-12-personas-relaciones-laborales-y-seguridad-y-salud/class-08-vacaciones-permisos-y-licencias/README.md) |
 | **Perseverar** | Seguir con la hipótesis actual porque la evidencia la respalda. | [028](../curriculum/part-02-descubrimiento-validacion-y-mercado/class-14-decidir-perseverar-pivotar-o-abandonar/README.md) |
 | **Persona jurídica** | Entidad distinta de los socios, con patrimonio propio. | [057](../curriculum/part-05-diseno-societario-y-gobierno-inicial/class-01-persona-natural-versus-persona-juridica/README.md) |
 | **Persona natural** | El titular responde con todo su patrimonio personal. | [057](../curriculum/part-05-diseno-societario-y-gobierno-inicial/class-01-persona-natural-versus-persona-juridica/README.md) |
 | **PESTEL** | Análisis de entorno político, económico, social, tecnológico, ecológico y legal. | [044](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-02-analisis-pestel/README.md) |
+| **Pérdida esperada** | Promedio ponderado por probabilidad, no el peor caso. | [286](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-06-cliente-o-proveedor-critico-en-insolvencia/README.md) |
 | **Picking** | Selección de productos para preparar un pedido. | [174](../curriculum/part-13-operaciones-compras-inventario-y-calidad/class-06-bodega-picking-y-despacho/README.md) |
 | **Pipeline** | Conjunto de oportunidades abiertas con etapa y monto. | [191](../curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-09-crm-y-pipeline/README.md) |
 | **Pivotar** | Cambiar un elemento del modelo conservando el aprendizaje. | [028](../curriculum/part-02-descubrimiento-validacion-y-mercado/class-14-decidir-perseverar-pivotar-o-abandonar/README.md) |
@@ -1029,7 +1050,9 @@ clases adicionales vuelve a aparecer.
 | **Provisión** | Gasto devengado que aún no se ha pagado. | [103](../curriculum/part-08-contabilidad-y-estados-financieros/class-05-devengo-versus-caja/README.md) |
 | **Provisión de impuestos** | Reserva de caja para obligaciones tributarias. | [328](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-06-disenar-inicio-sii-regimen-y-calendario-tributario/README.md) |
 | **Provisión de incobrables** | Estimación de la parte que no se cobrará. | [108](../curriculum/part-08-contabilidad-y-estados-financieros/class-10-cuentas-por-cobrar-y-provisiones/README.md) |
+| **Proyección de tesorería** | Estimación fechada de cobros, pagos y saldo. | [285](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-05-fuga-de-caja-y-plan-de-30-dias/README.md) |
 | **Prueba** | Evidencia que hace creíble la promesa. | [023](../curriculum/part-02-descubrimiento-validacion-y-mercado/class-09-propuesta-de-valor-y-diferenciacion/README.md) |
+| **Prueba de estrés** | Cálculo de resultados bajo supuestos adversos declarados. | [124](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-12-escenarios-base-estres-y-supervivencia/README.md) |
 | **Prueba de posicionamiento** | Evidencia que hace creíble la afirmación. | [051](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-09-posicionamiento-estrategico/README.md) |
 | **Prueba de recuperación** | Ejercicio de restauración completo. | [283](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-03-disaster-recovery-para-tecnologia/README.md) |
 | **Prueba de restauración** | Ejercicio que verifica que el respaldo funciona. | [201](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-05-backups-y-recuperacion/README.md) |
@@ -1053,6 +1076,7 @@ clases adicionales vuelve a aparecer.
 
 | Concepto | Definición operacional | Clase |
 |---|---|---|
+| **Quema neta** | Egresos menos ingresos en efectivo por período. | [126](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-14-reglas-de-caja-y-reservas/README.md) |
 | **Quita** | Reducción del monto adeudado. | [287](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-07-renegociacion-de-deuda/README.md) |
 | **Quórum** | Mayoría exigida para adoptar cada tipo de acuerdo. | [064](../curriculum/part-05-diseno-societario-y-gobierno-inicial/class-08-socios-accionistas-porcentajes-y-control/README.md) |
 
@@ -1073,11 +1097,14 @@ clases adicionales vuelve a aparecer.
 | **Reconstrucción de capacidad** | Recuperación de recursos recortados durante la crisis. | [294](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-14-plan-de-recuperacion-y-vuelta-a-crecimiento/README.md) |
 | **Rectificación** | Corrección de errores materiales. | [081](../curriculum/part-06-constitucion-formal-de-la-empresa-en-chile/class-11-modificaciones-saneamientos-y-rectificaciones/README.md) |
 | **Recuperación de IVA** | Devolución del impuesto soportado en insumos. | [246](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-08-factura-de-exportacion-y-tratamiento-tributario/README.md) |
+| **Recuperación financiera** | Restablecimiento verificable de liquidez y capacidad de pago. | [294](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-14-plan-de-recuperacion-y-vuelta-a-crecimiento/README.md) |
 | **Recurso clave** | Activo indispensable: equipo, licencia, dato, permiso o instalación. | [029](../curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-01-business-model-canvas/README.md) |
 | **Red** | Acceso a inversionistas, clientes y talento. | [218](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-08-start-up-chile-y-ecosistema-emprendedor/README.md) |
 | **Reducción de costos** | Disminución de gasto con criterio de preservación de capacidad. | [291](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-11-plan-de-reduccion-de-costos-sin-destruir-capacidad/README.md) |
 | **Redundancia** | Existencia de más de una persona capaz de ejecutar y autorizar. | [296](../curriculum/part-22-venta-sucesion-transformacion-y-cierre/class-02-dependencia-del-fundador-y-key-person-risk/README.md) |
+| **Reestructuración** | Cambio de condiciones de la deuda para hacerla pagable. | [287](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-07-renegociacion-de-deuda/README.md) |
 | **Referido** | Cliente que llega recomendado por otro. | [195](../curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-13-referidos-partners-y-canales/README.md) |
+| **Refinanciamiento** | Reemplazar deuda que vence por deuda nueva. | [213](../curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-03-credito-comercial-y-capital-de-trabajo/README.md) |
 | **Regalo y hospitalidad** | Atención cuyo valor puede constituir influencia indebida. | [261](../curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-09-anticorrupcion-regalos-y-conflictos/README.md) |
 | **Región** | Ubicación geográfica de los datos. | [200](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-04-cloud-hosting-y-continuidad/README.md) |
 | **Registro de aprendizaje** | Bitácora de lo confirmado y lo refutado. | [324](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-02-validar-problema-cliente-y-disposicion-a-pagar/README.md) |
@@ -1116,6 +1143,7 @@ clases adicionales vuelve a aparecer.
 | **Reprogramación** | Extensión de plazos con nuevo calendario. | [287](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-07-renegociacion-de-deuda/README.md) |
 | **Requisito de ingreso** | Condiciones de ingresos, capital y tipo de socios para acceder. | [089](../curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-05-seleccion-de-regimen-tributario/README.md) |
 | **Requisito de propietarios** | Exige que los dueños sean contribuyentes de impuestos finales. | [091](../curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-07-pro-pyme-transparente/README.md) |
+| **Reserva de liquidez** | Recursos disponibles para absorber un golpe. | [126](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-14-reglas-de-caja-y-reservas/README.md) |
 | **Reserva reconstituida** | Restablecimiento del colchón de caja. | [294](../curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-14-plan-de-recuperacion-y-vuelta-a-crecimiento/README.md) |
 | **Resiliencia** | Capacidad de sostener la operación bajo estrés. | [335](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-13-simular-crisis-continuidad-y-cierre/README.md) |
 | **Resolución sanitaria** | Autorización específica para un establecimiento de alimentos. | [229](../curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-05-resolucion-sanitaria-para-locales-de-alimentos/README.md) +1 |
@@ -1132,6 +1160,7 @@ clases adicionales vuelve a aparecer.
 | **Responsable del tratamiento** | Quien decide fines y medios. | [147](../curriculum/part-11-consumidor-e-commerce-privacidad-ip-y-seguridad-digital/class-07-preparacion-para-ley-21-719-desde-1-dic-2026/README.md) |
 | **Respuesta de crisis** | Acciones para contener daño, preservar evidencia y comunicar hechos confirmados. | [254](../curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-02-controles-preventivos-detectivos-y-correctivos/README.md) |
 | **Restitución** | Porción del crédito que el socio debe devolver. | [092](../curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-08-regimen-general-semi-integrado-y-otros-regimenes/README.md) |
+| **Restricción crediticia** | Menor oferta o mayores exigencias de crédito. | [055](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-13-escenarios-y-senales-tempranas/README.md) |
 | **Resultado esperado** | Métrica con la que el cliente juzga si el progreso ocurrió. | [019](../curriculum/part-02-descubrimiento-validacion-y-mercado/class-05-jobs-to-be-done-y-resultados-esperados/README.md) |
 | **Resultado operacional** | Antes de gastos financieros e impuestos. | [105](../curriculum/part-08-contabilidad-y-estados-financieros/class-07-estado-de-resultados/README.md) |
 | **Retainer** | Cuota mensual por disponibilidad y trabajo acordado. | [037](../curriculum/part-03-modelos-de-negocio-y-lineas-de-ingreso/class-09-agencia-y-servicios-administrados/README.md) |
@@ -1159,8 +1188,11 @@ clases adicionales vuelve a aparecer.
 | **Riesgo de producto** | Posibilidad de que el mecanismo central no cumpla lo prometido bajo estrés. | [253](../curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-01-mapa-integral-de-riesgos/README.md) |
 | **Riesgo de proveedor** | Exposición derivada de depender de un tercero tecnológico. | [209](../curriculum/part-15-tecnologia-datos-ia-y-operacion-digital/class-13-riesgo-de-proveedores-tecnologicos-y-saas/README.md) |
 | **Riesgo de viabilidad** | Que el modelo no genere margen suficiente. | [024](../curriculum/part-02-descubrimiento-validacion-y-mercado/class-10-hipotesis-criticas-del-negocio/README.md) |
+| **Riesgo extremo de crecimiento** | Cuán malo puede ser el crecimiento en un escenario adverso. | [055](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-13-escenarios-y-senales-tempranas/README.md) |
+| **Riesgo país** | Conjunto de riesgos de operar en un país. | [044](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-02-analisis-pestel/README.md) |
 | **Riesgo priorizado** | Exposición ordenada por impacto y probabilidad. | [330](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-08-disenar-contratos-y-mapa-de-compliance/README.md) |
 | **Riesgo residual** | Exposición que queda después de los controles. | [253](../curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-01-mapa-integral-de-riesgos/README.md) |
+| **Riesgo soberano** | Riesgo de que el estado no pague su deuda. | [044](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-02-analisis-pestel/README.md) |
 | **Ritmo de gestión** | Frecuencia definida de revisión de resultados y decisiones. | [070](../curriculum/part-05-diseno-societario-y-gobierno-inicial/class-14-gobierno-minimo-viable-desde-el-dia-uno/README.md) |
 | **Rivalidad** | Intensidad de la competencia entre los actores existentes. | [045](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-03-cinco-fuerzas-y-estructura-competitiva/README.md) |
 | **Roadmap estratégico** | Secuencia de apuestas con hitos y dependencias. | [054](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-12-roadmap-estrategico-de-12-36-y-60-meses/README.md) |
@@ -1210,6 +1242,7 @@ clases adicionales vuelve a aparecer.
 | **Seguro empresarial** | Transferencia del riesgo a una aseguradora. | [265](../curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-13-seguros-empresariales-y-transferencia-de-riesgo/README.md) |
 | **SEIA** | Sistema de evaluación de impacto ambiental. | [237](../curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-13-medio-ambiente-sea-sma-y-permisos-sectoriales/README.md) |
 | **Sello de calidad** | Distintivo voluntario asociado a estándares. | [234](../curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-10-turismo-y-registros-sectoriales/README.md) |
+| **Sensibilidad** | Cambio del resultado al mover un supuesto. | [329](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-07-construir-presupuesto-pricing-y-flujo-de-caja/README.md) |
 | **Señal** | Indicador observable de que el factor se está materializando. | [044](../curriculum/part-04-estrategia-y-ventaja-competitiva/class-02-analisis-pestel/README.md) |
 | **Señal de ajuste** | Atributo observable que predice éxito con el cliente. | [183](../curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-01-icp-y-segmentacion-comercial/README.md) |
 | **Señal de riesgo** | Comportamiento que anticipa la salida del cliente. | [193](../curriculum/part-14-ventas-marketing-y-experiencia-de-cliente/class-11-customer-success-y-expansion/README.md) |
@@ -1234,7 +1267,7 @@ clases adicionales vuelve a aparecer.
 | **SICEX** | Sistema integrado de comercio exterior. | [245](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-07-aduanas-dus-duss-y-sicex/README.md) |
 | **Simulación comparada** | Cálculo del resultado bajo cada régimen para el mismo escenario. | [089](../curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-05-seleccion-de-regimen-tributario/README.md) |
 | **Simulación de constitución** | Ejecución completa del flujo sin efecto jurídico real. | [327](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-05-simular-constitucion-y-carpeta-legal/README.md) |
-| **Simulación de crisis** | Ejercicio de respuesta ante un escenario adverso. | [335](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-13-simular-crisis-continuidad-y-cierre/README.md) |
+| **Simulación de crisis** | Ejercicio de respuesta ante un escenario adverso. | [335](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-13-simular-crisis-continuidad-y-cierre/README.md) +1 |
 | **Sinergia** | Valor adicional que se genera al integrar. | [276](../curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-10-adquisicion-de-competidores-o-capacidades/README.md) |
 | **SIPOC** | Mapa de proveedor, entrada, proceso, salida y cliente. | [169](../curriculum/part-13-operaciones-compras-inventario-y-calidad/class-01-diseno-de-procesos-end-to-end/README.md) |
 | **Sistema Armonizado** | Clasificación internacional de mercancías. | [241](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-03-clasificacion-arancelaria/README.md) |
@@ -1324,7 +1357,7 @@ clases adicionales vuelve a aparecer.
 | Concepto | Definición operacional | Clase |
 |---|---|---|
 | **UAF** | Unidad de análisis financiero. | [259](../curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-07-uaf-ley-19-913-y-sujetos-obligados/README.md) |
-| **Umbral** | Valor que gatilla una acción. | [125](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-13-dashboard-financiero-del-fundador/README.md) |
+| **Umbral** | Valor que gatilla una acción. | [125](../curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-13-dashboard-financiero-del-fundador/README.md) +1 |
 | **Umbral de intervención** | Monto o riesgo desde el cual se requiere abogado. | [140](../curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-14-cuando-debe-intervenir-un-abogado/README.md) |
 | **Umbral de validación** | Criterio fijado antes de recolectar evidencia. | [324](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-02-validar-problema-cliente-y-disposicion-a-pagar/README.md) |
 | **Unidad piloto** | Operación propia que valida el modelo. | [274](../curriculum/part-20-escalamiento-organizacion-y-gobierno-avanzado/class-08-franquiciar-un-negocio/README.md) |
@@ -1362,6 +1395,7 @@ clases adicionales vuelve a aparecer.
 | **Verificación en terreno** | Visita o revisión del sii para confirmar la actividad. | [088](../curriculum/part-07-sii-y-ciclo-tributario-de-principio-a-fin/class-04-acreditacion-de-domicilio-ante-sii/README.md) |
 | **Versión vigente** | Documento firmado con sus anexos y modificaciones. | [139](../curriculum/part-10-contratos-y-arquitectura-legal-operativa/class-13-gestion-y-repositorio-de-contratos/README.md) +1 |
 | **Vesting** | Adquisición gradual de la participación según permanencia o hitos. | [065](../curriculum/part-05-diseno-societario-y-gobierno-inicial/class-09-capital-aportes-valorizacion-y-vesting/README.md) |
+| **Viabilidad bajo estrés** | Capacidad de seguir operando en el escenario adverso. | [329](../curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-07-construir-presupuesto-pricing-y-flujo-de-caja/README.md) |
 | **Vida útil** | Período durante el cual se espera usar el activo. | [111](../curriculum/part-08-contabilidad-y-estados-financieros/class-13-activos-fijos-depreciacion-e-intangibles/README.md) |
 | **Vigencia** | Plazo de la autorización y condiciones de renovación. | [227](../curriculum/part-17-permisos-patentes-y-regulacion-sectorial/class-03-autorizacion-sanitaria-general/README.md) |
 | **Visación** | Autorización de un servicio previa al despacho. | [245](../curriculum/part-18-comercio-exterior-e-internacionalizacion/class-07-aduanas-dus-duss-y-sicex/README.md) |

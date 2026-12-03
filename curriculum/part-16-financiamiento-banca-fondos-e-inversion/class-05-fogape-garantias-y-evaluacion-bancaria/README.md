@@ -70,6 +70,50 @@ El error: una empresa solicita un crédito con garantía estatal convencida de q
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: evaluación bancaria cuando el crédito se contrae
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#1-el-camino-de-transmisión) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** En períodos de cautela se piden más antecedentes y garantías y se aprueban montos menores.
+- **Por qué ocurre:** El prestamista anticipa más incumplimientos y cuida su propio capital.
+- **Cómo afecta a la empresa:** Una solicitud puede demorar o rechazarse; una garantía estatal cubre parte del riesgo del prestamista y no elimina la deuda.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Cobertura de deuda | `DSCR = F / S` | incluye la cuota solicitada |
+| Endeudamiento | `D / (D + P)` | valores contables |
+
+**Ejemplo con cifras ficticias:** Flujo disponible de $3.000.000 y servicio total de $2.500.000 dan 1,20; con flujo 20 % menor baja a 0,96.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Preparar carpeta con escenarios | Toma tiempo |
+| Pedir menos o por tramos | Puede no alcanzar |
+| Usar garantía si se califica | Requisitos y comisión |
+
+- **Información que falta para decidir:** Política vigente de la entidad y requisitos actuales de cada programa, con fecha.
+- **Cómo documentar la decisión:** Carpeta con estados, flujo, escenarios, destino de fondos y respuesta recibida.
+- **Cómo evaluar el resultado:** Registrar motivos de rechazo y corregirlos antes de volver a postular.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Pide solo para algo que genere el pago. |
+| **Intermedio** | Presenta la cobertura en escenario base y de estrés. |
+| **Profesional** | Negocia covenants y plazos con proyecciones auditables. |
+
+**Actividad:** Calcula la cobertura con la nueva cuota y con ventas 20 % menores antes de pedir.
+
+**Caso sintético:** [caso 1 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-1-alza-del-costo-del-crédito).
+Usa el caso para preparar la conversación con la entidad.
+
+**Plantilla:** [Escenarios de financiamiento](../../../templates/34_escenarios_financiamiento.csv)
+
+- **Covenant:** condición del crédito cuyo incumplimiento puede acelerar la deuda.
+- **Garantía estatal:** respaldo parcial al prestamista, no un subsidio a la deuda.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -161,6 +205,20 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Establece qué servicios financieros tecnológicos requieren inscripción o autorización ante la CMF, con qué requisitos de capital, gobierno corporativo y gestión de riesgos.
 - *Cómo leerla:* Califica primero tu servicio contra la lista de actividades reguladas; el nombre comercial no decide. Si califica, los requisitos de capital y gobierno son la variable que define si el modelo es viable, antes que el producto.
 - *Uso en esta clase:* aporta el marco de «Registro de Prestadores de Servicios Financieros · Ley 21.521» para evaluar si corresponde acceder a garantías estatales y qué exige el proceso.
+
+**CORFO — Financiamiento MiPymes**  
+<https://www.corfo.gob.cl/sites/cpp/financiamiento-mipymes/> · verificado 2026-12-03
+
+- *Qué contiene:* Presenta el crédito Corfo MiPyme a través de intermediarios no bancarios y las coberturas de garantía.
+- *Cómo leerla:* Programas, requisitos y montos cambian: confirma la vigencia con el intermediario y anota la fecha de consulta.
+- *Uso en esta clase:* aporta el marco de «Financiamiento MiPymes» para evaluar si corresponde acceder a garantías estatales y qué exige el proceso.
+
+**Comisión para el Mercado Financiero — Agenda de publicación de la tasa máxima convencional**  
+<https://www.cmfchile.cl/portal/estadisticas/626/w4-propertyvalue-46544.html> · verificado 2026-12-03
+
+- *Qué contiene:* Calendario de publicación en el Diario Oficial de la tasa máxima convencional; la página no muestra los valores.
+- *Cómo leerla:* Usa el calendario para saber cuándo cambia y lee el valor vigente en la publicación oficial.
+- *Uso en esta clase:* aporta el marco de «Agenda de publicación de la tasa máxima convencional» para evaluar si corresponde acceder a garantías estatales y qué exige el proceso.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·

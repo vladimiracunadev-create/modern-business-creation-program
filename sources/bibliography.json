@@ -45,7 +45,19 @@
       "used_in": [
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-02-investigacion-secundaria-con-fuentes-confiables",
         "curriculum/part-02-descubrimiento-validacion-y-mercado/class-06-tamano-de-mercado-tam-sam-som",
-        "curriculum/part-04-estrategia-y-ventaja-competitiva/class-02-analisis-pestel"
+        "curriculum/part-04-estrategia-y-ventaja-competitiva/class-02-analisis-pestel",
+        "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-03-capital-de-trabajo",
+        "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-11-deuda-buena-deuda-mala-y-costo-de-capital",
+        "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-13-dashboard-financiero-del-fundador",
+        "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-14-reglas-de-caja-y-reservas",
+        "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-03-credito-comercial-y-capital-de-trabajo",
+        "curriculum/part-18-comercio-exterior-e-internacionalizacion/class-10-fx-y-riesgo-cambiario",
+        "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-02-business-continuity-plan",
+        "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-05-fuga-de-caja-y-plan-de-30-dias",
+        "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-06-cliente-o-proveedor-critico-en-insolvencia",
+        "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-14-plan-de-recuperacion-y-vuelta-a-crecimiento",
+        "curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-07-construir-presupuesto-pricing-y-flujo-de-caja",
+        "curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-13-simular-crisis-continuidad-y-cierre"
       ],
       "status": "verificada",
       "que_contiene": "Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.",
@@ -3696,6 +3708,162 @@
       "como_leerla": "Úsalo como marco conceptual para entender el porqué de la práctica, nunca como prueba de lo que exige la ley chilena; para eso están las fuentes oficiales de la clase.",
       "nota": "Existencia, título, autoría y edición comprobados en Open Library el 2026-11-25. El programa no cita páginas ni capítulos: es lectura de apoyo conceptual.",
       "last_checked": "2026-11-25"
+    },
+    {
+      "id": "hacienda-deuda-publica",
+      "manifest_id": "HACIENDA_DEUDA",
+      "type": "reference",
+      "authors": [
+        "Ministerio de Hacienda"
+      ],
+      "title": "Oficina de la Deuda Pública",
+      "locator": "https://www.hacienda.cl/areas-de-trabajo/finanzas-internacionales/oficina-de-la-deuda-publica",
+      "authority": "Ministerio de Hacienda",
+      "accessed": "2026-12-03",
+      "used_in": [
+        "curriculum/part-04-estrategia-y-ventaja-competitiva/class-02-analisis-pestel"
+      ],
+      "status": "verificada",
+      "que_contiene": "Describe la estrategia de deuda del Estado y publica cifras de deuda pública y clasificaciones soberanas.",
+      "como_leerla": "Anota la fecha de cada cifra; la clasificación soberana no es la tasa de tu crédito.",
+      "nota": "Riesgo macrofinanciero.",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "cmf-agenda-tmc",
+      "manifest_id": "CMF_TMC",
+      "type": "reference",
+      "authors": [
+        "Comisión para el Mercado Financiero"
+      ],
+      "title": "Agenda de publicación de la tasa máxima convencional",
+      "locator": "https://www.cmfchile.cl/portal/estadisticas/626/w4-propertyvalue-46544.html",
+      "authority": "Comisión para el Mercado Financiero",
+      "accessed": "2026-12-03",
+      "used_in": [
+        "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-11-deuda-buena-deuda-mala-y-costo-de-capital",
+        "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-05-fogape-garantias-y-evaluacion-bancaria",
+        "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-07-renegociacion-de-deuda"
+      ],
+      "status": "verificada",
+      "que_contiene": "Calendario de publicación en el Diario Oficial de la tasa máxima convencional; la página no muestra los valores.",
+      "como_leerla": "Usa el calendario para saber cuándo cambia y lee el valor vigente en la publicación oficial.",
+      "nota": "Riesgo macrofinanciero.",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "fmi-gfsr",
+      "manifest_id": "IMF_GFSR",
+      "type": "reference",
+      "authors": [
+        "Fondo Monetario Internacional"
+      ],
+      "title": "Global Financial Stability Report",
+      "locator": "https://www.imf.org/en/publications/gfsr",
+      "authority": "Fondo Monetario Internacional",
+      "accessed": "2026-12-03",
+      "used_in": [
+        "curriculum/part-04-estrategia-y-ventaja-competitiva/class-13-escenarios-y-senales-tempranas",
+        "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-10-venture-capital-y-rondas",
+        "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-14-costo-de-dilucion-y-estrategia-de-financiamiento",
+        "curriculum/part-19-compliance-riesgos-y-responsabilidad-empresarial/class-01-mapa-integral-de-riesgos",
+        "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-01-mapa-de-amenazas-y-escenarios-de-crisis",
+        "curriculum/part-24-capstone-construir-una-empresa-de-comienzo-a-fin/class-13-simular-crisis-continuidad-y-cierre"
+      ],
+      "status": "verificada",
+      "que_contiene": "Informe periódico sobre riesgos del sistema financiero mundial y sobre las condiciones de financiamiento de las economías.",
+      "como_leerla": "Lee el resumen de la edición más reciente y distingue un riesgo descrito de un pronóstico antes de usarlo en una decisión.",
+      "nota": "Riesgo macrofinanciero.",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "fmi-growth-at-risk",
+      "manifest_id": "IMF_GAR",
+      "type": "reference",
+      "authors": [
+        "Fondo Monetario Internacional"
+      ],
+      "title": "Global Financial Stability Report, octubre 2017: Is Growth at Risk?",
+      "locator": "https://www.imf.org/en/publications/gfsr/issues/2019/10/11/global-financial-stability-report-october-2017-is-growth-at-risk-45056",
+      "authority": "Fondo Monetario Internacional",
+      "accessed": "2026-12-03",
+      "used_in": [
+        "curriculum/part-04-estrategia-y-ventaja-competitiva/class-13-escenarios-y-senales-tempranas",
+        "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-12-escenarios-base-estres-y-supervivencia"
+      ],
+      "status": "verificada",
+      "que_contiene": "Relaciona las condiciones financieras con la distribución del crecimiento futuro del producto, incluidos sus resultados adversos.",
+      "como_leerla": "Quédate con la idea de mirar escenarios adversos y no solo el promedio; su alcance es de países y no de una empresa en particular.",
+      "nota": "Riesgo macrofinanciero.",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "adrian-vulnerable-growth",
+      "manifest_id": "ADRIAN_GAR",
+      "type": "paper",
+      "authors": [
+        "Tobias Adrian",
+        "Nina Boyarchenko",
+        "Domenico Giannone"
+      ],
+      "title": "Vulnerable Growth",
+      "locator": "https://doi.org/10.1257/aer.20161923",
+      "authority": "American Economic Review",
+      "accessed": "2026-12-03",
+      "used_in": [
+        "curriculum/part-04-estrategia-y-ventaja-competitiva/class-02-analisis-pestel",
+        "curriculum/part-04-estrategia-y-ventaja-competitiva/class-13-escenarios-y-senales-tempranas"
+      ],
+      "status": "verificada",
+      "que_contiene": "Artículo de 2019 sobre la relación entre condiciones financieras y riesgo a la baja del crecimiento.",
+      "como_leerla": "Lectura técnica opcional; este programa usa solo su idea de riesgo a la baja y no replica sus modelos.",
+      "nota": "Riesgo macrofinanciero.",
+      "last_checked": "2026-12-03",
+      "doi": "10.1257/aer.20161923"
+    },
+    {
+      "id": "tesis-fragilidad-spread",
+      "manifest_id": "TESIS_FRAGILIDAD",
+      "type": "reference",
+      "authors": [
+        "mauriciovalenzuela742"
+      ],
+      "title": "Fragilidad bancaria, riesgo de cola del crecimiento y spread soberano en economías emergentes (repositorio de tesis)",
+      "locator": "https://github.com/mauriciovalenzuela742/Financial-fragility-tail-risk-and-sovereign-spread-in-emerging-economies",
+      "authority": "Repositorio académico en GitHub",
+      "accessed": "2026-12-03",
+      "used_in": [
+        "curriculum/part-04-estrategia-y-ventaja-competitiva/class-13-escenarios-y-senales-tempranas",
+        "curriculum/part-09-finanzas-caja-precios-y-economia-unitaria/class-12-escenarios-base-estres-y-supervivencia",
+        "curriculum/part-21-crisis-continuidad-insolvencia-y-recuperacion/class-01-mapa-de-amenazas-y-escenarios-de-crisis"
+      ],
+      "status": "verificada",
+      "que_contiene": "README de una tesis de magíster con datos de 13 economías emergentes; reporta asociaciones entre fragilidad bancaria, riesgo de cola y spread.",
+      "como_leerla": "Es investigación sobre países y no causal; lee sus limitaciones antes de citar una cifra.",
+      "nota": "Riesgo macrofinanciero.",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "corfo-financiamiento-mipymes",
+      "manifest_id": "CORFO_MIPYME",
+      "type": "reference",
+      "authors": [
+        "CORFO"
+      ],
+      "title": "Financiamiento MiPymes",
+      "locator": "https://www.corfo.gob.cl/sites/cpp/financiamiento-mipymes/",
+      "authority": "CORFO",
+      "accessed": "2026-12-03",
+      "used_in": [
+        "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-03-credito-comercial-y-capital-de-trabajo",
+        "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-05-fogape-garantias-y-evaluacion-bancaria",
+        "curriculum/part-16-financiamiento-banca-fondos-e-inversion/class-14-costo-de-dilucion-y-estrategia-de-financiamiento"
+      ],
+      "status": "verificada",
+      "que_contiene": "Presenta el crédito Corfo MiPyme a través de intermediarios no bancarios y las coberturas de garantía.",
+      "como_leerla": "Programas, requisitos y montos cambian: confirma la vigencia con el intermediario y anota la fecha de consulta.",
+      "nota": "Riesgo macrofinanciero.",
+      "last_checked": "2026-12-03"
     }
   ]
 }

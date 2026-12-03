@@ -144,7 +144,7 @@ flowchart TB
 
 ## 🔗 Cómo se conecta
 
-Integra las 22 partes anteriores sobre los casos de la parte 23 mediante un único Expediente de viabilidad. Es el punto donde mercado, cliente, costos, modelo, aliados y proyección se evalúan juntos y donde una evidencia nueva debe propagarse a todas las secciones afectadas.
+Integra las 22 partes anteriores sobre los casos de la parte 23 mediante un único Expediente de viabilidad. Es el punto donde mercado, cliente, costos, modelo, aliados y proyección se evalúan juntos y donde una evidencia nueva debe propagarse a todas las secciones afectadas. El proyecto integrador debe resistir los escenarios de la [guía de riesgo macrofinanciero](../../docs/23_RIESGO_MACROFINANCIERO.md).
 
 ## 📖 Pauta bibliográfica
 

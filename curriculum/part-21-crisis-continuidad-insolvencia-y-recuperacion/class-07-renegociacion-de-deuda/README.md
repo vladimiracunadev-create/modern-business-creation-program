@@ -105,6 +105,51 @@ dependa de circulares, resoluciones o decretos aún no verificados queda marcado
 
 *Distingue lo que la ley exige de lo que conviene hacer. Las normas se leyeron en la Biblioteca del Congreso Nacional; verifica la versión vigente y consulta a un abogado antes de aplicarlas a un caso real.*
 
+## 🌐 Entorno macrofinanciero: reestructuración de deuda antes del atraso
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#6-decisiones-de-dirección) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** La deuda que se podía pagar deja de caber cuando suben las tasas o caen los ingresos.
+- **Por qué ocurre:** El flujo cambió y el calendario de pagos no.
+- **Cómo afecta a la empresa:** El atraso agrega intereses, cobranza y registros negativos, y daña a proveedores.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Cuota reprogramada | `fórmula de cuota con saldo, tasa y plazo nuevos` | condiciones propuestas |
+| Cobertura posterior | `DSCR = F / S nuevo` | debe superar 1 con margen |
+
+**Ejemplo con cifras ficticias:** Pasar $60.000.000 al 1,6 % mensual de 36 a 48 meses baja la cuota desde $2.205.433 y sube los intereses totales; calcúlalo con la herramienta.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Más plazo | Más costo total |
+| Período de gracia | Cuotas posteriores mayores |
+| Quita | Condiciones y efectos que exigen asesoría |
+| Reorganización según la Ley 20.720 | Procedimiento formal con efectos legales |
+
+- **Información que falta para decidir:** Posición de cada acreedor, garantías y efectos tributarios y legales.
+- **Cómo documentar la decisión:** Propuesta con estados, flujo, escenarios y acuerdos firmados.
+- **Cómo evaluar el resultado:** Verificar el cumplimiento mensual y activar la siguiente alternativa si la cobertura no se recupera.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Conversa antes de atrasarte. |
+| **Intermedio** | Lleva flujo y una propuesta concreta. |
+| **Profesional** | Coordina varios acreedores con asesoría y trato documentado. |
+
+**Actividad:** Calcula la cuota con un plazo mayor y compara los intereses totales.
+
+**Caso sintético:** [caso 1 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-1-alza-del-costo-del-crédito).
+Parte de la cuota estresada del caso.
+
+**Plantilla:** [Escenarios de financiamiento](../../../templates/34_escenarios_financiamiento.csv)
+
+- **Reestructuración:** cambio de condiciones de la deuda para hacerla pagable.
+- **Período de gracia:** lapso sin amortizar o sin pagar.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -217,6 +262,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Sustituye el artículo 2 de la Ley 19.983: el saldo de la factura se paga en treinta días corridos desde su recepción y un plazo mayor exige acuerdo escrito inscrito en el registro del Ministerio de Economía.
 - *Cómo leerla:* Úsala para conocer qué plazo se puede prometer a un proveedor y qué debe constar por escrito al renegociar pagos.
 - *Uso en esta clase:* aporta el marco de «Ley 21.131 — Establece pago a treinta días» para preparar y ejecutar la renegociación con propuesta fundada.
+
+**Comisión para el Mercado Financiero — Agenda de publicación de la tasa máxima convencional**  
+<https://www.cmfchile.cl/portal/estadisticas/626/w4-propertyvalue-46544.html> · verificado 2026-12-03
+
+- *Qué contiene:* Calendario de publicación en el Diario Oficial de la tasa máxima convencional; la página no muestra los valores.
+- *Cómo leerla:* Usa el calendario para saber cuándo cambia y lee el valor vigente en la publicación oficial.
+- *Uso en esta clase:* aporta el marco de «Agenda de publicación de la tasa máxima convencional» para preparar y ejecutar la renegociación con propuesta fundada.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·

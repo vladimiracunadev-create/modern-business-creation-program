@@ -72,6 +72,50 @@ Una empresa exporta por 100.000 dólares al año y paga 60.000 dólares en insum
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: simulación de riesgo cambiario
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#3-fórmulas) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** El tipo de cambio se mueve entre el pedido, el pago y el cobro.
+- **Por qué ocurre:** Responde a la economía local y externa, a las tasas y a la percepción de riesgo.
+- **Cómo afecta a la empresa:** El margen de un importador puede reducirse o desaparecer aunque venda la misma cantidad.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Margen | `venta − USD·tc − otros` | por operación |
+| Tipo de cambio de equilibrio | `tc* = (venta − otros) / USD` | margen cero |
+
+**Ejemplo con cifras ficticias:** US$100.000, venta $125.000.000 y otros $15.000.000: el margen es $20.000.000 a $900 y $2.000.000 a $1.080; el equilibrio es $1.100.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Cobertura con una entidad autorizada | Costo y obligación |
+| Cláusula de reajuste | Pérdida de clientes |
+| Calce de ingresos y pagos en la misma moneda | No siempre es posible |
+
+- **Información que falta para decidir:** Costo de la cobertura, plazos de pago y cobro y reacción de la demanda.
+- **Cómo documentar la decisión:** Exposición por moneda y fecha, porcentaje cubierto, motivo y responsable.
+- **Cómo evaluar el resultado:** Comparar el margen obtenido con el que se quiso proteger, sin juzgar la cobertura solo por lo que pasó después.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Cotiza con fecha de validez y anota el tipo de cambio usado. |
+| **Intermedio** | Cubre lo comprometido según un umbral. |
+| **Profesional** | Gestiona la exposición consolidada con política de cobertura y límites. |
+
+**Actividad:** Simula tres tipos de cambio ficticios y define el nivel de alerta antes del equilibrio.
+
+**Caso sintético:** [caso 3 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-3-importadora-y-condiciones-cambiarias).
+Calcula hasta dónde puede subir el dólar.
+
+**Plantilla:** [Matriz de riesgo financiero](../../../templates/35_matriz_riesgo_financiero.csv)
+
+- **Exposición cambiaria:** monto cuyo valor en pesos depende del tipo de cambio.
+- **Cobertura cambiaria:** contrato o práctica que reduce esa sensibilidad.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -163,6 +207,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.
 - *Cómo leerla:* Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.
 - *Uso en esta clase:* aporta el marco de «Normativa oficial consolidada» para medir la exposición cambiaria neta y decidir cómo se gestiona.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para medir la exposición cambiaria neta y decidir cómo se gestiona.
 
 **McGraw-Hill — Principles of Corporate Finance**  
 <https://openlibrary.org/isbn/9780071140539> · verificado 2026-11-25

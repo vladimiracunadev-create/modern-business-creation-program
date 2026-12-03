@@ -144,7 +144,7 @@ flowchart TB
 
 ## 🔗 Cómo se conecta
 
-Toma el modelo de la parte 03 y le añade defensa y dirección. Entrega a la parte 20 el roadmap que el escalamiento ejecuta, y a la parte 21 los escenarios que la gestión de crisis convierte en planes de contingencia.
+Toma el modelo de la parte 03 y le añade defensa y dirección. Entrega a la parte 20 el roadmap que el escalamiento ejecuta, y a la parte 21 los escenarios que la gestión de crisis convierte en planes de contingencia. El entorno económico del PESTEL y las señales tempranas se desarrollan en la [guía de riesgo macrofinanciero](../../docs/23_RIESGO_MACROFINANCIERO.md).
 
 ## 📖 Pauta bibliográfica
 

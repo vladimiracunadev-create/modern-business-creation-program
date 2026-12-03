@@ -96,6 +96,50 @@ Una empresa que sobrevivió a una caída de ventas de 40 % define tres hitos: ca
 
 *Distingue lo que la ley exige de lo que conviene hacer. Las normas se leyeron en la Biblioteca del Congreso Nacional; verifica la versión vigente y consulta a un abogado antes de aplicarlas a un caso real.*
 
+## 🌐 Entorno macrofinanciero: recuperación financiera medible
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#6-decisiones-de-dirección) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** Superar la urgencia no significa haber recuperado la capacidad de absorber otro golpe.
+- **Por qué ocurre:** Quedan deuda diferida, reservas agotadas y proveedores con plazos más cortos.
+- **Cómo afecta a la empresa:** Crecer demasiado pronto puede reabrir la crisis.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Reposición de reserva | `saldo / reserva objetivo` | en porcentaje |
+| Cobertura sostenida | `meses seguidos con DSCR sobre el umbral` | serie mensual |
+
+**Ejemplo con cifras ficticias:** Con reserva objetivo de $52.500.000 y saldo de $21.000.000, la reposición es 40 %.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Reponer antes de crecer | Oportunidades perdidas |
+| Crecer por etapas | Exige gatillos |
+| Prepagar deuda | Reduce liquidez |
+
+- **Información que falta para decidir:** Si la caída fue temporal o la demanda cambió de forma permanente.
+- **Cómo documentar la decisión:** Plan con hitos de cobertura, reserva y concentración.
+- **Cómo evaluar el resultado:** Dar por terminada la recuperación solo cuando los hitos se cumplan durante el plazo definido.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Define qué número significa que ya saliste. |
+| **Intermedio** | Prioriza reserva y deudas diferidas antes de invertir. |
+| **Profesional** | Revisa la estructura de capital y las lecciones con el gobierno corporativo. |
+
+**Actividad:** Escribe tres hitos medibles de recuperación y su fecha de revisión.
+
+**Caso sintético:** [caso 6 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-6-expansión-endeudamiento-o-conservación-de-liquidez).
+Decide cuándo sería razonable volver a expandir.
+
+**Plantilla:** [Tablero macrofinanciero](../../../templates/37_tablero_macrofinanciero.csv)
+
+- **Recuperación financiera:** restablecimiento verificable de liquidez y capacidad de pago.
+- **Hito:** resultado medible con fecha.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -194,6 +238,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Fija los derechos básicos del consumidor, la obligación de cumplir lo ofrecido (art. 12), la publicidad veraz (arts. 28 y 33), la seguridad del producto y el deber de informar a la autoridad los peligros descubiertos después de vender (arts. 45 a 49) y las funciones de fiscalización del SERNAC (art. 58).
 - *Cómo leerla:* Úsala para distinguir qué debe hacer un proveedor ante un producto riesgoso o una publicidad cuestionada de lo que solo conviene hacer. Lee el artículo completo en la versión vigente antes de aplicarlo a un caso concreto.
 - *Uso en esta clase:* aporta el marco de «Ley 19.496 — Protección de los derechos de los consumidores» para definir los hitos de estabilización y la secuencia de recuperación.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para definir los hitos de estabilización y la secuencia de recuperación.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·

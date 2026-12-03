@@ -155,6 +155,10 @@ ETIQUETAS_LECTURA = ("Cómo leerlo", "Qué mirar primero", "Lectura guiada")
 GUIA_REPUTACION = "docs/22_REPUTACION_CRISIS_Y_CONFIANZA.md"
 CASOS_REPUTACION = "case-studies/23-reputacion-y-crisis-siete-casos.md"
 
+# Guía y casos a los que enlaza todo bloque «Entorno macrofinanciero».
+GUIA_ENTORNO = "docs/23_RIESGO_MACROFINANCIERO.md"
+CASOS_ENTORNO = "case-studies/24-riesgo-macrofinanciero-siete-casos.md"
+
 # Fuentes primarias que respaldan todo bloque «Actualización normativa».
 FUENTES_LEY_21850 = ["LEY_21850_DO", "LEY_21850_BCN"]
 
@@ -207,6 +211,58 @@ def bloque_fuentes(ids: list[str], fuentes: dict, decision: str | None = None) -
             f"{uso}"
         )
     return "\n\n".join(bloques)
+
+
+def render_entorno(e: dict | None) -> str:
+    """Bloque opcional: cómo el entorno económico y financiero afecta la materia."""
+    if not e:
+        return ""
+    micro, pyme, grande = e["niveles"]
+    indicadores = "\n".join(f"| {n} | `{f}` | {v} |" for n, f, v in e["indicadores"])
+    alternativas = "\n".join(f"| {a} | {r} |" for a, r in e["alternativas"])
+    terminos = "\n".join(f"- **{t}:** {d}." for t, d in e["terminos"])
+    caso, plantilla = e["caso"], e["plantilla"]
+    return f"""## 🌐 Entorno macrofinanciero: {e['titulo']}
+
+[Guía de riesgo macrofinanciero](../../../{GUIA_ENTORNO}#{e['ancla']}) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** {e['que_ocurre']}
+- **Por qué ocurre:** {e['por_que']}
+- **Cómo afecta a la empresa:** {e['afecta']}
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+{indicadores}
+
+**Ejemplo con cifras ficticias:** {e['ejemplo']}
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+{alternativas}
+
+- **Información que falta para decidir:** {e['falta']}
+- **Cómo documentar la decisión:** {e['documentar']}
+- **Cómo evaluar el resultado:** {e['evaluar']}
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | {micro} |
+| **Intermedio** | {pyme} |
+| **Profesional** | {grande} |
+
+**Actividad:** {e['actividad']}
+
+**Caso sintético:** [caso {caso['numero']} de riesgo macrofinanciero](../../../{CASOS_ENTORNO}#{caso['ancla']}).
+{caso['lente']}
+
+**Plantilla:** [{plantilla['nombre']}](../../../{plantilla['ruta']})
+
+{terminos}
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
+"""
 
 
 def diagrama_clase(clase: dict, spec: dict) -> str:
@@ -449,7 +505,7 @@ Al finalizar esta clase podrás:
 **Profesionales de apoyo:** {profesionales}. La participación concreta depende del riesgo, del
 tamaño de la empresa y de la actividad económica.
 {bloque_ejemplo_y_fundamento}
-{bloque_caso}{bloque_actualizacion}{bloque_proteccion}{bloque_reputacion}## 🧪 Taller guiado
+{bloque_caso}{bloque_actualizacion}{bloque_proteccion}{bloque_reputacion}{render_entorno(spec.get("entorno"))}## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
 una segunda línea de carga regulatoria distinta:
@@ -758,7 +814,10 @@ def render_glosario(curriculo: list[dict], packs: dict, especificas: dict) -> st
     entradas: dict[str, dict] = {}
     for clase in curriculo:
         spec = especificas[clase["global_class"]]
-        for termino, definicion in spec["conceptos"]:
+        # Los términos del bloque macrofinanciero entran al glosario maestro sin
+        # alterar los cuatro conceptos centrales de la clase.
+        terminos = list(spec["conceptos"]) + (spec.get("entorno") or {}).get("terminos", [])
+        for termino, definicion in terminos:
             registro = entradas.setdefault(
                 termino, {"definicion": definicion, "clases": [], "partes": set()}
             )

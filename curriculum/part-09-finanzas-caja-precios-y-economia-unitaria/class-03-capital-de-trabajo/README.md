@@ -70,6 +70,50 @@ Antes: una distribuidora mantiene inventario por 60 días, cobra a 45 y paga a 3
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: capital de trabajo cuando suben precios o plazos de cobro
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#3-fórmulas) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** La misma operación pasa a necesitar más dinero: suben los costos de reposición y los clientes pagan más lento.
+- **Por qué ocurre:** La inflación encarece inventarios y la menor liquidez del entorno alarga los pagos en la cadena.
+- **Cómo afecta a la empresa:** Se vende lo mismo o más y aun así falta caja, que termina financiándose con deuda más cara.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Ciclo de caja | `CCC = DI + DC − DP` | días de inventario, por cobrar y por pagar |
+| Necesidad financiada | `N ≈ ventas diarias × CCC` | aproximación con ventas como base |
+
+**Ejemplo con cifras ficticias:** Con ventas diarias de $1.300.000, subir el ciclo de 40 a 55 días pide cerca de $19.500.000 adicionales.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Cobrar antes o con anticipo | Puede afectar la relación comercial |
+| Reducir inventario lento | Riesgo de quiebre de stock |
+| Factoring | Su costo erosiona el margen si se usa siempre |
+
+- **Información que falta para decidir:** Antigüedad de la cartera, rotación por producto y plazos realmente cumplidos.
+- **Cómo documentar la decisión:** Cálculo del ciclo antes y después, supuestos y fuente de financiamiento de la diferencia.
+- **Cómo evaluar el resultado:** Comparar mensualmente el ciclo real con el proyectado y el costo financiero asumido.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Compara cuándo pagas con cuándo cobras en tus últimas diez ventas. |
+| **Intermedio** | Calcula el ciclo cada mes y simula quince días más de cobro. |
+| **Profesional** | Gestiona el ciclo por segmento, cliente y proveedor con política de crédito aprobada. |
+
+**Actividad:** Calcula tu necesidad de capital de trabajo si los costos suben 10 % y el cobro se atrasa 15 días.
+
+**Caso sintético:** [caso 4 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-4-pyme-con-caída-de-ingresos-y-presión-de-caja).
+Mira cuánto capital queda atrapado en cuentas por cobrar e inventario.
+
+**Plantilla:** [Tablero macrofinanciero](../../../templates/37_tablero_macrofinanciero.csv)
+
+- **Ciclo de caja:** días entre pagar a proveedores y cobrar a clientes.
+- **Inflación:** alza sostenida del nivel general de precios.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -168,6 +212,13 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Reúne los instrumentos de fomento a la innovación y la inversión, incluidos programas de capital semilla, escalamiento, garantías y cobertura de riesgo para el sistema financiero.
 - *Cómo leerla:* Filtra por etapa de la empresa antes que por monto. Y verifica el componente de innovación que exige cada instrumento: presentar una expansión comercial como innovación es la causa más común de rechazo.
 - *Uso en esta clase:* aporta el marco de «Innovación, inversión y garantías» para determinar cuánta caja libera cada mejora en inventario, cobro o pago.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para determinar cuánta caja libera cada mejora en inventario, cobro o pago.
 
 **Harvard Business Review Press — Financial Intelligence**  
 <https://openlibrary.org/isbn/9781591397649> · verificado 2026-11-25

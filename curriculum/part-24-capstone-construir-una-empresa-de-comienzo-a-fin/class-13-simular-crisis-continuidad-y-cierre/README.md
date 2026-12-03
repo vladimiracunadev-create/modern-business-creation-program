@@ -70,6 +70,50 @@ Somete tu caso a tres escenarios: pérdida del cliente que aporta el 40 % de los
 
 *Las lecturas de apoyo ofrecen marcos conceptuales; lo que exige la ley chilena se verifica en las fuentes oficiales de esta clase.*
 
+## 🌐 Entorno macrofinanciero: simulación de crisis financiera
+
+[Guía de riesgo macrofinanciero](../../../docs/23_RIESGO_MACROFINANCIERO.md#6-decisiones-de-dirección) · estado `GUIA-PRACTICA`; tasas,
+tipos de cambio y programas son `DINAMICO`.
+
+- **Qué ocurre:** La simulación enfrenta al proyecto con un cierre de crédito y una caída de ingresos.
+- **Por qué ocurre:** Practicar permite descubrir dependencias y decisiones sin dueño antes de que cuesten dinero.
+- **Cómo afecta a la empresa:** El equipo debe decidir con información incompleta y plazos.
+
+| Indicador | Cálculo | Variables y condiciones |
+|---|---|---|
+| Primera semana negativa | `saldo semanal acumulado` | trece semanas |
+| Concentración | `HHI = Σ sᵢ²` | financistas del proyecto |
+
+**Ejemplo con cifras ficticias:** Con la serie del caso 7 la caja pasa a negativa en la quinta semana si no se actúa.
+
+| Alternativa | Riesgo que introduce |
+|---|---|
+| Ajustar | Pérdida de capacidad |
+| Renegociar | Depende de terceros |
+| Reorganizar o cerrar | Efectos legales que requieren asesoría |
+
+- **Información que falta para decidir:** La respuesta real de acreedores y clientes, que la simulación solo supone.
+- **Cómo documentar la decisión:** Acta con hechos, cálculos, alternativas, decisión y resultado.
+- **Cómo evaluar el resultado:** Revisar tras el ejercicio qué se habría podido decidir antes y con qué indicador.
+
+| Nivel | Qué se espera |
+|---|---|
+| **Inicial** | Decide qué pagar primero y por qué. |
+| **Intermedio** | Defiende un plan de 13 semanas. |
+| **Profesional** | Conduce el comité, gestiona acreedores y declara los límites del análisis. |
+
+**Actividad:** Resuelve el caso 7 sin el aporte supuesto y defiende tu decisión.
+
+**Caso sintético:** [caso 7 de riesgo macrofinanciero](../../../case-studies/24-riesgo-macrofinanciero-siete-casos.md#caso-7-continuidad-comprometida-durante-una-crisis-financiera).
+Úsalo como guion de la simulación.
+
+**Plantilla:** [Plan de continuidad financiera](../../../templates/36_plan_continuidad_financiera.md)
+
+- **Simulación de crisis:** ejercicio con datos ficticios para practicar decisiones.
+- **Acta de decisión:** registro de supuestos, alternativas, responsable y revisión.
+
+*Las simulaciones no son predicciones ni recomendaciones universales.*
+
 ## 🧪 Taller guiado
 
 Aplica esta clase a **una** de las siguientes líneas de negocio y repite después el ejercicio con
@@ -168,6 +212,20 @@ explica por escrito **qué cambió, por qué y qué fuente lo determina**.
 - *Qué contiene:* Publica el texto oficial y consolidado de leyes, decretos y reglamentos, con la versión vigente a una fecha, el historial de modificaciones y la tramitación que las originó.
 - *Cómo leerla:* Usa siempre el selector de versión vigente a la fecha en que ejecutarás el trámite, no la última publicada. Y lee el artículo transitorio: en normas en implantación gradual —jornada, datos personales— ahí está la fecha que realmente te aplica.
 - *Uso en esta clase:* aporta el marco de «Normativa oficial consolidada» para someter el caso a escenarios adversos y diseñar el cierre ordenado.
+
+**Banco Central de Chile — Estadísticas macroeconómicas, tipo de cambio y UF**  
+<https://www.bcentral.cl/> · verificado 2026-11-05
+
+- *Qué contiene:* Publica las series oficiales de tipo de cambio, UF, UTM, tasas de interés, cuentas nacionales y balanza de pagos, además de la normativa cambiaria aplicable a operaciones con el exterior.
+- *Cómo leerla:* Toma de aquí toda serie que uses en una proyección y guarda la fecha de descarga. Si la empresa cobra o paga en moneda extranjera, la serie de tipo de cambio es el insumo para medir la exposición, no una referencia informativa.
+- *Uso en esta clase:* aporta el marco de «Estadísticas macroeconómicas, tipo de cambio y UF» para someter el caso a escenarios adversos y diseñar el cierre ordenado.
+
+**Fondo Monetario Internacional — Global Financial Stability Report**  
+<https://www.imf.org/en/publications/gfsr> · verificado 2026-12-03
+
+- *Qué contiene:* Informe periódico sobre riesgos del sistema financiero mundial y sobre las condiciones de financiamiento de las economías.
+- *Cómo leerla:* Lee el resumen de la edición más reciente y distingue un riesgo descrito de un pronóstico antes de usarlo en una decisión.
+- *Uso en esta clase:* aporta el marco de «Global Financial Stability Report» para someter el caso a escenarios adversos y diseñar el cierre ordenado.
 
 Complementos del repositorio: [glosario](../../../docs/19_GLOSSARY.md) ·
 [ruta de lecturas](../../../docs/15_BOOKS_AND_LEARNING_PATH.md) ·
