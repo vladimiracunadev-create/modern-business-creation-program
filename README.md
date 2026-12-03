@@ -438,7 +438,7 @@ de la Ley 21.719 al **15-10-2027**, y el programa se corrigió.
 |---|---|---|
 | Manual integral (PDF) | Las 336 clases, las 24 partes, el currículo y el glosario — 1.606 páginas | [descargar](https://vladimiracunadev-create.github.io/modern-business-creation-program/downloads/manual.pdf) |
 | PDF por parte | Cada parte como documento independiente, ~63 páginas | [ver los 24](https://vladimiracunadev-create.github.io/modern-business-creation-program/downloads/partes/) |
-| Sitio HTML | 469 páginas de contenido con buscador, diagramas y tema claro/oscuro | [abrir](https://vladimiracunadev-create.github.io/modern-business-creation-program/) |
+| Sitio HTML | 464 páginas de contenido con buscador, diagramas y tema claro/oscuro | [abrir](https://vladimiracunadev-create.github.io/modern-business-creation-program/) |
 
 Los PDF se compilan desde el mismo Markdown que publica el sitio, así que nunca divergen del
 contenido del repositorio. Se regeneran en cada publicación con

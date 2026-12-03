@@ -56,7 +56,7 @@ sección final; el CI vuelve a comprobarlas en cada push.
 | `scripts/generar_clases.py --check` | que ningún README de clase o parte, ni `CURRICULUM.md`, ni el glosario, ni el bloque de partes del README estén desincronizados respecto de su manifiesto, y que no queden carpetas huérfanas |
 | `scripts/validar_estructura.py` | coherencia de manifiestos, existencia de las 336 clases, las 13 secciones obligatorias por clase y las 9 de cada parte, presencia del diagrama, todos los enlaces relativos y que las fuentes sean https |
 | `scripts/validar_encoding.py` | UTF-8 sin BOM y sin mojibake, por round-trip cp1252 en vez de lista de secuencias |
-| `scripts/generar_sitio.py` | que las 469 páginas de contenido compilen y que ninguno de sus enlaces internos rompa |
+| `scripts/generar_sitio.py` | que las 464 páginas de contenido compilen y que ninguno de sus enlaces internos rompa |
 | `scripts/generar_manual.py` | que el manual compile y que la portada y el número de páginas sean los esperados |
 | `markdownlint-cli2` | Markdown estructuralmente válido en todo el repositorio |
 | `python -m unittest discover -s tests` | 89 pruebas de currículo, anexos, manifiestos, pedagogía, fuentes, etapas, sincronía, expediente de viabilidad, integración MEDVi, integración de inteligencia económica y protección del conocimiento e integración de reputación, crisis y confianza (incluida la vigencia de la Ley 21.719) y las cifras de los casos de riesgo macrofinanciero |
